@@ -4301,13 +4301,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 83,
+  "page_kb": 81,
   "pages": [
    "Streaming"
   ],
@@ -10757,8 +10757,8 @@
   "ad_domains": 2,
   "ad_requests": 5,
   "ad_slots": 0,
-  "ad_weight_pct": 53.9,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 54.0,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -10767,7 +10767,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1255,
+  "page_kb": 1259,
   "pages": [
    "Educational"
   ],
@@ -12768,7 +12768,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -13315,7 +13315,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -22710,8 +22710,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 38.6,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 38.8,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -22719,7 +22719,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 864,
+  "page_kb": 866,
   "pages": [
    "Educational"
   ],
@@ -24038,13 +24038,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 583,
+  "page_kb": 924,
   "pages": [
    "Educational"
   ],
@@ -29498,34 +29498,39 @@
   "verdict": "Effectively ad-free"
  },
  "bechdeltest.com": {
-  "ad_domains": 7,
-  "ad_requests": 57,
-  "ad_slots": 7,
-  "ad_weight_pct": 86.2,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "ad_domains": 16,
+  "ad_requests": 146,
+  "ad_slots": 8,
+  "ad_weight_pct": 95.4,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
+   "ade.googlesyndication.com",
    "b1sync.outbrain.com",
+   "bid.g.doubleclick.net",
    "cm.g.doubleclick.net",
-   "cms.quantserve.com",
+   "gcdn.2mdn.net",
    "googleads.g.doubleclick.net",
+   "match.adsrvr.org",
+   "onetag-sys.com",
    "pagead2.googlesyndication.com",
-   "tpc.googlesyndication.com",
-   "trc.taboola.com"
+   "rr3---sn-p5qs7nsk.c.2mdn.net",
+   "rr5---sn-p5qlsn6s.c.2mdn.net",
+   "s0.2mdn.net"
   ],
   "ok": true,
-  "page_kb": 1069,
+  "page_kb": 15614,
   "pages": [
    "Streaming"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 4.0,
+  "score": 0.0,
   "starred": 0,
   "status": "online",
-  "sticky_ads": 0,
+  "sticky_ads": 1,
   "title": "Bechdel Test Movie List",
   "topics": [
    "Video Tools"
@@ -32029,7 +32034,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -36904,25 +36909,32 @@
   "verdict": "Light advertising"
  },
  "bt4gprx.com": {
-  "ad_domains": 1,
-  "ad_requests": 1,
+  "ad_domains": 8,
+  "ad_requests": 15,
   "ad_slots": 0,
-  "ad_weight_pct": 76.3,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "ad_weight_pct": 73.5,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
-  "grade": "B",
+  "grade": "E",
   "networks": [
+   "bcp.crwdcntrl.net",
+   "cm.g.doubleclick.net",
+   "ib.adnxs.com",
+   "match.adsrvr.org",
+   "pxdrop.lijit.com",
+   "tags.crwdcntrl.net",
+   "us-u.openx.net",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 231,
+  "page_kb": 264,
   "pages": [
    "Torrenting"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 80.0,
+  "score": 37.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -36930,16 +36942,16 @@
   "topics": [
    "Torrents"
   ],
-  "trackers": 1,
+  "trackers": 2,
   "url": "https://bt4gprx.com/",
-  "verdict": "Light advertising"
+  "verdict": "Very heavy advertising"
  },
  "btcache.me": {
   "ad_domains": 0,
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -40591,13 +40603,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 2595,
+  "page_kb": 2594,
   "pages": [
    "Educational"
   ],
@@ -42429,7 +42441,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -46935,7 +46947,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -56541,13 +56553,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 257,
+  "page_kb": 227,
   "pages": [
    "Torrenting"
   ],
@@ -57279,7 +57291,7 @@
   "ad_requests": 2,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -57288,7 +57300,7 @@
    "static.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 1002,
+  "page_kb": 1041,
   "pages": [
    "Educational"
   ],
@@ -59151,7 +59163,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -63578,7 +63590,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 4.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -63586,7 +63598,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4207,
+  "page_kb": 4211,
   "pages": [
    "Torrenting"
   ],
@@ -64811,13 +64823,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 2034,
+  "page_kb": 1424,
   "pages": [
    "Streaming"
   ],
@@ -76182,8 +76194,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 2.6,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 2.3,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -76191,13 +76203,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 6516,
+  "page_kb": 7422,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 92.7,
+  "score": 92.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -78689,7 +78701,7 @@
   "ad_requests": 2,
   "ad_slots": 0,
   "ad_weight_pct": 3.9,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -78697,7 +78709,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 8313,
+  "page_kb": 8332,
   "pages": [
    "Educational"
   ],
@@ -82334,13 +82346,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 216,
+  "page_kb": 217,
   "pages": [
    "Streaming"
   ],
@@ -82462,8 +82474,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 40.6,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 40.7,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -82472,7 +82484,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 760,
+  "page_kb": 761,
   "pages": [
    "Educational"
   ],
@@ -96431,23 +96443,23 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 113,
+  "page_kb": 291,
   "pages": [
    "Torrenting"
   ],
   "popups": 0,
   "refs": 2,
   "score": 100.0,
-  "starred": 0,
+  "starred": 2,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Fast web UI for qBittorrent | qui",
+  "title": "qui: Fast qBittorrent Web UI for Multiple Instances",
   "topics": [
    "Torrents"
   ],
@@ -100315,8 +100327,8 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 13.3,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 11.6,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -100325,21 +100337,21 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1396,
+  "page_kb": 1619,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 83.8,
+  "score": 83.2,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Go Stargazing - find stargazing locations and stargazing events",
+  "title": "Go Stargazing: UK Stargazing Locations and Events",
   "topics": [
    "Learning"
   ],
-  "trackers": 1,
+  "trackers": 4,
   "url": "https://gostargazing.co.uk/",
   "verdict": "Light advertising"
  },
@@ -110436,8 +110448,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 14.4,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 14.3,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -110445,7 +110457,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2015,
+  "page_kb": 2035,
   "pages": [
    "Educational"
   ],
@@ -110807,7 +110819,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -115371,8 +115383,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 16.4,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "ad_weight_pct": 16.5,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -115380,7 +115392,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1079,
+  "page_kb": 1081,
   "pages": [
    "Torrenting"
   ],
@@ -118000,18 +118012,18 @@
   "verdict": "Very clean"
  },
  "isstracker.pl": {
-  "ad_domains": 94,
-  "ad_requests": 949,
+  "ad_domains": 102,
+  "ad_requests": 1122,
   "ad_slots": 2,
-  "ad_weight_pct": 42.1,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 43.6,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "02aaba4e976b47f3ca5c5d399fc1b932.safeframe.googlesyndication.com",
+   "3a8072ddb451781857bcc1aa5b2bc215.safeframe.googlesyndication.com",
    "aa.agkn.com",
-   "aax-eu.amazon-adsystem.com",
+   "ad.doubleclick.net",
    "ads.pubmatic.com",
    "ads.yieldmo.com",
    "ap.lijit.com",
@@ -118020,16 +118032,16 @@
    "bcp.crwdcntrl.net",
    "c.amazon-adsystem.com",
    "c1.adform.net",
-   "cdn.id5-sync.com"
+   "cdn.doubleverify.com"
   ],
   "ok": true,
-  "page_kb": 3798,
+  "page_kb": 5159,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 14.5,
+  "score": 15.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -118037,7 +118049,7 @@
   "topics": [
    "Learning"
   ],
-  "trackers": 11,
+  "trackers": 9,
   "url": "https://isstracker.pl/en",
   "verdict": "Ad-saturated / hostile"
  },
@@ -119459,7 +119471,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 2.4,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -119467,7 +119479,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 6995,
+  "page_kb": 6996,
   "pages": [
    "Educational"
   ],
@@ -123885,30 +123897,31 @@
   "verdict": "Effectively ad-free"
  },
  "keeptrack.space": {
-  "ad_domains": 6,
-  "ad_requests": 35,
+  "ad_domains": 7,
+  "ad_requests": 53,
   "ad_slots": 2,
-  "ad_weight_pct": 66.2,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 82.8,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
+   "ag.innovid.com",
    "c1.adform.net",
    "cm.g.doubleclick.net",
    "googleads.g.doubleclick.net",
    "pagead2.googlesyndication.com",
-   "sync.teads.tv",
-   "tpc.googlesyndication.com"
+   "tpc.googlesyndication.com",
+   "trc.taboola.com"
   ],
   "ok": true,
-  "page_kb": 816,
+  "page_kb": 853,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 27.0,
+  "score": 24.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -136435,8 +136448,8 @@
   "ad_domains": 2,
   "ad_requests": 4,
   "ad_slots": 0,
-  "ad_weight_pct": 36.3,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 48.7,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -136445,7 +136458,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1176,
+  "page_kb": 879,
   "pages": [
    "Educational"
   ],
@@ -140784,13 +140797,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 210,
+  "page_kb": 211,
   "pages": [
    "Educational"
   ],
@@ -142951,7 +142964,7 @@
   "ad_requests": 2,
   "ad_slots": 0,
   "ad_weight_pct": 99.1,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -142959,7 +142972,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 295,
+  "page_kb": 296,
   "pages": [
    "Torrenting"
   ],
@@ -145616,8 +145629,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 2.1,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 4.0,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -145625,13 +145638,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 8463,
+  "page_kb": 4373,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 94.0,
+  "score": 93.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -152696,13 +152709,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 510,
+  "page_kb": 512,
   "pages": [
    "Torrenting"
   ],
@@ -155956,8 +155969,8 @@
   "ad_domains": 3,
   "ad_requests": 7,
   "ad_slots": 1,
-  "ad_weight_pct": 27.1,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "ad_weight_pct": 29.9,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -155967,13 +155980,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1511,
+  "page_kb": 1377,
   "pages": [
    "Streaming"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 60.5,
+  "score": 59.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -163688,26 +163701,23 @@
   "verdict": "Effectively ad-free"
  },
  "nextrocket.space": {
-  "ad_domains": 2,
-  "ad_requests": 3,
+  "ad_domains": 0,
+  "ad_requests": 0,
   "ad_slots": 0,
-  "ad_weight_pct": 53.9,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
-  "grade": "B",
-  "networks": [
-   "stats.g.doubleclick.net",
-   "www.googletagmanager.com"
-  ],
+  "grade": "A+",
+  "networks": [],
   "ok": true,
-  "page_kb": 572,
+  "page_kb": 263,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 74.0,
+  "score": 100.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -163715,9 +163725,9 @@
   "topics": [
    "Learning"
   ],
-  "trackers": 1,
+  "trackers": 0,
   "url": "https://nextrocket.space/",
-  "verdict": "Light advertising"
+  "verdict": "Effectively ad-free"
  },
  "nextspaceflight.com": {
   "ad_domains": 1,
@@ -164028,7 +164038,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -171167,7 +171177,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -175321,7 +175331,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -175613,25 +175623,26 @@
   "verdict": "Moderate advertising"
  },
  "openwebtorrent.com": {
-  "ad_domains": 1,
-  "ad_requests": 1,
+  "ad_domains": 2,
+  "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 77.4,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "ad_weight_pct": 77.9,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
   "networks": [
+   "ad.doubleclick.net",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 209,
+  "page_kb": 210,
   "pages": [
    "Torrenting"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 80.0,
+  "score": 74.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -192802,7 +192813,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -207059,25 +207070,27 @@
   "verdict": "Heavy advertising"
  },
  "rocketlaunch.org": {
-  "ad_domains": 1,
-  "ad_requests": 2,
+  "ad_domains": 3,
+  "ad_requests": 6,
   "ad_slots": 0,
-  "ad_weight_pct": 1.9,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 0.9,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A",
+  "grade": "B",
   "networks": [
-   "securepubads.g.doubleclick.net"
+   "googleads.g.doubleclick.net",
+   "securepubads.g.doubleclick.net",
+   "static.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 3952,
+  "page_kb": 8651,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 93.0,
+  "score": 81.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -207087,7 +207100,7 @@
   ],
   "trackers": 0,
   "url": "https://rocketlaunch.org/",
-  "verdict": "Very clean"
+  "verdict": "Light advertising"
  },
  "rockets.andegraf.com": {
   "ad_domains": 0,
@@ -208963,34 +208976,34 @@
  "runpee.com": {
   "ad_domains": 2,
   "ad_requests": 2,
-  "ad_slots": 2,
-  "ad_weight_pct": 79.5,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "ad_slots": 1,
+  "ad_weight_pct": 14.0,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
-  "grade": "C",
+  "grade": "B",
   "networks": [
    "stats.g.doubleclick.net",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 234,
+  "page_kb": 1341,
   "pages": [
    "Streaming"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 65.5,
+  "score": 78.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "RunPee",
+  "title": "RunPee: The Best Time to Pee During a Movie",
   "topics": [
    "Video Tools"
   ],
-  "trackers": 1,
+  "trackers": 2,
   "url": "https://runpee.com/",
-  "verdict": "Moderate advertising"
+  "verdict": "Light advertising"
  },
  "runrepeat.com": {
   "ad_domains": 0,
@@ -209180,7 +209193,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -211580,38 +211593,46 @@
   "verdict": "Light advertising"
  },
  "scaleofuniverse.com": {
-  "ad_domains": 4,
-  "ad_requests": 15,
-  "ad_slots": 3,
-  "ad_weight_pct": 13.4,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_domains": 15,
+  "ad_requests": 113,
+  "ad_slots": 4,
+  "ad_weight_pct": 44.6,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
-  "grade": "E",
+  "grade": "F",
   "networks": [
+   "ad.doubleclick.net",
+   "cdn.doubleverify.com",
+   "d.agkn.com",
+   "enduser.adsrvr.org",
    "googleads.g.doubleclick.net",
+   "googleads4.g.doubleclick.net",
+   "or8-bid.adsrvr.org",
    "pagead2.googlesyndication.com",
+   "s.update.adsrvr.org",
+   "s0.2mdn.net",
    "stats.g.doubleclick.net",
-   "www.googletagmanager.com"
+   "tpc.googlesyndication.com"
   ],
   "ok": true,
-  "page_kb": 3480,
+  "page_kb": 5515,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 33.3,
+  "score": 0.0,
   "starred": 0,
   "status": "online",
-  "sticky_ads": 2,
+  "sticky_ads": 3,
   "title": "Scale of the Universe",
   "topics": [
    "Learning"
   ],
-  "trackers": 1,
+  "trackers": 3,
   "url": "https://scaleofuniverse.com/",
-  "verdict": "Very heavy advertising"
+  "verdict": "Ad-saturated / hostile"
  },
  "scamalytics.com": {
   "ad_domains": 2,
@@ -214911,8 +214932,8 @@
   "ad_domains": 4,
   "ad_requests": 7,
   "ad_slots": 0,
-  "ad_weight_pct": 36.6,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "ad_weight_pct": 35.7,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -214923,7 +214944,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1316,
+  "page_kb": 1360,
   "pages": [
    "Torrenting"
   ],
@@ -216354,7 +216375,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -216413,8 +216434,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 13.1,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 13.8,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -216422,13 +216443,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1306,
+  "page_kb": 1233,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 88.5,
+  "score": 88.1,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -217703,7 +217724,7 @@
   "ad_requests": 3,
   "ad_slots": 0,
   "ad_weight_pct": 6.7,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -217712,7 +217733,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4669,
+  "page_kb": 4687,
   "pages": [
    "Streaming"
   ],
@@ -220223,13 +220244,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 84,
+  "page_kb": 86,
   "pages": [
    "Educational"
   ],
@@ -221522,13 +221543,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 223,
+  "page_kb": 257,
   "pages": [
    "Torrenting"
   ],
@@ -222488,13 +222509,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 5790,
+  "page_kb": 5668,
   "pages": [
    "Educational"
   ],
@@ -223451,8 +223472,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 33.6,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "ad_weight_pct": 33.9,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -223460,7 +223481,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 568,
+  "page_kb": 570,
   "pages": [
    "Torrenting"
   ],
@@ -224683,13 +224704,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1227,
+  "page_kb": 2106,
   "pages": [
    "Educational"
   ],
@@ -224950,8 +224971,8 @@
   "ad_domains": 3,
   "ad_requests": 5,
   "ad_slots": 0,
-  "ad_weight_pct": 4.1,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 4.4,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -224961,13 +224982,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4324,
+  "page_kb": 4075,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 81.0,
+  "score": 80.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -225074,13 +225095,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 42,
+  "page_kb": 1,
   "pages": [
    "Educational"
   ],
@@ -225103,13 +225124,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 51,
+  "page_kb": 0,
   "pages": [
    "Educational"
   ],
@@ -225132,13 +225153,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 2103,
+  "page_kb": 923,
   "pages": [
    "Educational"
   ],
@@ -228363,8 +228384,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 8.7,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 8.8,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -228372,13 +228393,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3382,
+  "page_kb": 3387,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 88.7,
+  "score": 88.6,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -229461,26 +229482,25 @@
   "verdict": "Very clean"
  },
  "stellarium.org": {
-  "ad_domains": 2,
-  "ad_requests": 3,
+  "ad_domains": 1,
+  "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 51.2,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 37.5,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
   "networks": [
-   "stats.g.doubleclick.net",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 603,
+  "page_kb": 471,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 74.0,
+  "score": 80.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -233145,8 +233165,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 50.4,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "ad_weight_pct": 50.5,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -233155,7 +233175,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 584,
+  "page_kb": 585,
   "pages": [
    "Streaming"
   ],
@@ -235459,8 +235479,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 19.7,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 19.9,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -235468,13 +235488,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 808,
+  "page_kb": 809,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 85.2,
+  "score": 85.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -237713,8 +237733,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 6.6,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 3.4,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -237722,13 +237742,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4582,
+  "page_kb": 8685,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 90.2,
+  "score": 91.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -241774,13 +241794,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 785,
+  "page_kb": 1192,
   "pages": [
    "Streaming"
   ],
@@ -248378,13 +248398,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 144,
+  "page_kb": 140,
   "pages": [
    "Torrenting"
   ],
@@ -248525,7 +248545,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -248554,7 +248574,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -248643,7 +248663,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -249244,7 +249264,7 @@
   "ad_requests": 0,
   "ad_slots": 1,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -249506,13 +249526,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 993,
+  "page_kb": 3745,
   "pages": [
    "Educational"
   ],
@@ -255370,13 +255390,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 976,
+  "page_kb": 1187,
   "pages": [
    "Torrenting"
   ],
@@ -256255,7 +256275,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -258049,13 +258069,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1625,
+  "page_kb": 1781,
   "pages": [
    "Torrenting"
   ],
@@ -268080,8 +268100,8 @@
   "ad_domains": 1,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 71.1,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 71.3,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -268089,7 +268109,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 705,
+  "page_kb": 709,
   "pages": [
    "Educational"
   ],
@@ -270006,13 +270026,13 @@
   "ad_requests": 0,
   "ad_slots": 1,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1448,
+  "page_kb": 1378,
   "pages": [
    "Streaming"
   ],
@@ -270293,10 +270313,10 @@
  },
  "wheresthejump.com": {
   "ad_domains": 15,
-  "ad_requests": 27,
+  "ad_requests": 28,
   "ad_slots": 1,
-  "ad_weight_pct": 85.3,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "ad_weight_pct": 85.1,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
@@ -270315,13 +270335,13 @@
    "secure.quantserve.com"
   ],
   "ok": true,
-  "page_kb": 722,
+  "page_kb": 726,
   "pages": [
    "Streaming"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 24.0,
+  "score": 21.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -270329,7 +270349,7 @@
   "topics": [
    "Video Tools"
   ],
-  "trackers": 2,
+  "trackers": 8,
   "url": "https://wheresthejump.com/",
   "verdict": "Ad-saturated / hostile"
  },
@@ -270373,13 +270393,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 545,
+  "page_kb": 929,
   "pages": [
    "Educational"
   ],
@@ -271172,26 +271192,26 @@
  },
  "wiki.d-addicts.com": {
   "ad_domains": 3,
-  "ad_requests": 8,
+  "ad_requests": 9,
   "ad_slots": 1,
-  "ad_weight_pct": 97.3,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "ad_weight_pct": 97.2,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
-  "grade": "C",
+  "grade": "D",
   "networks": [
    "googleads.g.doubleclick.net",
    "pagead2.googlesyndication.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 737,
+  "page_kb": 719,
   "pages": [
    "Streaming"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 58.5,
+  "score": 57.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -271199,9 +271219,9 @@
   "topics": [
    "Video Tools"
   ],
-  "trackers": 1,
+  "trackers": 0,
   "url": "https://wiki.d-addicts.com/",
-  "verdict": "Moderate advertising"
+  "verdict": "Heavy advertising"
  },
  "wiki.dd-wrt.com": {
   "ad_domains": 0,
@@ -271566,7 +271586,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -284433,11 +284453,11 @@
   "verdict": "Effectively ad-free"
  },
  "www.audubon.org": {
-  "ad_domains": 12,
-  "ad_requests": 42,
+  "ad_domains": 15,
+  "ad_requests": 38,
   "ad_slots": 0,
-  "ad_weight_pct": 23.6,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 26.1,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
@@ -284446,23 +284466,23 @@
    "cm.g.doubleclick.net",
    "googleads.g.doubleclick.net",
    "ib.adnxs.com",
+   "insight.adsrvr.org",
    "js.adsrvr.org",
    "match.adsrvr.org",
    "pixel.quantserve.com",
    "rules.quantcount.com",
+   "secure-gl.imrworldwide.com",
    "secure.adnxs.com",
-   "secure.quantserve.com",
-   "stats.g.doubleclick.net",
-   "www.googletagmanager.com"
+   "secure.quantserve.com"
   ],
   "ok": true,
-  "page_kb": 7736,
+  "page_kb": 4919,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 23.2,
+  "score": 22.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -284470,7 +284490,7 @@
   "topics": [
    "Science & Maths"
   ],
-  "trackers": 33,
+  "trackers": 26,
   "url": "https://www.audubon.org/",
   "verdict": "Ad-saturated / hostile"
  },
@@ -285962,16 +285982,15 @@
   "verdict": "Very heavy advertising"
  },
  "www.behindthevoiceactors.com": {
-  "ad_domains": 13,
-  "ad_requests": 22,
-  "ad_slots": 10,
-  "ad_weight_pct": 36.1,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "ad_domains": 11,
+  "ad_requests": 20,
+  "ad_slots": 2,
+  "ad_weight_pct": 35.3,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "api.id5-sync.com",
    "cdn.id5-sync.com",
    "gum.criteo.com",
    "id.crwdcntrl.net",
@@ -285979,22 +285998,22 @@
    "lb.eu-1-id5-sync.com",
    "lbs.eu-1-id5-sync.com",
    "match.adsrvr.org",
-   "pagead2.googlesyndication.com",
    "pixel.rubiconproject.com",
    "sb.scorecardresearch.com",
-   "securepubads.g.doubleclick.net"
+   "securepubads.g.doubleclick.net",
+   "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1558,
+  "page_kb": 1639,
   "pages": [
    "Streaming"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 0.0,
+  "score": 19.5,
   "starred": 0,
   "status": "online",
-  "sticky_ads": 3,
+  "sticky_ads": 0,
   "title": "Behind The Voice Actors - Images & Sounds of Voice Over Actors / Seiyuu and the Characters",
   "topics": [
    "Video Tools"
@@ -286705,7 +286724,7 @@
   "ad_requests": 6,
   "ad_slots": 0,
   "ad_weight_pct": 88.4,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -286716,7 +286735,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 524,
+  "page_kb": 526,
   "pages": [
    "Torrenting"
   ],
@@ -291457,7 +291476,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -292186,13 +292205,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 296,
+  "page_kb": 298,
   "pages": [
    "Educational"
   ],
@@ -296050,7 +296069,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -307505,7 +307524,7 @@
   "ad_requests": 2,
   "ad_slots": 0,
   "ad_weight_pct": 42.7,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -319654,30 +319673,30 @@
   "verdict": "Ad-saturated / hostile"
  },
  "www.imfdb.org": {
-  "ad_domains": 33,
-  "ad_requests": 137,
+  "ad_domains": 26,
+  "ad_requests": 90,
   "ad_slots": 4,
-  "ad_weight_pct": 93.5,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "ad_weight_pct": 88.4,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
+   "191b94681e1471abf1ee16054b015bad.safeframe.googlesyndication.com",
    "aax.amazon-adsystem.com",
    "ad.doubleclick.net",
-   "ads.yieldmo.com",
    "api.id5-sync.com",
    "bcp.crwdcntrl.net",
    "c.amazon-adsystem.com",
-   "cd144b23dfe7f519662672dfa843f420.safeframe.googlesyndication.com",
    "cdn.id5-sync.com",
    "cm.g.doubleclick.net",
    "config.aps.amazon-adsystem.com",
-   "dsum-sec.casalemedia.com",
-   "eb2.3lift.com"
+   "g2.gumgum.com",
+   "gum.criteo.com",
+   "hbopenbid.pubmatic.com"
   ],
   "ok": true,
-  "page_kb": 3239,
+  "page_kb": 1297,
   "pages": [
    "Streaming"
   ],
@@ -323143,29 +323162,31 @@
   "verdict": "Effectively ad-free"
  },
  "www.keeptrack.space": {
-  "ad_domains": 5,
-  "ad_requests": 35,
+  "ad_domains": 7,
+  "ad_requests": 44,
   "ad_slots": 2,
-  "ad_weight_pct": 68.5,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 69.1,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
-  "grade": "E",
+  "grade": "F",
   "networks": [
+   "c1.adform.net",
    "cm.g.doubleclick.net",
    "googleads.g.doubleclick.net",
-   "match.adsrvr.org",
    "pagead2.googlesyndication.com",
-   "tpc.googlesyndication.com"
+   "sync-tm.everesttech.net",
+   "tpc.googlesyndication.com",
+   "trc.taboola.com"
   ],
   "ok": true,
-  "page_kb": 765,
+  "page_kb": 762,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 30.0,
+  "score": 24.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -323175,7 +323196,7 @@
   ],
   "trackers": 0,
   "url": "https://www.keeptrack.space/",
-  "verdict": "Very heavy advertising"
+  "verdict": "Ad-saturated / hostile"
  },
  "www.keka.io": {
   "ad_domains": 2,
@@ -326342,24 +326363,24 @@
  },
  "www.lightyear.fm": {
   "ad_domains": 1,
-  "ad_requests": 1,
+  "ad_requests": 6,
   "ad_slots": 0,
   "ad_weight_pct": 1.9,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A",
+  "grade": "B",
   "networks": [
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 8432,
+  "page_kb": 8430,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 91.5,
+  "score": 84.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -326369,7 +326390,7 @@
   ],
   "trackers": 6,
   "url": "https://www.lightyear.fm/",
-  "verdict": "Very clean"
+  "verdict": "Light advertising"
  },
  "www.limetorrents.fun": {
   "ad_domains": 1,
@@ -333569,27 +333590,36 @@
   "verdict": "Effectively ad-free"
  },
  "www.mooncalc.org": {
-  "ad_domains": 3,
-  "ad_requests": 19,
+  "ad_domains": 14,
+  "ad_requests": 77,
   "ad_slots": 2,
-  "ad_weight_pct": 11.3,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 18.5,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
-  "grade": "D",
+  "grade": "F",
   "networks": [
+   "cdn.flashtalking.com",
+   "cm.g.doubleclick.net",
+   "d9.flashtalking.com",
+   "dis.criteo.com",
+   "dsp.adkernel.com",
+   "dsum-sec.casalemedia.com",
    "googleads.g.doubleclick.net",
+   "googleads4.g.doubleclick.net",
+   "ib.adnxs.com",
    "pagead2.googlesyndication.com",
-   "tpc.googlesyndication.com"
+   "s0.2mdn.net",
+   "servedby.flashtalking.com"
   ],
   "ok": true,
-  "page_kb": 4331,
+  "page_kb": 4756,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 46.9,
+  "score": 25.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -333599,7 +333629,7 @@
   ],
   "trackers": 0,
   "url": "https://www.mooncalc.org/",
-  "verdict": "Heavy advertising"
+  "verdict": "Ad-saturated / hostile"
  },
  "www.moondownload.com": {
   "ad_domains": 0,
@@ -333982,36 +334012,36 @@
   "verdict": "Effectively ad-free"
  },
  "www.movie-locations.com": {
-  "ad_domains": 109,
-  "ad_requests": 526,
-  "ad_slots": 5,
-  "ad_weight_pct": 17.8,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "ad_domains": 68,
+  "ad_requests": 182,
+  "ad_slots": 4,
+  "ad_weight_pct": 9.9,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "2a2debd62a926963298c4f6d25038595.safeframe.googlesyndication.com",
-   "aax-eu.amazon-adsystem.com",
    "aax.amazon-adsystem.com",
    "ad.doubleclick.net",
    "ads.pubmatic.com",
    "ads.yieldmo.com",
+   "af8a68302cc10982a361710f437ad2d0.safeframe.googlesyndication.com",
    "ap.lijit.com",
    "api.id5-sync.com",
    "api.viglink.com",
-   "b1sync.outbrain.com",
    "bb.lijit.com",
-   "bcp.crwdcntrl.net"
+   "bcp.crwdcntrl.net",
+   "c.amazon-adsystem.com",
+   "cdn.id5-sync.com"
   ],
   "ok": true,
-  "page_kb": 10194,
+  "page_kb": 8653,
   "pages": [
    "Streaming"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 10.1,
+  "score": 19.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -334356,10 +334386,10 @@
  },
  "www.msdmanuals.com": {
   "ad_domains": 3,
-  "ad_requests": 14,
+  "ad_requests": 12,
   "ad_slots": 0,
-  "ad_weight_pct": 37.9,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 38.2,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "D",
@@ -334369,13 +334399,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1823,
+  "page_kb": 1831,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 54.0,
+  "score": 57.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -335998,10 +336028,10 @@
  },
  "www.nar.org": {
   "ad_domains": 4,
-  "ad_requests": 8,
+  "ad_requests": 9,
   "ad_slots": 1,
-  "ad_weight_pct": 10.3,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 15.7,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -336012,13 +336042,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 5464,
+  "page_kb": 5701,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 63.4,
+  "score": 60.1,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -336026,7 +336056,7 @@
   "topics": [
    "Learning"
   ],
-  "trackers": 5,
+  "trackers": 3,
   "url": "https://www.nar.org/",
   "verdict": "Moderate advertising"
  },
@@ -339815,13 +339845,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
-  "error": "",
-  "fails": 0,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
+  "error": "blocked: bot challenge page",
+  "fails": 1,
   "grade": "A+",
   "networks": [],
-  "ok": true,
-  "page_kb": 731,
+  "ok": false,
+  "page_kb": 1,
   "pages": [
    "Educational"
   ],
@@ -339829,9 +339859,9 @@
   "refs": 1,
   "score": 100.0,
   "starred": 0,
-  "status": "online",
+  "status": "blocked",
   "sticky_ads": 0,
-  "title": "Forums - Ye Olde Rocket Forum",
+  "title": "Just a moment...",
   "topics": [
    "Learning"
   ],
@@ -344745,8 +344775,8 @@
   "ad_domains": 4,
   "ad_requests": 8,
   "ad_slots": 3,
-  "ad_weight_pct": 39.0,
-  "checked_utc": "2026-10-25T17:17:04+00:00",
+  "ad_weight_pct": 39.6,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "D",
@@ -344757,7 +344787,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1125,
+  "page_kb": 1153,
   "pages": [
    "Educational"
   ],
@@ -360669,13 +360699,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 135,
+  "page_kb": 216,
   "pages": [
    "Streaming"
   ],
@@ -361283,13 +361313,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 336,
+  "page_kb": 337,
   "pages": [
    "Streaming"
   ],
@@ -368044,23 +368074,28 @@
   "verdict": "Moderate advertising"
  },
  "www.torlock.com": {
-  "ad_domains": 0,
-  "ad_requests": 0,
-  "ad_slots": 1,
-  "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "ad_domains": 4,
+  "ad_requests": 9,
+  "ad_slots": 0,
+  "ad_weight_pct": 1.7,
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A+",
-  "networks": [],
+  "grade": "B",
+  "networks": [
+   "bcp.crwdcntrl.net",
+   "cm.g.doubleclick.net",
+   "pxdrop.lijit.com",
+   "tags.crwdcntrl.net"
+  ],
   "ok": true,
-  "page_kb": 329,
+  "page_kb": 932,
   "pages": [
    "Torrenting"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 95.0,
+  "score": 73.7,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -368070,7 +368105,7 @@
   ],
   "trackers": 0,
   "url": "https://www.torlock.com/",
-  "verdict": "Effectively ad-free"
+  "verdict": "Light advertising"
  },
  "www.torproject.org": {
   "ad_domains": 0,
@@ -368106,13 +368141,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-25T12:48:50+00:00",
+  "checked_utc": "2026-11-29T09:27:46+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 185,
+  "page_kb": 189,
   "pages": [
    "Torrenting"
   ],
