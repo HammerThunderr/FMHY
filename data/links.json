@@ -586,17 +586,13 @@
     "section": "Adblocking",
     "subsection": "DNS Adblocking",
     "subsubsection": null,
-    "title": "Filters",
-    "url": "https://github.com/zachlagden/Pi-hole-Optimized-Blocklists",
+    "title": "DNS Resolver",
+    "url": "https://www.nlnetlabs.nl/projects/unbound/",
     "description": "(root) / Windows, Android",
     "starred": true,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
-      {
-        "text": "Filters",
-        "url": "https://github.com/zachlagden/Pi-hole-Optimized-Blocklists"
-      },
       {
         "text": "DNS Resolver",
         "url": "https://www.nlnetlabs.nl/projects/unbound/"
@@ -664,28 +660,6 @@
       {
         "text": "GitHub",
         "url": "https://github.com/0xERR0R/blocky"
-      }
-    ]
-  },
-  {
-    "page": "Adblock",
-    "section": "Adblocking",
-    "subsection": "DNS Adblocking",
-    "subsubsection": null,
-    "title": "⁠xdp.es DNS",
-    "url": "https://xdp.es/",
-    "description": "DNS Adblocking /",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "⁠xdp.es DNS",
-        "url": "https://xdp.es/"
-      },
-      {
-        "text": "GitHub",
-        "url": "https://github.com/Oihalitz/xdp-dns-evadeproxy"
       }
     ]
   },
@@ -980,6 +954,28 @@
     "section": "Adblocking",
     "subsection": "DNS Providers",
     "subsubsection": null,
+    "title": "⁠xdp.es DNS",
+    "url": "https://xdp.es/",
+    "description": "DNS Resolver /",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠xdp.es DNS",
+        "url": "https://xdp.es/"
+      },
+      {
+        "text": "GitHub",
+        "url": "https://github.com/Oihalitz/xdp-dns-evadeproxy"
+      }
+    ]
+  },
+  {
+    "page": "Adblock",
+    "section": "Adblocking",
+    "subsection": "DNS Providers",
+    "subsubsection": null,
     "title": "Rethink DNS Resolver",
     "url": "https://rethinkdns.com/configure",
     "description": "DNS Provider / Mix Multiple Blocklists / / /",
@@ -1072,24 +1068,6 @@
       {
         "text": "Discord",
         "url": "https://discord.gg/dns"
-      }
-    ]
-  },
-  {
-    "page": "Adblock",
-    "section": "Adblocking",
-    "subsection": "DNS Providers",
-    "subsubsection": null,
-    "title": "DNS Forge",
-    "url": "https://dnsforge.de/",
-    "description": "German DNS Servers with Four Filtering Levels",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "DNS Forge",
-        "url": "https://dnsforge.de/"
       }
     ]
   },
@@ -2391,7 +2369,7 @@
     "subsection": null,
     "subsubsection": null,
     "title": "People Over Papers",
-    "url": "https://iceout.org/en/",
+    "url": "https://www.peopleoverpapersmap.com/",
     "description": "or - ICE Activity Information / Maps",
     "starred": false,
     "third_party_index": false,
@@ -2399,7 +2377,7 @@
     "all_links": [
       {
         "text": "People Over Papers",
-        "url": "https://iceout.org/en/"
+        "url": "https://www.peopleoverpapersmap.com/"
       },
       {
         "text": "ICE Map",
@@ -2585,7 +2563,7 @@
       },
       {
         "text": "pluja's Awesome Privacy",
-        "url": "https://pluja.github.io/awesome-privacy/"
+        "url": "https://awesomeprivacy.org/"
       },
       {
         "text": "GitHub",
@@ -3248,24 +3226,6 @@
       {
         "text": "GitHub",
         "url": "https://github.com/center2055/OnionHop"
-      }
-    ]
-  },
-  {
-    "page": "Adblock",
-    "section": "Web Privacy",
-    "subsection": null,
-    "subsubsection": null,
-    "title": "Power Delete Suite",
-    "url": "https://github.com/j0be/PowerDeleteSuite",
-    "description": "Reddit Auto Post Delete",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Power Delete Suite",
-        "url": "https://github.com/j0be/PowerDeleteSuite"
       }
     ]
   },
@@ -7720,6 +7680,24 @@
     "section": "AI Chatbots",
     "subsection": "Official Model Sites",
     "subsubsection": null,
+    "title": "Google AI Mode",
+    "url": "https://google.com/aimode",
+    "description": "Gemini 4 Hydrogen (No Sign-Up)",
+    "starred": true,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "Google AI Mode",
+        "url": "https://google.com/aimode"
+      }
+    ]
+  },
+  {
+    "page": "Artificial-Intelligence",
+    "section": "AI Chatbots",
+    "subsection": "Official Model Sites",
+    "subsubsection": null,
     "title": "Google AI Studio",
     "url": "https://aistudio.google.com/app/prompts/new_chat",
     "description": "Gemini 4 Hydrogen / Google Sign-Up / / /",
@@ -7846,7 +7824,7 @@
     "subsubsection": null,
     "title": "⁠Z.ai",
     "url": "https://chat.z.ai/",
-    "description": "GLM 5.4 / GLM 5.3 Flash / Agent / Slides / Sign-Up / /",
+    "description": "GLM 5.3 Flash / Agent / Slides / Sign-Up / /",
     "starred": true,
     "third_party_index": false,
     "section_link": false,
@@ -7862,6 +7840,24 @@
       {
         "text": "GitHub",
         "url": "https://github.com/zai-org"
+      }
+    ]
+  },
+  {
+    "page": "Artificial-Intelligence",
+    "section": "AI Chatbots",
+    "subsection": "Official Model Sites",
+    "subsubsection": null,
+    "title": "⁠Ask Brave",
+    "url": "https://search.brave.com/ask",
+    "description": "Brave Leo",
+    "starred": true,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠Ask Brave",
+        "url": "https://search.brave.com/ask"
       }
     ]
   },
@@ -7890,7 +7886,7 @@
     "subsubsection": null,
     "title": "ChatGPT",
     "url": "https://chatgpt.com/",
-    "description": "GPT-6 Luna / / / / /",
+    "description": "GPT-5.6 Luna / / / / /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -8056,52 +8052,6 @@
     "section": "AI Chatbots",
     "subsection": "Official Model Sites",
     "subsubsection": null,
-    "title": "Claude",
-    "url": "https://claude.ai/",
-    "description": "Claude Sonnet 5.5 / Claude Haiku 5.5 / Requires Sign-Up + Sometimes Phone # / / / , / / /",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Claude",
-        "url": "https://claude.ai/"
-      },
-      {
-        "text": "Add Features",
-        "url": "https://github.com/Nagi-ovo/voyager"
-      },
-      {
-        "text": "Resources",
-        "url": "https://awesomeclaude.ai/"
-      },
-      {
-        "text": "Learning",
-        "url": "https://github.com/ComposioHQ/awesome-claude-skills"
-      },
-      {
-        "text": "2",
-        "url": "https://github.com/BehiSecc/awesome-claude-skills"
-      },
-      {
-        "text": "Usage Tracker",
-        "url": "https://github.com/lugia19/Claude-Usage-Extension"
-      },
-      {
-        "text": "Subreddit",
-        "url": "https://www.reddit.com/r/ClaudeAI/"
-      },
-      {
-        "text": "Discord",
-        "url": "https://discord.com/invite/6PPFFzqPDZ"
-      }
-    ]
-  },
-  {
-    "page": "Artificial-Intelligence",
-    "section": "AI Chatbots",
-    "subsection": "Official Model Sites",
-    "subsubsection": null,
     "title": "⁠Chat Motif",
     "url": "https://chat.motiftech.io/chat",
     "description": "Motif 3 / Unlimited",
@@ -8172,6 +8122,52 @@
     "section": "AI Chatbots",
     "subsection": "Official Model Sites",
     "subsubsection": null,
+    "title": "Claude",
+    "url": "https://claude.ai/",
+    "description": "Claude Sonnet 5.5 / Claude Haiku 5.5 / Requires Sign-Up + Sometimes Phone # / / / , / / /",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "Claude",
+        "url": "https://claude.ai/"
+      },
+      {
+        "text": "Add Features",
+        "url": "https://github.com/Nagi-ovo/voyager"
+      },
+      {
+        "text": "Resources",
+        "url": "https://awesomeclaude.ai/"
+      },
+      {
+        "text": "Learning",
+        "url": "https://github.com/ComposioHQ/awesome-claude-skills"
+      },
+      {
+        "text": "2",
+        "url": "https://github.com/BehiSecc/awesome-claude-skills"
+      },
+      {
+        "text": "Usage Tracker",
+        "url": "https://github.com/lugia19/Claude-Usage-Extension"
+      },
+      {
+        "text": "Subreddit",
+        "url": "https://www.reddit.com/r/ClaudeAI/"
+      },
+      {
+        "text": "Discord",
+        "url": "https://discord.com/invite/6PPFFzqPDZ"
+      }
+    ]
+  },
+  {
+    "page": "Artificial-Intelligence",
+    "section": "AI Chatbots",
+    "subsection": "Official Model Sites",
+    "subsubsection": null,
     "title": "⁠Ai2 Playground",
     "url": "https://playground.allenai.org/",
     "description": "Olmo 3.1 32B Think / No Sign-Up / Unlimited /",
@@ -8221,7 +8217,7 @@
     "subsection": "Official Model Sites",
     "subsubsection": null,
     "title": "Tencent AI Studio",
-    "url": "https://aistudio.tencent.com/",
+    "url": "https://aistudio.tencent.ai/",
     "description": "Hy4 / Unlimited / Sign-Up",
     "starred": false,
     "third_party_index": false,
@@ -8229,7 +8225,7 @@
     "all_links": [
       {
         "text": "Tencent AI Studio",
-        "url": "https://aistudio.tencent.com/"
+        "url": "https://aistudio.tencent.ai/"
       }
     ]
   },
@@ -8248,6 +8244,28 @@
       {
         "text": "⁠Inception",
         "url": "https://chat.inceptionlabs.ai/"
+      }
+    ]
+  },
+  {
+    "page": "Artificial-Intelligence",
+    "section": "AI Chatbots",
+    "subsection": "Multiple Model Sites",
+    "subsubsection": null,
+    "title": "Awesome AI Web Search",
+    "url": "https://github.com/felladrin/awesome-ai-web-search",
+    "description": ", - AI Search Engine Index",
+    "starred": false,
+    "third_party_index": true,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "Awesome AI Web Search",
+        "url": "https://github.com/felladrin/awesome-ai-web-search"
+      },
+      {
+        "text": "2",
+        "url": "https://huggingface.co/spaces/Felladrin/awesome-ai-web-search"
       }
     ]
   },
@@ -8448,58 +8466,110 @@
   {
     "page": "Artificial-Intelligence",
     "section": "AI Chatbots",
-    "subsection": "Specialized Chatbots",
+    "subsection": "Multiple Model Sites",
     "subsubsection": null,
-    "title": "Awesome AI Web Search",
-    "url": "https://github.com/felladrin/awesome-ai-web-search",
-    "description": ", - AI Search Engine Index",
+    "title": "⁠Sakana Chat",
+    "url": "https://chat.sakana.ai/",
+    "description": "Multiple Models",
     "starred": false,
-    "third_party_index": true,
+    "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
-        "text": "Awesome AI Web Search",
-        "url": "https://github.com/felladrin/awesome-ai-web-search"
+        "text": "⁠Sakana Chat",
+        "url": "https://chat.sakana.ai/"
+      }
+    ]
+  },
+  {
+    "page": "Artificial-Intelligence",
+    "section": "AI Chatbots",
+    "subsection": "Multiple Model Sites",
+    "subsubsection": null,
+    "title": "Perplexity",
+    "url": "https://www.perplexity.ai/",
+    "description": "Multiple Models / /",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "Perplexity",
+        "url": "https://www.perplexity.ai/"
       },
       {
-        "text": "2",
-        "url": "https://huggingface.co/spaces/Felladrin/awesome-ai-web-search"
+        "text": "Enhancements",
+        "url": "https://www.cplx.app/"
+      },
+      {
+        "text": "Discord",
+        "url": "https://discord.com/invite/perplexity-ai"
       }
     ]
   },
   {
     "page": "Artificial-Intelligence",
     "section": "AI Chatbots",
-    "subsection": "Specialized Chatbots",
+    "subsection": "Multiple Model Sites",
     "subsubsection": null,
-    "title": "Google AI Mode",
-    "url": "https://google.com/aimode",
-    "description": "AI Search / Gemini 4 Hydrogen (No Sign-Up)",
-    "starred": true,
+    "title": "Arena",
+    "url": "https://arena.ai/search/direct",
+    "description": "Multiple Models / Sign-Up / /",
+    "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
-        "text": "Google AI Mode",
-        "url": "https://google.com/aimode"
+        "text": "Arena",
+        "url": "https://arena.ai/search/direct"
+      },
+      {
+        "text": "X",
+        "url": "https://x.com/arena"
+      },
+      {
+        "text": "Discord",
+        "url": "https://discord.com/invite/lmarena"
       }
     ]
   },
   {
     "page": "Artificial-Intelligence",
     "section": "AI Chatbots",
-    "subsection": "Specialized Chatbots",
+    "subsection": "Multiple Model Sites",
     "subsubsection": null,
-    "title": "⁠Ask Brave",
-    "url": "https://search.brave.com/ask",
-    "description": "AI Search Engine",
-    "starred": true,
+    "title": "⁠Exa",
+    "url": "https://exa.ai/search",
+    "description": "Multiple Models",
+    "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
-        "text": "⁠Ask Brave",
-        "url": "https://search.brave.com/ask"
+        "text": "⁠Exa",
+        "url": "https://exa.ai/search"
+      }
+    ]
+  },
+  {
+    "page": "Artificial-Intelligence",
+    "section": "AI Chatbots",
+    "subsection": "Multiple Model Sites",
+    "subsubsection": null,
+    "title": "Vane",
+    "url": "https://github.com/ItzCrazyKns/Vane",
+    "description": "Multiple Models / Self-Hosted /",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "Vane",
+        "url": "https://github.com/ItzCrazyKns/Vane"
+      },
+      {
+        "text": "Discord",
+        "url": "https://discord.gg/26aArMy8tT"
       }
     ]
   },
@@ -8538,98 +8608,6 @@
       {
         "text": "Rytr",
         "url": "https://rytr.me/"
-      }
-    ]
-  },
-  {
-    "page": "Artificial-Intelligence",
-    "section": "AI Chatbots",
-    "subsection": "Specialized Chatbots",
-    "subsubsection": null,
-    "title": "Perplexity",
-    "url": "https://www.perplexity.ai/",
-    "description": "AI Search Engine / /",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Perplexity",
-        "url": "https://www.perplexity.ai/"
-      },
-      {
-        "text": "Enhancements",
-        "url": "https://www.cplx.app/"
-      },
-      {
-        "text": "Discord",
-        "url": "https://discord.com/invite/perplexity-ai"
-      }
-    ]
-  },
-  {
-    "page": "Artificial-Intelligence",
-    "section": "AI Chatbots",
-    "subsection": "Specialized Chatbots",
-    "subsubsection": null,
-    "title": "Arena",
-    "url": "https://arena.ai/search/direct",
-    "description": "AI Search Engine / Sign-Up / /",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Arena",
-        "url": "https://arena.ai/search/direct"
-      },
-      {
-        "text": "X",
-        "url": "https://x.com/arena"
-      },
-      {
-        "text": "Discord",
-        "url": "https://discord.com/invite/lmarena"
-      }
-    ]
-  },
-  {
-    "page": "Artificial-Intelligence",
-    "section": "AI Chatbots",
-    "subsection": "Specialized Chatbots",
-    "subsubsection": null,
-    "title": "⁠Exa",
-    "url": "https://exa.ai/search",
-    "description": "AI Search Engine",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "⁠Exa",
-        "url": "https://exa.ai/search"
-      }
-    ]
-  },
-  {
-    "page": "Artificial-Intelligence",
-    "section": "AI Chatbots",
-    "subsection": "Specialized Chatbots",
-    "subsubsection": null,
-    "title": "Vane",
-    "url": "https://github.com/ItzCrazyKns/Vane",
-    "description": "FOSS AI Search Engine / Self-Hosted /",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Vane",
-        "url": "https://github.com/ItzCrazyKns/Vane"
-      },
-      {
-        "text": "Discord",
-        "url": "https://discord.gg/26aArMy8tT"
       }
     ]
   },
@@ -8746,24 +8724,6 @@
       {
         "text": "Scinito",
         "url": "https://ekb.scinito.ai/ai/chat"
-      }
-    ]
-  },
-  {
-    "page": "Artificial-Intelligence",
-    "section": "AI Chatbots",
-    "subsection": "Specialized Chatbots",
-    "subsubsection": null,
-    "title": "⁠Sakana Chat",
-    "url": "https://chat.sakana.ai/",
-    "description": "Research Chatbot",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "⁠Sakana Chat",
-        "url": "https://chat.sakana.ai/"
       }
     ]
   },
@@ -12068,7 +12028,7 @@
     "subsubsection": null,
     "title": "MusicGen",
     "url": "https://github.com/facebookresearch/audiocraft/blob/main/docs/MUSICGEN.md",
-    "description": "No Sign-Up / /",
+    "description": "No Sign-Up /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -12078,30 +12038,8 @@
         "url": "https://github.com/facebookresearch/audiocraft/blob/main/docs/MUSICGEN.md"
       },
       {
-        "text": "Colab",
-        "url": "https://colab.research.google.com/drive/1ECmNEoXk8kvnLEMBMF2LY82E7XmIG4yu"
-      },
-      {
         "text": "Limits",
         "url": "https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/hugging-face-warning.md"
-      }
-    ]
-  },
-  {
-    "page": "Artificial-Intelligence",
-    "section": "Audio Generation",
-    "subsection": null,
-    "subsubsection": null,
-    "title": "Waveformer",
-    "url": "https://github.com/fofr/waveformer",
-    "description": null,
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Waveformer",
-        "url": "https://github.com/fofr/waveformer"
       }
     ]
   },
@@ -12312,7 +12250,7 @@
     "subsubsection": null,
     "title": "MMAudio",
     "url": "https://hkchengrex.com/MMAudio/",
-    "description": "Generate Audio for Silent Videos / / /",
+    "description": "Generate Audio for Silent Videos / /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -12324,10 +12262,6 @@
       {
         "text": "Demo",
         "url": "https://huggingface.co/spaces/hkchengrex/MMAudio"
-      },
-      {
-        "text": "Colab",
-        "url": "https://colab.research.google.com/drive/1TAaXCY2-kPk4xE4PwKB3EqFbSnkUuzZ8?usp=sharing"
       },
       {
         "text": "GitHub",
@@ -13018,7 +12952,7 @@
     "subsubsection": null,
     "title": "Audio-WebUI",
     "url": "https://github.com/gitmylo/audio-webui",
-    "description": "No Sign-Up / /",
+    "description": "No Sign-Up /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -13026,10 +12960,6 @@
       {
         "text": "Audio-WebUI",
         "url": "https://github.com/gitmylo/audio-webui"
-      },
-      {
-        "text": "Colab",
-        "url": "https://colab.research.google.com/github/gitmylo/audio-webui/blob/master/audio_webui_colab.ipynb"
       },
       {
         "text": "Discord",
@@ -13134,7 +13064,7 @@
     "subsubsection": null,
     "title": "Moe TTS",
     "url": "https://huggingface.co/spaces/skytnt/moe-tts",
-    "description": "No Sign-Up / /",
+    "description": "No Sign-Up /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -13142,10 +13072,6 @@
       {
         "text": "Moe TTS",
         "url": "https://huggingface.co/spaces/skytnt/moe-tts"
-      },
-      {
-        "text": "Colab",
-        "url": "https://colab.research.google.com/drive/14Pb8lpmwZL-JI5Ub6jpG4sz2-8KS0kbS?usp=sharing"
       },
       {
         "text": "Limits",
@@ -13628,7 +13554,7 @@
     "subsubsection": null,
     "title": "AI Price Compare",
     "url": "https://countless.dev/",
-    "description": ", / , / / or - AI / LLM API Price Comparisons",
+    "description": ", , / , / / or - AI / LLM API Price Comparisons",
     "starred": false,
     "third_party_index": true,
     "section_link": false,
@@ -13636,6 +13562,10 @@
       {
         "text": "AI Price Compare",
         "url": "https://countless.dev/"
+      },
+      {
+        "text": "AI Plan Value",
+        "url": "https://melo-foundation.github.io/ai-plan-value/"
       },
       {
         "text": "LLM Pricing",
@@ -14934,10 +14864,46 @@
     "section": "AI Benchmarks",
     "subsection": "Coding Benchmarks",
     "subsubsection": null,
+    "title": "WebDev Arena",
+    "url": "https://arena.ai/leaderboard/code/webdev",
+    "description": "Web Development AI Leaderboard / Benchmarks",
+    "starred": true,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "WebDev Arena",
+        "url": "https://arena.ai/leaderboard/code/webdev"
+      }
+    ]
+  },
+  {
+    "page": "Artificial-Intelligence",
+    "section": "AI Benchmarks",
+    "subsection": "Coding Benchmarks",
+    "subsubsection": null,
+    "title": "Vals AI",
+    "url": "https://www.vals.ai/",
+    "description": "AI Leaderboards / Real-World Benchmarks / Coding",
+    "starred": true,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "Vals AI",
+        "url": "https://www.vals.ai/"
+      }
+    ]
+  },
+  {
+    "page": "Artificial-Intelligence",
+    "section": "AI Benchmarks",
+    "subsection": "Coding Benchmarks",
+    "subsubsection": null,
     "title": "DeepSWE",
     "url": "https://deepswe.datacurve.ai/",
-    "description": "Coding AI Leaderboard / Benchmarks /",
-    "starred": true,
+    "description": "Software Engineering AI Leaderboard / Benchmarks /",
+    "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
@@ -14956,74 +14922,20 @@
     "section": "AI Benchmarks",
     "subsection": "Coding Benchmarks",
     "subsubsection": null,
-    "title": "SWEBench",
+    "title": "SWE-bench",
     "url": "https://www.swebench.com/",
     "description": "Software Engineering AI Leaderboard / Benchmarks /",
-    "starred": true,
+    "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
-        "text": "SWEBench",
+        "text": "SWE-bench",
         "url": "https://www.swebench.com/"
       },
       {
         "text": "GitHub",
         "url": "https://github.com/princeton-nlp/SWE-bench"
-      }
-    ]
-  },
-  {
-    "page": "Artificial-Intelligence",
-    "section": "AI Benchmarks",
-    "subsection": "Coding Benchmarks",
-    "subsubsection": null,
-    "title": "WebDev Arena",
-    "url": "https://arena.ai/leaderboard/code/webdev",
-    "description": "Coding AI Leaderboard / Benchmarks",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "WebDev Arena",
-        "url": "https://arena.ai/leaderboard/code/webdev"
-      }
-    ]
-  },
-  {
-    "page": "Artificial-Intelligence",
-    "section": "AI Benchmarks",
-    "subsection": "Coding Benchmarks",
-    "subsubsection": null,
-    "title": "Aider LLM Leaderboards",
-    "url": "https://aider.chat/docs/leaderboards/",
-    "description": "Coding AI Leaderboard / Benchmarks",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Aider LLM Leaderboards",
-        "url": "https://aider.chat/docs/leaderboards/"
-      }
-    ]
-  },
-  {
-    "page": "Artificial-Intelligence",
-    "section": "AI Benchmarks",
-    "subsection": "Coding Benchmarks",
-    "subsubsection": null,
-    "title": "⁠Vals AI",
-    "url": "https://www.vals.ai/",
-    "description": "Coding AI Leaderboard / Benchmarks",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "⁠Vals AI",
-        "url": "https://www.vals.ai/"
       }
     ]
   },
@@ -21614,6 +21526,24 @@
     "section": "Science / Math",
     "subsection": "Math",
     "subsubsection": null,
+    "title": "⁠MathNet",
+    "url": "https://mathnet.mit.edu/",
+    "description": "Math Equations / Problems",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠MathNet",
+        "url": "https://mathnet.mit.edu/"
+      }
+    ]
+  },
+  {
+    "page": "Educational",
+    "section": "Science / Math",
+    "subsection": "Math",
+    "subsubsection": null,
     "title": "Matthen",
     "url": "https://blog.matthen.com/",
     "description": "Math Animations",
@@ -21990,24 +21920,6 @@
       {
         "text": "Coolmath Games",
         "url": "https://www.coolmathgames.com/c/number-games"
-      }
-    ]
-  },
-  {
-    "page": "Educational",
-    "section": "Science / Math",
-    "subsection": "Math",
-    "subsubsection": null,
-    "title": "⁠MathNet",
-    "url": "https://mathnet.mit.edu/",
-    "description": "Math Equations / Problems",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "⁠MathNet",
-        "url": "https://mathnet.mit.edu/"
       }
     ]
   },
@@ -24872,6 +24784,24 @@
     "section": "Science / Math",
     "subsection": "Med School",
     "subsubsection": null,
+    "title": "⁠Student Doctor Network",
+    "url": "https://forums.studentdoctor.net/forums/",
+    "description": "Student Doctor Forums",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠Student Doctor Network",
+        "url": "https://forums.studentdoctor.net/forums/"
+      }
+    ]
+  },
+  {
+    "page": "Educational",
+    "section": "Science / Math",
+    "subsection": "Med School",
+    "subsubsection": null,
     "title": "MDCalc",
     "url": "https://www.mdcalc.com/",
     "description": ", or - Medical Reference Sites / Tools",
@@ -25032,7 +24962,7 @@
     "subsubsection": null,
     "title": "University of Minnesota Histology",
     "url": "https://www.histologyguide.org/index.html",
-    "description": "Histology Guides",
+    "description": "or - Histology Guides",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -25040,6 +24970,10 @@
       {
         "text": "University of Minnesota Histology",
         "url": "https://www.histologyguide.org/index.html"
+      },
+      {
+        "text": "⁠The Histology Guide",
+        "url": "https://histology.leeds.ac.uk/"
       }
     ]
   },
@@ -54648,42 +54582,16 @@
     "section": "Special Interest",
     "subsection": "Decomps / Ports",
     "subsubsection": null,
-    "title": "IOQuake3",
-    "url": "https://github.com/ioquake/ioq3",
-    "description": "Quake 3 Source Port /",
+    "title": "⁠Lantern Engine",
+    "url": "https://github.com/Awakenchan/LanternEngine",
+    "description": "Bloodborne Port / Windows, Linux",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
-        "text": "IOQuake3",
-        "url": "https://github.com/ioquake/ioq3"
-      },
-      {
-        "text": "Discord",
-        "url": "https://discord.gg/YY9UvMHGYb"
-      }
-    ]
-  },
-  {
-    "page": "Gaming",
-    "section": "Special Interest",
-    "subsection": "Decomps / Ports",
-    "subsubsection": null,
-    "title": "YQuake2",
-    "url": "https://www.yamagi.org/quake2/",
-    "description": "Quake 2 Source Port /",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "YQuake2",
-        "url": "https://www.yamagi.org/quake2/"
-      },
-      {
-        "text": "GitHub",
-        "url": "https://github.com/yquake2/yquake2"
+        "text": "⁠Lantern Engine",
+        "url": "https://github.com/Awakenchan/LanternEngine"
       }
     ]
   },
@@ -54818,6 +54726,50 @@
       {
         "text": "Wiicompiled",
         "url": "https://github.com/patchzyy/wiicompiled"
+      }
+    ]
+  },
+  {
+    "page": "Gaming",
+    "section": "Special Interest",
+    "subsection": "Decomps / Ports",
+    "subsubsection": null,
+    "title": "IOQuake3",
+    "url": "https://github.com/ioquake/ioq3",
+    "description": "Quake 3 Source Port /",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "IOQuake3",
+        "url": "https://github.com/ioquake/ioq3"
+      },
+      {
+        "text": "Discord",
+        "url": "https://discord.gg/YY9UvMHGYb"
+      }
+    ]
+  },
+  {
+    "page": "Gaming",
+    "section": "Special Interest",
+    "subsection": "Decomps / Ports",
+    "subsubsection": null,
+    "title": "YQuake2",
+    "url": "https://www.yamagi.org/quake2/",
+    "description": "Quake 2 Source Port /",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "YQuake2",
+        "url": "https://www.yamagi.org/quake2/"
+      },
+      {
+        "text": "GitHub",
+        "url": "https://github.com/yquake2/yquake2"
       }
     ]
   },
@@ -59144,6 +59096,24 @@
       {
         "text": "⁠CHD Station",
         "url": "https://chdstation.com/"
+      }
+    ]
+  },
+  {
+    "page": "Gaming",
+    "section": "Emulation / ROMs",
+    "subsection": "Playstation ROMs",
+    "subsubsection": null,
+    "title": "⁠PS2 CHD",
+    "url": "https://ps2chd.com/",
+    "description": "ROMs / PS2",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠PS2 CHD",
+        "url": "https://ps2chd.com/"
       }
     ]
   },
@@ -77558,6 +77528,36 @@
     "section": "Linux Apps",
     "subsection": "Linux Gaming",
     "subsubsection": null,
+    "title": "⁠Nightcap",
+    "url": "https://coderdayton.github.io/nightcap/",
+    "description": "Roblox on Linux / / /",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠Nightcap",
+        "url": "https://coderdayton.github.io/nightcap/"
+      },
+      {
+        "text": "Vinegar (Studio Only)",
+        "url": "https://vinegarhq.org/"
+      },
+      {
+        "text": "Discord",
+        "url": "https://discord.com/invite/DbAUG9hBFU"
+      },
+      {
+        "text": "GitHub",
+        "url": "https://github.com/CoderDayton/nightcap"
+      }
+    ]
+  },
+  {
+    "page": "Linux",
+    "section": "Linux Apps",
+    "subsection": "Linux Gaming",
+    "subsubsection": null,
     "title": "⁠LVRA Wiki",
     "url": "https://vronlinux.org/",
     "description": "Linux VR Gaming Guides",
@@ -77928,36 +77928,6 @@
       {
         "text": "⁠osu-winello",
         "url": "https://github.com/NelloKudo/osu-winello/"
-      }
-    ]
-  },
-  {
-    "page": "Linux",
-    "section": "Linux Apps",
-    "subsection": "Linux Gaming",
-    "subsubsection": null,
-    "title": "⁠Nightcap",
-    "url": "https://coderdayton.github.io/nightcap/",
-    "description": "Roblox on Linux / / /",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "⁠Nightcap",
-        "url": "https://coderdayton.github.io/nightcap/"
-      },
-      {
-        "text": "Vinegar (Studio Only)",
-        "url": "https://vinegarhq.org/"
-      },
-      {
-        "text": "Discord",
-        "url": "https://discord.com/invite/DbAUG9hBFU"
-      },
-      {
-        "text": "GitHub",
-        "url": "https://github.com/CoderDayton/nightcap"
       }
     ]
   },
@@ -88010,24 +87980,6 @@
     "section": "Indexes",
     "subsection": null,
     "subsubsection": null,
-    "title": "FMHY Android",
-    "url": "https://github.com/omeg4-dev/fmhy-android",
-    "description": "FMHY Android App",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "FMHY Android",
-        "url": "https://github.com/omeg4-dev/fmhy-android"
-      }
-    ]
-  },
-  {
-    "page": "Misc",
-    "section": "Indexes",
-    "subsection": null,
-    "subsubsection": null,
     "title": "Track Awesome List",
     "url": "https://www.trackawesomelist.com/",
     "description": "Daily Awesome List Updates",
@@ -88504,6 +88456,24 @@
       {
         "text": "Websites From Hell",
         "url": "https://websitesfromhell.net/"
+      }
+    ]
+  },
+  {
+    "page": "Misc",
+    "section": "Indexes",
+    "subsection": null,
+    "subsubsection": null,
+    "title": "FMHY Android",
+    "url": "https://github.com/omeg4-dev/fmhy-android",
+    "description": "FMHY Android App",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "FMHY Android",
+        "url": "https://github.com/omeg4-dev/fmhy-android"
       }
     ]
   },
@@ -95671,7 +95641,7 @@
     "subsection": "Navigation / Transport",
     "subsubsection": null,
     "title": "People Over Papers",
-    "url": "https://iceout.org/en/",
+    "url": "https://www.peopleoverpapersmap.com/",
     "description": "or - ICE Activity Information / Maps",
     "starred": false,
     "third_party_index": false,
@@ -95679,7 +95649,7 @@
     "all_links": [
       {
         "text": "People Over Papers",
-        "url": "https://iceout.org/en/"
+        "url": "https://www.peopleoverpapersmap.com/"
       },
       {
         "text": "ICE Map",
@@ -111188,6 +111158,24 @@
       {
         "text": "Timer",
         "url": "https://klaster1.github.io/timer-5"
+      }
+    ]
+  },
+  {
+    "page": "Misc",
+    "section": "Useful Sites",
+    "subsection": "Productivity / Time Tracking",
+    "subsubsection": null,
+    "title": "⁠Skykeep",
+    "url": "https://github.com/YashwanthKamireddi/Skykeep",
+    "description": "Use iCloud on Non-Apple Platforms / Windows, Linux, Android",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠Skykeep",
+        "url": "https://github.com/YashwanthKamireddi/Skykeep"
       }
     ]
   },
@@ -135320,7 +135308,7 @@
     "subsubsection": null,
     "title": "⁠VyseTV",
     "url": "https://vysetv.cc/",
-    "description": "Movies / TV / Anime / /",
+    "description": "Movies / TV / Anime / / /",
     "starred": true,
     "third_party_index": false,
     "section_link": false,
@@ -135336,6 +135324,10 @@
       {
         "text": "GitLab",
         "url": "https://gitlab.com/ayman707-ux/vysetv"
+      },
+      {
+        "text": "GitHub",
+        "url": "https://github.com/ayman700-UX/VyseTV"
       }
     ]
   },
@@ -136682,7 +136674,7 @@
     "subsubsection": null,
     "title": "⁠VyseTV",
     "url": "https://vysetv.cc/",
-    "description": "TV / Sports / /",
+    "description": "TV / Sports / / /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -136698,6 +136690,10 @@
       {
         "text": "GitLab",
         "url": "https://gitlab.com/ayman707-ux/vysetv"
+      },
+      {
+        "text": "GitHub",
+        "url": "https://github.com/ayman700-UX/VyseTV"
       }
     ]
   },
@@ -142990,32 +142986,6 @@
     "section": "iOS Streaming",
     "subsection": null,
     "subsubsection": null,
-    "title": "Shiopa Mobile",
-    "url": "https://help.shiopa.com/docs/",
-    "description": "Movies / TV / Anime / /",
-    "starred": true,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Shiopa Mobile",
-        "url": "https://help.shiopa.com/docs/"
-      },
-      {
-        "text": "Telegram",
-        "url": "https://t.me/poprink"
-      },
-      {
-        "text": "Discord",
-        "url": "https://discord.gg/PExYdyjCK4"
-      }
-    ]
-  },
-  {
-    "page": "Mobile",
-    "section": "iOS Streaming",
-    "subsection": null,
-    "subsubsection": null,
     "title": "⁠Nuvio",
     "url": "https://github.com/NuvioMedia/NuvioMobile",
     "description": "or / / / / or / - Movies / TV / Anime /",
@@ -143066,9 +143036,35 @@
     "section": "iOS Streaming",
     "subsection": null,
     "subsubsection": null,
+    "title": "Shiopa Mobile",
+    "url": "https://help.shiopa.com/docs/",
+    "description": "Movies / TV / Anime / /",
+    "starred": true,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "Shiopa Mobile",
+        "url": "https://help.shiopa.com/docs/"
+      },
+      {
+        "text": "Telegram",
+        "url": "https://t.me/poprink"
+      },
+      {
+        "text": "Discord",
+        "url": "https://discord.gg/PExYdyjCK4"
+      }
+    ]
+  },
+  {
+    "page": "Mobile",
+    "section": "iOS Streaming",
+    "subsection": null,
+    "subsubsection": null,
     "title": "⁠VyseTV",
     "url": "https://vysetv.cc/",
-    "description": "Movies / TV / Anime / /",
+    "description": "Movies / TV / Anime / / /",
     "starred": true,
     "third_party_index": false,
     "section_link": false,
@@ -143084,6 +143080,10 @@
       {
         "text": "GitLab",
         "url": "https://gitlab.com/ayman707-ux/vysetv"
+      },
+      {
+        "text": "GitHub",
+        "url": "https://github.com/ayman700-UX/VyseTV"
       }
     ]
   },
@@ -149831,6 +149831,24 @@
   },
   {
     "page": "Music",
+    "section": "Radio Streaming",
+    "subsection": "Lofi Radio",
+    "subsubsection": null,
+    "title": "Coding Cat",
+    "url": "https://hostrider.com/",
+    "description": "Lofi Radio / Nyan Cat's Cousin",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "Coding Cat",
+        "url": "https://hostrider.com/"
+      }
+    ]
+  },
+  {
+    "page": "Music",
     "section": "Spotify Tools",
     "subsection": null,
     "subsubsection": null,
@@ -150036,16 +150054,16 @@
     "section": "Spotify Tools",
     "subsection": null,
     "subsubsection": null,
-    "title": "⁠Spotify Karaoke",
-    "url": "https://github.com/haroldalan/spotify-karaoke",
-    "description": "Fetching, Romanization & Translation for Web Player Lyrics",
+    "title": "Singable",
+    "url": "https://github.com/haroldalan/singable",
+    "description": "Romanization, Translation & Fetching for Spotify Web Player Lyrics",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
-        "text": "⁠Spotify Karaoke",
-        "url": "https://github.com/haroldalan/spotify-karaoke"
+        "text": "Singable",
+        "url": "https://github.com/haroldalan/singable"
       }
     ]
   },
@@ -154948,13 +154966,17 @@
     "section": "Media Soundtracks",
     "subsection": "Game Soundtracks",
     "subsubsection": null,
-    "title": "⁠GTA Radio",
-    "url": "https://gtaradio.net/",
-    "description": "or - GTA Radio Stations",
+    "title": "GTA Music",
+    "url": "https://gtamusic.fun/",
+    "description": ", or - GTA Radio Stations",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
+      {
+        "text": "GTA Music",
+        "url": "https://gtamusic.fun/"
+      },
       {
         "text": "⁠GTA Radio",
         "url": "https://gtaradio.net/"
@@ -159476,16 +159498,16 @@
     "section": "Audio Tools",
     "subsection": "Karaoke / Synced Lyrics",
     "subsubsection": null,
-    "title": "⁠Spotify Karaoke",
-    "url": "https://github.com/haroldalan/spotify-karaoke",
-    "description": "Karaoke, Romanization + Translation for Spotify Web Player Lyrics",
+    "title": "⁠Singable",
+    "url": "https://github.com/haroldalan/singable",
+    "description": "Word-by-Word Synced Lyrics, Romanization & Translation for Spotify Web Player",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
-        "text": "⁠Spotify Karaoke",
-        "url": "https://github.com/haroldalan/spotify-karaoke"
+        "text": "⁠Singable",
+        "url": "https://github.com/haroldalan/singable"
       }
     ]
   },
@@ -163288,7 +163310,7 @@
     "subsubsection": null,
     "title": "⁠VyseTV",
     "url": "https://vysetv.cc/",
-    "description": "All Platforms / /",
+    "description": "All Platforms / / /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -163304,6 +163326,10 @@
       {
         "text": "GitLab",
         "url": "https://gitlab.com/ayman707-ux/vysetv"
+      },
+      {
+        "text": "GitHub",
+        "url": "https://github.com/ayman700-UX/VyseTV"
       }
     ]
   },
@@ -163784,24 +163810,6 @@
       {
         "text": "dohadictionary",
         "url": "https://www.dohadictionary.org/"
-      }
-    ]
-  },
-  {
-    "page": "Non-Eng",
-    "section": "Arabic / العربية",
-    "subsection": "Reading / القراءة",
-    "subsubsection": null,
-    "title": "Mo3jam",
-    "url": "https://ar.mo3jam.com",
-    "description": "Colloquial / Slang Dictionary",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Mo3jam",
-        "url": "https://ar.mo3jam.com"
       }
     ]
   },
@@ -169088,6 +169096,24 @@
     "section": "French / Français",
     "subsection": "Streaming",
     "subsubsection": null,
+    "title": "Movix",
+    "url": "https://movix.online/",
+    "description": "Movies / TV / Anime",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "Movix",
+        "url": "https://movix.online/"
+      }
+    ]
+  },
+  {
+    "page": "Non-Eng",
+    "section": "French / Français",
+    "subsection": "Streaming",
+    "subsubsection": null,
     "title": "dulourd",
     "url": "https://www.dulourd.boo/",
     "description": "Movies / TV / Geoblocked",
@@ -172240,6 +172266,24 @@
       {
         "text": "BollyMod",
         "url": "https://bollymod.study/"
+      }
+    ]
+  },
+  {
+    "page": "Non-Eng",
+    "section": "Indian Languages",
+    "subsection": "Downloading",
+    "subsubsection": null,
+    "title": "⁠DownloadHub",
+    "url": "https://d3.downloadhub.tw/",
+    "description": "Movie / TV / 4K / HEVC",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠DownloadHub",
+        "url": "https://d3.downloadhub.tw/"
       }
     ]
   },
@@ -183930,7 +183974,7 @@
     "subsubsection": null,
     "title": "⁠VyseTV",
     "url": "https://vysetv.cc/",
-    "description": "All Platforms / /",
+    "description": "All Platforms / / /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -183946,6 +183990,10 @@
       {
         "text": "GitLab",
         "url": "https://gitlab.com/ayman707-ux/vysetv"
+      },
+      {
+        "text": "GitHub",
+        "url": "https://github.com/ayman700-UX/VyseTV"
       }
     ]
   },
@@ -190546,7 +190594,7 @@
     "subsubsection": null,
     "title": "⁠VyseTV",
     "url": "https://vysetv.cc/",
-    "description": "Ebook Reader / Windows, macOS, Linux, Android, iOS / /",
+    "description": "Ebook Reader / Windows, macOS, Linux, Android, iOS / / /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -190562,6 +190610,10 @@
       {
         "text": "GitLab",
         "url": "https://gitlab.com/ayman707-ux/vysetv"
+      },
+      {
+        "text": "GitHub",
+        "url": "https://github.com/ayman700-UX/VyseTV"
       }
     ]
   },
@@ -194314,7 +194366,7 @@
     "subsubsection": null,
     "title": "audiobook-dl",
     "url": "https://github.com/jo1gi/audiobook-dl",
-    "description": "or / / - Audiobook Download Apps",
+    "description": "or / / / - Audiobook Download Apps",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -194334,6 +194386,10 @@
       {
         "text": "GitLab",
         "url": "https://gitlab.com/ayman707-ux/vysetv"
+      },
+      {
+        "text": "GitHub",
+        "url": "https://github.com/ayman700-UX/VyseTV"
       }
     ]
   },
@@ -194570,7 +194626,7 @@
     "subsubsection": null,
     "title": "⁠VyseTV",
     "url": "https://vysetv.cc/",
-    "description": "Audiobook App / Windows, macOS, Linux, Android, iOS / /",
+    "description": "Audiobook App / Windows, macOS, Linux, Android, iOS / / /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -194586,6 +194642,10 @@
       {
         "text": "GitLab",
         "url": "https://gitlab.com/ayman707-ux/vysetv"
+      },
+      {
+        "text": "GitHub",
+        "url": "https://github.com/ayman700-UX/VyseTV"
       }
     ]
   },
@@ -196644,7 +196704,7 @@
     "subsubsection": null,
     "title": "⁠VyseTV",
     "url": "https://vysetv.cc/",
-    "description": "Manga Reader / /",
+    "description": "Manga Reader / / /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -196660,6 +196720,10 @@
       {
         "text": "GitLab",
         "url": "https://gitlab.com/ayman707-ux/vysetv"
+      },
+      {
+        "text": "GitHub",
+        "url": "https://github.com/ayman700-UX/VyseTV"
       }
     ]
   },
@@ -206322,7 +206386,7 @@
     "subsubsection": null,
     "title": "design-resources-for-developers",
     "url": "https://github.com/bradtraversy/design-resources-for-developers",
-    "description": ", , , , , , , , , / / , , , , , , , , , , , , , ,",
+    "description": ", , , , , , , , , / / , , , , , , , , , , , , ,",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -206410,10 +206474,6 @@
       {
         "text": "all 4 designer",
         "url": "https://t.me/all4designer"
-      },
-      {
-        "text": "GFXMountain",
-        "url": "https://gfxmountain.com/"
       },
       {
         "text": "degreeless",
@@ -210226,28 +210286,6 @@
     "section": "Streaming Sites",
     "subsection": "Stream Aggregators",
     "subsubsection": null,
-    "title": "PopcornMovies",
-    "url": "https://popcornmovies.st/",
-    "description": "or - 4K / External Subs / Ad-Toggle",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "PopcornMovies",
-        "url": "https://popcornmovies.st/"
-      },
-      {
-        "text": "BingeBox",
-        "url": "https://bingebox.ac/"
-      }
-    ]
-  },
-  {
-    "page": "Streaming",
-    "section": "Streaming Sites",
-    "subsection": "Stream Aggregators",
-    "subsubsection": null,
     "title": "Atlantic",
     "url": "https://atlantic.bz/",
     "description": "or - 4K / Dual Audio / External Subs / Ad-Toggle /",
@@ -210556,44 +210594,20 @@
     "section": "Streaming Sites",
     "subsection": "Stream Aggregators",
     "subsubsection": null,
-    "title": "Rive",
-    "url": "https://www.rivestream.app/",
-    "description": ", , , or , - 4K / Dual Audio / External Subs / Ad-Toggle / /",
-    "starred": true,
+    "title": "PopcornMovies",
+    "url": "https://popcornmovies.st/",
+    "description": "or - 4K / External Subs / Ad-Toggle",
+    "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
-        "text": "Rive",
-        "url": "https://www.rivestream.app/"
+        "text": "PopcornMovies",
+        "url": "https://popcornmovies.st/"
       },
       {
-        "text": "2",
-        "url": "https://rivestream.st/"
-      },
-      {
-        "text": "3",
-        "url": "https://rivestream.pro/"
-      },
-      {
-        "text": "4",
-        "url": "https://rivestream.cz/"
-      },
-      {
-        "text": "CorsFlix",
-        "url": "https://watch.corsflix.net"
-      },
-      {
-        "text": "2",
-        "url": "https://watch.corsflix.dpdns.org"
-      },
-      {
-        "text": "Status",
-        "url": "https://rentry.co/rivestream"
-      },
-      {
-        "text": "Discord",
-        "url": "https://discord.gg/6xJmJja8fV"
+        "text": "BingeBox",
+        "url": "https://bingebox.ac/"
       }
     ]
   },
@@ -210892,6 +210906,74 @@
     "section": "Streaming Sites",
     "subsection": "Stream Aggregators",
     "subsubsection": null,
+    "title": "Rive",
+    "url": "https://www.rivestream.app/",
+    "description": ", , , or , - 4K / Dual Audio / External Subs / Ad-Toggle / /",
+    "starred": true,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "Rive",
+        "url": "https://www.rivestream.app/"
+      },
+      {
+        "text": "2",
+        "url": "https://rivestream.st/"
+      },
+      {
+        "text": "3",
+        "url": "https://rivestream.pro/"
+      },
+      {
+        "text": "4",
+        "url": "https://rivestream.cz/"
+      },
+      {
+        "text": "CorsFlix",
+        "url": "https://watch.corsflix.net"
+      },
+      {
+        "text": "2",
+        "url": "https://watch.corsflix.dpdns.org"
+      },
+      {
+        "text": "Status",
+        "url": "https://rentry.co/rivestream"
+      },
+      {
+        "text": "Discord",
+        "url": "https://discord.gg/6xJmJja8fV"
+      }
+    ]
+  },
+  {
+    "page": "Streaming",
+    "section": "Streaming Sites",
+    "subsection": "Stream Aggregators",
+    "subsubsection": null,
+    "title": "Sleepy",
+    "url": "https://sleepy.lat/",
+    "description": "4K / External Subs / Pop up + Redirect Free /",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "Sleepy",
+        "url": "https://sleepy.lat/"
+      },
+      {
+        "text": "Discord",
+        "url": "https://discord.gg/uqHZy7NPRt"
+      }
+    ]
+  },
+  {
+    "page": "Streaming",
+    "section": "Streaming Sites",
+    "subsection": "Stream Aggregators",
+    "subsubsection": null,
     "title": "Lightflix",
     "url": "https://lightflix.app/",
     "description": "or - 4K / Dual Audio / External Subs / Ad-Toggle",
@@ -210980,28 +211062,6 @@
       {
         "text": "Discord",
         "url": "https://discord.gg/kZWYkvuGhM"
-      }
-    ]
-  },
-  {
-    "page": "Streaming",
-    "section": "Streaming Sites",
-    "subsection": "Stream Aggregators",
-    "subsubsection": null,
-    "title": "Sleepy",
-    "url": "https://sleepy.lat/",
-    "description": "4K / External Subs / Pop up + Redirect Free /",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Sleepy",
-        "url": "https://sleepy.lat/"
-      },
-      {
-        "text": "Discord",
-        "url": "https://discord.gg/uqHZy7NPRt"
       }
     ]
   },
@@ -211410,7 +211470,7 @@
     "subsubsection": null,
     "title": "CinemaOS",
     "url": "https://cinemaos.live/",
-    "description": ", , , - 1080p / Dual Audio / External Subs / Ad-Toggle /",
+    "description": ", , , - 4K / Dual Audio / External Subs / Ad-Toggle /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -212164,6 +212224,24 @@
     "section": "Streaming Sites",
     "subsection": "Dedicated-Server",
     "subsubsection": null,
+    "title": "LE MOVIE",
+    "url": "https://lemovie.site/",
+    "description": "4K / Dual Audio / Pop up + Redirect Free",
+    "starred": true,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "LE MOVIE",
+        "url": "https://lemovie.site/"
+      }
+    ]
+  },
+  {
+    "page": "Streaming",
+    "section": "Streaming Sites",
+    "subsection": "Dedicated-Server",
+    "subsubsection": null,
     "title": "NEPU",
     "url": "https://nepu.io/",
     "description": ", , - 4K / /",
@@ -212198,16 +212276,20 @@
     "section": "Streaming Sites",
     "subsection": "Dedicated-Server",
     "subsubsection": null,
-    "title": "LE MOVIE",
-    "url": "https://lemovie.site/",
-    "description": "720p / Dual Audio / Pop up + Redirect Free",
+    "title": "EE3",
+    "url": "https://ee3.me/",
+    "description": "or - 1080p / Pop up + Redirect Free / Invite Codes: mpgh or 1hack / Requires Sign-Up",
     "starred": true,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
-        "text": "LE MOVIE",
-        "url": "https://lemovie.site/"
+        "text": "EE3",
+        "url": "https://ee3.me/"
+      },
+      {
+        "text": "RIPS",
+        "url": "https://rips.cc/"
       }
     ]
   },
@@ -212795,7 +212877,7 @@
       },
       {
         "text": "4K Note",
-        "url": "https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1shows-note.md"
+        "url": "https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1wave-note.md"
       }
     ]
   },
@@ -213772,7 +213854,7 @@
     "subsubsection": null,
     "title": "⁠SPELUNKR",
     "url": "https://spelunkr.tv/",
-    "description": "Cable TV Style Internet Archive Stream Browser /",
+    "description": "or - Cable TV Style Archive Stream Browsers",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -213784,6 +213866,10 @@
       {
         "text": "Discord",
         "url": "https://discord.gg/QhtW9DcRR3"
+      },
+      {
+        "text": "⁠BackWhenTV",
+        "url": "https://www.backwhentv.com/tv/"
       }
     ]
   },
@@ -216028,7 +216114,7 @@
     "subsubsection": null,
     "title": "⁠MeguAnimes",
     "url": "https://meguanime.com/",
-    "description": "Sub / Dub / Auto-Next",
+    "description": "Sub / Dub / Auto-Next /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -216036,6 +216122,10 @@
       {
         "text": "⁠MeguAnimes",
         "url": "https://meguanime.com/"
+      },
+      {
+        "text": "Discord",
+        "url": "https://discord.gg/meguanime"
       }
     ]
   },
@@ -219923,11 +220013,11 @@
       },
       {
         "text": "Mirrors",
-        "url": "https://futxtv.indevs.in/"
+        "url": "https://mirrors.futx.fs.kg/"
       },
       {
         "text": "Discord",
-        "url": "https://discord.gg/UzHzerb6XY"
+        "url": "https://discord.gg/awqDT7c7z4"
       }
     ]
   },
@@ -219972,6 +220062,50 @@
       {
         "text": "LiveTV",
         "url": "https://livetv.sx/enx/"
+      }
+    ]
+  },
+  {
+    "page": "Streaming",
+    "section": "Live TV / Sports",
+    "subsection": "Live Sports",
+    "subsubsection": null,
+    "title": "⁠ScoreZone TV",
+    "url": "https://scorezone.cv/",
+    "description": null,
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠ScoreZone TV",
+        "url": "https://scorezone.cv/"
+      }
+    ]
+  },
+  {
+    "page": "Streaming",
+    "section": "Live TV / Sports",
+    "subsection": "Live Sports",
+    "subsubsection": null,
+    "title": "Reedstreams",
+    "url": "https://reedstreams.pk/",
+    "description": ", - Stream Aggregator /",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "Reedstreams",
+        "url": "https://reedstreams.pk/"
+      },
+      {
+        "text": "2",
+        "url": "https://reedstreams.st/"
+      },
+      {
+        "text": "Mirrors",
+        "url": "https://reedstreams.link/"
       }
     ]
   },
@@ -220060,32 +220194,6 @@
       {
         "text": "Discord",
         "url": "https://discord.gg/qc4jksxk7a"
-      }
-    ]
-  },
-  {
-    "page": "Streaming",
-    "section": "Live TV / Sports",
-    "subsection": "Live Sports",
-    "subsubsection": null,
-    "title": "Reedstreams",
-    "url": "https://reedstreams.to/",
-    "description": ", - Stream Aggregator /",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Reedstreams",
-        "url": "https://reedstreams.to/"
-      },
-      {
-        "text": "2",
-        "url": "https://reedstreams.st/"
-      },
-      {
-        "text": "Mirrors",
-        "url": "https://reedstreams.link/"
       }
     ]
   },
@@ -220342,24 +220450,6 @@
       {
         "text": "Rerace",
         "url": "https://www.rerace.lol/sports/"
-      }
-    ]
-  },
-  {
-    "page": "Streaming",
-    "section": "Live TV / Sports",
-    "subsection": "Live Sports",
-    "subsubsection": null,
-    "title": "⁠ScoreZone TV",
-    "url": "https://scorezonetv.live/",
-    "description": null,
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "⁠ScoreZone TV",
-        "url": "https://scorezonetv.live/"
       }
     ]
   },
@@ -222138,6 +222228,24 @@
     "section": "Download Sites",
     "subsection": null,
     "subsubsection": null,
+    "title": "downloadeverythingfromeverywhere",
+    "url": "https://rentry.co/FMHYB64#defe",
+    "description": "Multi-Site Aggregator / Movies / TV / Anime / 4K / HEVC",
+    "starred": true,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "downloadeverythingfromeverywhere",
+        "url": "https://rentry.co/FMHYB64#defe"
+      }
+    ]
+  },
+  {
+    "page": "Streaming",
+    "section": "Download Sites",
+    "subsection": null,
+    "subsubsection": null,
     "title": "MKV BASE",
     "url": "https://mkvbase.site/",
     "description": "Movies / TV / Anime / 4K / HEVC / Remuxes / 3D /",
@@ -222396,7 +222504,7 @@
     "subsubsection": null,
     "title": "⁠VyseTV",
     "url": "https://vysetv.cc/",
-    "description": "Multi-Site Downloader / Movies / TV / Anime / 4K / HEVC / /",
+    "description": "Multi-Site Downloader / Movies / TV / Anime / 4K / HEVC / / /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -222412,6 +222520,10 @@
       {
         "text": "GitLab",
         "url": "https://gitlab.com/ayman707-ux/vysetv"
+      },
+      {
+        "text": "GitHub",
+        "url": "https://github.com/ayman700-UX/VyseTV"
       }
     ]
   },
@@ -222448,6 +222560,24 @@
       {
         "text": "⁠KMMOVIES",
         "url": "https://kmmovies.shop/category/english/"
+      }
+    ]
+  },
+  {
+    "page": "Streaming",
+    "section": "Download Sites",
+    "subsection": null,
+    "subsubsection": null,
+    "title": "⁠DownloadHub",
+    "url": "https://d3.downloadhub.tw/",
+    "description": "Movie / TV / 4K / HEVC",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠DownloadHub",
+        "url": "https://d3.downloadhub.tw/"
       }
     ]
   },
@@ -224038,7 +224168,7 @@
     "subsubsection": null,
     "title": "⁠VyseTV",
     "url": "https://vysetv.cc/",
-    "description": "Streaming App / Usenet Support / Windows, macOS, Linux /",
+    "description": "Streaming App / Usenet Support / Windows, macOS, Linux / / /",
     "starred": true,
     "third_party_index": false,
     "section_link": false,
@@ -224050,6 +224180,14 @@
       {
         "text": "Discord",
         "url": "https://discord.gg/bbkVHRHnRk"
+      },
+      {
+        "text": "GitLab",
+        "url": "https://gitlab.com/ayman707-ux/vysetv"
+      },
+      {
+        "text": "GitHub",
+        "url": "https://github.com/ayman700-UX/VyseTV"
       }
     ]
   },
@@ -224644,7 +224782,7 @@
     "subsubsection": null,
     "title": "⁠VyseTV",
     "url": "https://vysetv.cc/",
-    "description": "Torrent Streaming App / Stremio Addon Support / /",
+    "description": "Torrent Streaming App / Stremio Addon Support / / /",
     "starred": true,
     "third_party_index": false,
     "section_link": false,
@@ -224660,6 +224798,10 @@
       {
         "text": "GitLab",
         "url": "https://gitlab.com/ayman707-ux/vysetv"
+      },
+      {
+        "text": "GitHub",
+        "url": "https://github.com/ayman700-UX/VyseTV"
       }
     ]
   },
@@ -227758,7 +227900,7 @@
     "subsubsection": null,
     "title": "Projectivy Launcher",
     "url": "https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_modded_apks",
-    "description": "(search), , / / , / or - Android TV Launchers",
+    "description": "(search), , / / , / , or - Android TV Launchers",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -227790,6 +227932,10 @@
       {
         "text": "Subreddit",
         "url": "https://www.reddit.com/r/AT4K/"
+      },
+      {
+        "text": "⁠Plume Launcher",
+        "url": "https://github.com/aradhyas8/Plume_Launcher"
       },
       {
         "text": "Leanback on Fire",
@@ -232422,6 +232568,28 @@
       {
         "text": "2",
         "url": "https://invent.kde.org/network/ktorrent"
+      }
+    ]
+  },
+  {
+    "page": "Torrenting",
+    "section": "Torrent Clients",
+    "subsection": null,
+    "subsubsection": null,
+    "title": "⁠Sayl",
+    "url": "https://sayl.kitaaura.com/",
+    "description": "Web-Based Torrent Client /",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠Sayl",
+        "url": "https://sayl.kitaaura.com/"
+      },
+      {
+        "text": "GitHub",
+        "url": "https://github.com/kitakitaaura/sayl"
       }
     ]
   },
