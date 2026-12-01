@@ -4179,8 +4179,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 37.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 37.3,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -4911,13 +4911,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 564,
+  "page_kb": 839,
   "pages": [
    "Misc"
   ],
@@ -8201,8 +8201,8 @@
   "ad_domains": 3,
   "ad_requests": 4,
   "ad_slots": 0,
-  "ad_weight_pct": 14.5,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 15.6,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -8212,13 +8212,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2469,
+  "page_kb": 2307,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 74.8,
+  "score": 72.2,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -8226,7 +8226,7 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 6,
+  "trackers": 10,
   "url": "https://akaunting.com/",
   "verdict": "Light advertising"
  },
@@ -12932,26 +12932,27 @@
   "verdict": "Heavy advertising"
  },
  "animaltoyforum.com": {
-  "ad_domains": 2,
-  "ad_requests": 12,
-  "ad_slots": 1,
-  "ad_weight_pct": 10.8,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_domains": 3,
+  "ad_requests": 20,
+  "ad_slots": 2,
+  "ad_weight_pct": 16.3,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
-  "grade": "C",
+  "grade": "E",
   "networks": [
    "googleads.g.doubleclick.net",
-   "pagead2.googlesyndication.com"
+   "pagead2.googlesyndication.com",
+   "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2980,
+  "page_kb": 3705,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 65.6,
+  "score": 41.9,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -12959,9 +12960,9 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 0,
+  "trackers": 2,
   "url": "https://animaltoyforum.com/blog/",
-  "verdict": "Moderate advertising"
+  "verdict": "Very heavy advertising"
  },
  "animang.one": {
   "ad_domains": 0,
@@ -29864,10 +29865,10 @@
  },
  "bestdamnedc.com": {
   "ad_domains": 3,
-  "ad_requests": 6,
+  "ad_requests": 5,
   "ad_slots": 0,
-  "ad_weight_pct": 16.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 13.4,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -29877,13 +29878,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3692,
+  "page_kb": 3585,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 73.5,
+  "score": 76.3,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -37083,7 +37084,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -37649,7 +37650,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -47498,6 +47499,35 @@
   "url": "https://clipbook.app/",
   "verdict": "Effectively ad-free"
  },
+ "clipbox.mov": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 5301,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "ClipBox \u2013 Free 4K Streaming & Casting for Android, Android TV & Fire TV",
+  "topics": [
+   "Smart TV"
+  ],
+  "trackers": 0,
+  "url": "https://clipbox.mov/",
+  "verdict": "Effectively ad-free"
+ },
  "clipzeal.com": {
   "ad_domains": 3,
   "ad_requests": 7,
@@ -55169,16 +55199,15 @@
   "verdict": "Effectively ad-free"
  },
  "currency.world": {
-  "ad_domains": 86,
-  "ad_requests": 709,
-  "ad_slots": 1,
-  "ad_weight_pct": 82.9,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_domains": 94,
+  "ad_requests": 682,
+  "ad_slots": 2,
+  "ad_weight_pct": 86.7,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "a0b4d4fa6c05cd9ad0ac51617353d0e1.safeframe.googlesyndication.com",
    "aa.agkn.com",
    "aax-eu.amazon-adsystem.com",
    "acdn.adnxs.com",
@@ -55186,19 +55215,20 @@
    "ads.pubmatic.com",
    "ads.yieldmo.com",
    "ap.lijit.com",
-   "api.id5-sync.com",
    "apps.smartadserver.com",
    "b1sync.outbrain.com",
-   "bcp.crwdcntrl.net"
+   "bb.lijit.com",
+   "bcp.crwdcntrl.net",
+   "be.durationmedia.net"
   ],
   "ok": true,
-  "page_kb": 1414,
+  "page_kb": 3482,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 24.5,
+  "score": 19.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -61297,13 +61327,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 522,
+  "page_kb": 514,
   "pages": [
    "Misc"
   ],
@@ -62391,8 +62421,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 16.6,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 16.5,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -62400,13 +62430,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 949,
+  "page_kb": 959,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 86.7,
+  "score": 86.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -71208,13 +71238,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 8961,
+  "page_kb": 8018,
   "pages": [
    "Misc"
   ],
@@ -77048,29 +77078,27 @@
   "verdict": "Effectively ad-free"
  },
  "eurojobs.com": {
-  "ad_domains": 5,
-  "ad_requests": 71,
-  "ad_slots": 11,
-  "ad_weight_pct": 56.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_domains": 3,
+  "ad_requests": 61,
+  "ad_slots": 13,
+  "ad_weight_pct": 56.3,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "cm.g.doubleclick.net",
    "googleads.g.doubleclick.net",
    "pagead2.googlesyndication.com",
-   "sync-tm.everesttech.net",
    "tpc.googlesyndication.com"
   ],
   "ok": true,
-  "page_kb": 1647,
+  "page_kb": 1975,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 5.0,
+  "score": 11.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 1,
@@ -80418,7 +80446,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -82593,8 +82621,8 @@
   "ad_domains": 3,
   "ad_requests": 4,
   "ad_slots": 0,
-  "ad_weight_pct": 73.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 73.4,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -82604,7 +82632,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 439,
+  "page_kb": 441,
   "pages": [
    "Misc"
   ],
@@ -82614,7 +82642,7 @@
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Web3 Jobs: 1,466 New Roles (Oct 2026) | Find Web3",
+  "title": "Web3 Jobs: 1,086 New Roles (Dec 2026) | Find Web3",
   "topics": [
    "Everything Else"
   ],
@@ -87601,13 +87629,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1729,
+  "page_kb": 1798,
   "pages": [
    "Misc"
   ],
@@ -96561,10 +96589,10 @@
  },
  "getrandomgenerator.com": {
   "ad_domains": 3,
-  "ad_requests": 21,
+  "ad_requests": 12,
   "ad_slots": 0,
-  "ad_weight_pct": 83.9,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 91.8,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "D",
@@ -96574,13 +96602,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 327,
+  "page_kb": 644,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 45.0,
+  "score": 57.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -97633,6 +97661,35 @@
   "url": "https://git.lsfg-vk.dev/lsfg-vk",
   "verdict": "Effectively ad-free"
  },
+ "git.magicbean.dev": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 206,
+  "pages": [
+   "Gaming"
+  ],
+  "popups": 0,
+  "refs": 1,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "MagicBeanDev/Longshot: A supported console game, running natively on Windows and Linux wit",
+  "topics": [
+   "Games"
+  ],
+  "trackers": 0,
+  "url": "https://git.magicbean.dev/MagicBeanDev/Longshot",
+  "verdict": "Effectively ad-free"
+ },
  "git.news": {
   "ad_domains": 1,
   "ad_requests": 1,
@@ -97867,6 +97924,35 @@
   ],
   "trackers": 0,
   "url": "https://git.suckless.org/dwm/log.html",
+  "verdict": "Effectively ad-free"
+ },
+ "git.triforceproject.com": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 284,
+  "pages": [
+   "Gaming"
+  ],
+  "popups": 0,
+  "refs": 1,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "triforce/source: Triforce source code. - Triforce",
+  "topics": [
+   "Games"
+  ],
+  "trackers": 0,
+  "url": "https://git.triforceproject.com/triforce/source",
   "verdict": "Effectively ad-free"
  },
  "gitea.angry.im": {
@@ -101232,8 +101318,8 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 48.2,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 48.5,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -101242,7 +101328,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 406,
+  "page_kb": 408,
   "pages": [
    "Misc"
   ],
@@ -104583,10 +104669,10 @@
  },
  "haramblur.com": {
   "ad_domains": 5,
-  "ad_requests": 9,
+  "ad_requests": 8,
   "ad_slots": 0,
-  "ad_weight_pct": 19.5,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 16.7,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -104598,13 +104684,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1741,
+  "page_kb": 2050,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 61.2,
+  "score": 64.2,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -106084,6 +106170,36 @@
   "trackers": 1,
   "url": "https://heartivetv.pages.dev/",
   "verdict": "Very clean"
+ },
+ "heartivewatch.pages.dev": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 9427,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 4,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Heartive",
+  "topics": [
+   "Movies & TV",
+   "Torrents"
+  ],
+  "trackers": 0,
+  "url": "https://heartivewatch.pages.dev/",
+  "verdict": "Effectively ad-free"
  },
  "heavenlypath.notion.site": {
   "ad_domains": 0,
@@ -108376,7 +108492,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -108434,13 +108550,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 512,
+  "page_kb": 126,
   "pages": [
    "Misc"
   ],
@@ -108689,7 +108805,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -116364,23 +116480,28 @@
   "verdict": "Effectively ad-free"
  },
  "invoiceninja.com": {
-  "ad_domains": 0,
-  "ad_requests": 0,
+  "ad_domains": 4,
+  "ad_requests": 5,
   "ad_slots": 0,
-  "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 53.6,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A+",
-  "networks": [],
+  "grade": "C",
+  "networks": [
+   "ad.doubleclick.net",
+   "googleads.g.doubleclick.net",
+   "stats.g.doubleclick.net",
+   "www.googletagmanager.com"
+  ],
   "ok": true,
-  "page_kb": 164,
+  "page_kb": 660,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 100.0,
+  "score": 63.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -116388,16 +116509,16 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 0,
+  "trackers": 4,
   "url": "https://invoiceninja.com/",
-  "verdict": "Effectively ad-free"
+  "verdict": "Moderate advertising"
  },
  "invoiceto.me": {
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 49.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 49.2,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -116405,7 +116526,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 332,
+  "page_kb": 334,
   "pages": [
    "Misc"
   ],
@@ -120744,34 +120865,34 @@
  "jobboardsearch.com": {
   "ad_domains": 2,
   "ad_requests": 4,
-  "ad_slots": 3,
-  "ad_weight_pct": 17.7,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_slots": 25,
+  "ad_weight_pct": 16.1,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
-  "grade": "C",
+  "grade": "D",
   "networks": [
    "stats.g.doubleclick.net",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2692,
+  "page_kb": 2979,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 63.1,
+  "score": 49.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Top job boards (2026): 878 best niche job boards by industry | JobBoardSearch",
+  "title": "Top job boards (2026): 963 best niche job boards by industry | JobBoardSearch",
   "topics": [
    "Everything Else"
   ],
   "trackers": 2,
   "url": "https://jobboardsearch.com/",
-  "verdict": "Moderate advertising"
+  "verdict": "Heavy advertising"
  },
  "jobscollider.com": {
   "ad_domains": 8,
@@ -123001,7 +123122,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -128646,6 +128767,35 @@
   "url": "https://krunker.io/",
   "verdict": "Effectively ad-free"
  },
+ "kruon.net": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 2731,
+  "pages": [
+   "Gaming"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "KRU-ON | Horror Games",
+  "topics": [
+   "Games"
+  ],
+  "trackers": 0,
+  "url": "https://kruon.net/",
+  "verdict": "Effectively ad-free"
+ },
  "kryo.to": {
   "ad_domains": 0,
   "ad_requests": 0,
@@ -129479,13 +129629,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 116,
+  "page_kb": 125,
   "pages": [
    "Misc"
   ],
@@ -129495,7 +129645,7 @@
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "L2BEAT",
+  "title": "ETHBEAT (formerly L2BEAT)",
   "topics": [
    "Everything Else"
   ],
@@ -136184,8 +136334,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 54.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 54.3,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -136193,7 +136343,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 362,
+  "page_kb": 364,
   "pages": [
    "Misc"
   ],
@@ -139223,6 +139373,35 @@
   ],
   "trackers": 0,
   "url": "https://longcat.chat/",
+  "verdict": "Effectively ad-free"
+ },
+ "longshot.magicbean.dev": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 2488,
+  "pages": [
+   "Gaming"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Longshot by Team MagicBean | Longshot",
+  "topics": [
+   "Games"
+  ],
+  "trackers": 0,
+  "url": "https://longshot.magicbean.dev/",
   "verdict": "Effectively ad-free"
  },
  "loofi.netlify.app": {
@@ -149851,7 +150030,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -153439,6 +153618,35 @@
   "url": "https://mmodlist.org/?type=hollywood",
   "verdict": "Effectively ad-free"
  },
+ "moanatv.live": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
+  "error": "blocked: bot challenge page",
+  "fails": 1,
+  "grade": "A+",
+  "networks": [],
+  "ok": false,
+  "page_kb": 6,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 1,
+  "score": 100.0,
+  "starred": 1,
+  "status": "blocked",
+  "sticky_ads": 0,
+  "title": "Just a moment...",
+  "topics": [
+   "Movies & TV"
+  ],
+  "trackers": 0,
+  "url": "https://moanatv.live/",
+  "verdict": "Effectively ad-free"
+ },
  "mobac.sourceforge.io": {
   "ad_domains": 0,
   "ad_requests": 0,
@@ -154424,25 +154632,33 @@
   "verdict": "Effectively ad-free"
  },
  "monday.com": {
-  "ad_domains": 1,
-  "ad_requests": 1,
+  "ad_domains": 9,
+  "ad_requests": 35,
   "ad_slots": 0,
-  "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 0.4,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A+",
+  "grade": "E",
   "networks": [
+   "8175736.fls.doubleclick.net",
+   "ad.doubleclick.net",
+   "cm.g.doubleclick.net",
+   "googleads.g.doubleclick.net",
+   "js.adsrvr.org",
+   "stats.g.doubleclick.net",
+   "us-u.openx.net",
+   "www.googleadservices.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 7727,
+  "page_kb": 8257,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 95.0,
+  "score": 39.3,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -154450,9 +154666,9 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 1,
+  "trackers": 11,
   "url": "https://monday.com/",
-  "verdict": "Effectively ad-free"
+  "verdict": "Very heavy advertising"
  },
  "moneymanagerex.org": {
   "ad_domains": 4,
@@ -165759,13 +165975,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 28377,
+  "page_kb": 42739,
   "pages": [
    "Misc"
   ],
@@ -166451,7 +166667,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -173391,19 +173607,19 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 4052,
+  "page_kb": 4051,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 98.5,
+  "score": 99.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -173411,7 +173627,7 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 3,
+  "trackers": 2,
   "url": "https://openbb.co/",
   "verdict": "Effectively ad-free"
  },
@@ -180441,13 +180657,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 433,
+  "page_kb": 428,
   "pages": [
    "Misc"
   ],
@@ -181074,8 +181290,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 8.5,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 9.1,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -181084,13 +181300,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3440,
+  "page_kb": 3244,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 84.8,
+  "score": 84.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -182314,6 +182530,37 @@
   "trackers": 0,
   "url": "https://philome.la/johnayliff/seedship/play/index.html",
   "verdict": "Effectively ad-free"
+ },
+ "philosophy.hku.hk": {
+  "ad_domains": 1,
+  "ad_requests": 1,
+  "ad_slots": 0,
+  "ad_weight_pct": 30.2,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "B",
+  "networks": [
+   "www.googletagmanager.com"
+  ],
+  "ok": true,
+  "page_kb": 538,
+  "pages": [
+   "Educational"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 80.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Critical thinking web",
+  "topics": [
+   "Learning"
+  ],
+  "trackers": 1,
+  "url": "https://philosophy.hku.hk/think/",
+  "verdict": "Light advertising"
  },
  "philosophy.stackexchange.com": {
   "ad_domains": 1,
@@ -185709,12 +185956,12 @@
  "planka.app": {
   "ad_domains": 0,
   "ad_requests": 0,
-  "ad_slots": 2,
+  "ad_slots": 1,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A",
+  "grade": "A+",
   "networks": [],
   "ok": true,
   "page_kb": 2247,
@@ -185723,17 +185970,17 @@
   ],
   "popups": 0,
   "refs": 1,
-  "score": 85.0,
+  "score": 95.0,
   "starred": 0,
   "status": "online",
-  "sticky_ads": 1,
+  "sticky_ads": 0,
   "title": "PLANKA - Self-Hosted Kanban Board for Agile Teams",
   "topics": [
    "Everything Else"
   ],
   "trackers": 0,
   "url": "https://planka.app/",
-  "verdict": "Very clean"
+  "verdict": "Effectively ad-free"
  },
  "planner5d.com": {
   "ad_domains": 4,
@@ -192284,13 +192531,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1078,
+  "page_kb": 15,
   "pages": [
    "Misc"
   ],
@@ -194598,13 +194845,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 24,
+  "page_kb": 23,
   "pages": [
    "Misc"
   ],
@@ -203709,27 +203956,27 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 160156,
+  "page_kb": 160157,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 99.5,
+  "score": 99.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "RenderCV | Resume Builder | 17k+ GitHub Stars",
+  "title": "RenderCV | Resume Builder | 18k+ GitHub Stars",
   "topics": [
    "Everything Else"
   ],
-  "trackers": 1,
+  "trackers": 2,
   "url": "https://rendercv.com/",
   "verdict": "Effectively ad-free"
  },
@@ -216003,7 +216250,7 @@
   "ad_requests": 2,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -216012,21 +216259,21 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1637,
+  "page_kb": 1742,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 87.0,
+  "score": 86.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Multi-Channel Marketing Automation Platform | SendPulse",
+  "title": "AI-driven email and chatbot marketing platform | SendPulse",
   "topics": [
    "Everything Else"
   ],
-  "trackers": 8,
+  "trackers": 10,
   "url": "https://sendpulse.com/",
   "verdict": "Very clean"
  },
@@ -216123,8 +216370,8 @@
   "ad_domains": 4,
   "ad_requests": 6,
   "ad_slots": 0,
-  "ad_weight_pct": 5.3,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 5.2,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -216135,13 +216382,13 @@
    "z-na.amazon-adsystem.com"
   ],
   "ok": true,
-  "page_kb": 3082,
+  "page_kb": 3154,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 75.8,
+  "score": 75.9,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -220055,13 +220302,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 521,
+  "page_kb": 534,
   "pages": [
    "Misc"
   ],
@@ -220778,36 +221025,36 @@
   "verdict": "Effectively ad-free"
  },
  "slickdeals.net": {
-  "ad_domains": 71,
-  "ad_requests": 317,
-  "ad_slots": 27,
-  "ad_weight_pct": 49.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_domains": 52,
+  "ad_requests": 110,
+  "ad_slots": 21,
+  "ad_weight_pct": 19.9,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "98965fbcf9b63cc1026476e1ca84c695.safeframe.googlesyndication.com",
-   "acdn.adnxs.com",
+   "579b8a07dc9a2c962238466d10fe7b3c.safeframe.googlesyndication.com",
    "ad.doubleclick.net",
    "ads.pubmatic.com",
-   "ads.yieldmo.com",
-   "api.id5-sync.com",
-   "apps.smartadserver.com",
    "b1sync.outbrain.com",
-   "bb.lijit.com",
    "bcp.crwdcntrl.net",
    "c.amazon-adsystem.com",
-   "c1.adform.net"
+   "cdn.id5-sync.com",
+   "cdn.taboola.com",
+   "client.aps.amazon-adsystem.com",
+   "cm.g.doubleclick.net",
+   "config.aps.amazon-adsystem.com",
+   "direct.adsrvr.org"
   ],
   "ok": true,
-  "page_kb": 5354,
+  "page_kb": 3567,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 0.0,
+  "score": 3.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -222204,8 +222451,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 71.5,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 77.1,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -222213,7 +222460,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 236,
+  "page_kb": 220,
   "pages": [
    "Misc"
   ],
@@ -227860,8 +228107,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 4,
-  "ad_weight_pct": 50.5,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 43.8,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "D",
@@ -227869,7 +228116,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 597,
+  "page_kb": 691,
   "pages": [
    "Misc"
   ],
@@ -228149,8 +228396,8 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 68.6,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 51.4,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -228159,7 +228406,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 281,
+  "page_kb": 375,
   "pages": [
    "Misc"
   ],
@@ -235369,7 +235616,7 @@
   "ad_requests": 4,
   "ad_slots": 0,
   "ad_weight_pct": 0.1,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -235380,7 +235627,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4325,
+  "page_kb": 4272,
   "pages": [
    "Misc"
   ],
@@ -239713,7 +239960,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -240450,8 +240697,8 @@
   "ad_domains": 2,
   "ad_requests": 5,
   "ad_slots": 0,
-  "ad_weight_pct": 44.7,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 50.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -240460,21 +240707,21 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1185,
+  "page_kb": 1067,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 69.5,
+  "score": 66.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "TextCortex: Enterprise AI Infrastructure That Delivers ROI",
+  "title": "AI agents your teams actually use | TextCortex",
   "topics": [
    "Everything Else"
   ],
-  "trackers": 4,
+  "trackers": 10,
   "url": "https://textcortex.com/",
   "verdict": "Moderate advertising"
  },
@@ -240633,8 +240880,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 1,
-  "ad_weight_pct": 8.4,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 7.7,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -240643,13 +240890,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3496,
+  "page_kb": 3845,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 79.3,
+  "score": 79.7,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -241997,19 +242244,19 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1739,
+  "page_kb": 2645,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 99.5,
+  "score": 99.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -242017,7 +242264,7 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 1,
+  "trackers": 2,
   "url": "https://thehaystackapp.com/",
   "verdict": "Effectively ad-free"
  },
@@ -242962,7 +243209,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -250325,7 +250572,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -251206,6 +251453,35 @@
   ],
   "trackers": 0,
   "url": "https://triahgames.com/",
+  "verdict": "Effectively ad-free"
+ },
+ "triforceproject.com": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 241,
+  "pages": [
+   "Gaming"
+  ],
+  "popups": 0,
+  "refs": 1,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Triforce \u00b7 Download and update notes",
+  "topics": [
+   "Games"
+  ],
+  "trackers": 0,
+  "url": "https://triforceproject.com/",
   "verdict": "Effectively ad-free"
  },
  "trikatuka.aknakn.eu": {
@@ -253128,6 +253404,39 @@
   "trackers": 1,
   "url": "https://turkish123.to/",
   "verdict": "Light advertising"
+ },
+ "turkish123.wtf": {
+  "ad_domains": 3,
+  "ad_requests": 5,
+  "ad_slots": 0,
+  "ad_weight_pct": 56.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "C",
+  "networks": [
+   "bcp.crwdcntrl.net",
+   "match.adsrvr.org",
+   "www.googletagmanager.com"
+  ],
+  "ok": true,
+  "page_kb": 319,
+  "pages": [
+   "Non-Eng"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 68.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Turkish123",
+  "topics": [
+   "Non-English"
+  ],
+  "trackers": 1,
+  "url": "https://turkish123.wtf/",
+  "verdict": "Moderate advertising"
  },
  "turkishtv.co": {
   "ad_domains": 1,
@@ -255845,8 +256154,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 28.4,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 28.6,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -255854,13 +256163,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 561,
+  "page_kb": 562,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 80.8,
+  "score": 80.7,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -256923,8 +257232,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 16.2,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 16.1,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -256933,13 +257242,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1975,
+  "page_kb": 1974,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 79.9,
+  "score": 80.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -258092,13 +258401,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 593,
+  "page_kb": 4,
   "pages": [
    "Misc"
   ],
@@ -259800,13 +260109,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1850,
+  "page_kb": 31,
   "pages": [
    "Misc"
   ],
@@ -267775,7 +268084,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -267804,7 +268113,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -267832,8 +268141,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 3.6,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 3.1,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -267841,13 +268150,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4895,
+  "page_kb": 5803,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 92.2,
+  "score": 92.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -267863,8 +268172,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 77.2,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 76.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -267872,7 +268181,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 228,
+  "page_kb": 235,
   "pages": [
    "Misc"
   ],
@@ -270663,30 +270972,32 @@
   "verdict": "Ad-saturated / hostile"
  },
  "wheelofnames.com": {
-  "ad_domains": 2,
-  "ad_requests": 4,
+  "ad_domains": 4,
+  "ad_requests": 6,
   "ad_slots": 1,
-  "ad_weight_pct": 43.2,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 43.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
   "networks": [
+   "c.amazon-adsystem.com",
    "securepubads.g.doubleclick.net",
-   "www.googletagmanager.com"
+   "www.googletagmanager.com",
+   "www.googletagservices.com"
   ],
   "ok": true,
-  "page_kb": 972,
+  "page_kb": 1104,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 67.5,
+  "score": 58.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Wheel of Names | Random name picker",
+  "title": "Wheel of Names \u2013 Spin the Wheel to Pick a Random Name",
   "topics": [
    "Everything Else"
   ],
@@ -270989,8 +271300,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 3.3,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 3.4,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -270998,7 +271309,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4895,
+  "page_kb": 4838,
   "pages": [
    "Misc"
   ],
@@ -285130,7 +285441,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -285146,7 +285457,7 @@
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Redirecting...",
+  "title": "AWS Skill Builder",
   "topics": [
    "Everything Else"
   ],
@@ -293311,10 +293622,10 @@
  },
  "www.cisco.com": {
   "ad_domains": 10,
-  "ad_requests": 35,
+  "ad_requests": 31,
   "ad_slots": 0,
-  "ad_weight_pct": 19.6,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 19.4,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "E",
@@ -293331,21 +293642,21 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2628,
+  "page_kb": 2655,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 32.7,
+  "score": 33.3,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Certifications - Cisco",
+  "title": "Advance Your Career with Cisco IT Certifications - Cisco",
   "topics": [
    "Everything Else"
   ],
-  "trackers": 5,
+  "trackers": 4,
   "url": "https://www.cisco.com/c/en/us/training-events/training-certifications/certifications.html",
   "verdict": "Very heavy advertising"
  },
@@ -297286,7 +297597,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -299217,8 +299528,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 54.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 53.9,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -299226,7 +299537,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 316,
+  "page_kb": 315,
   "pages": [
    "Misc"
   ],
@@ -299639,8 +299950,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 2.4,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 2.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -299648,13 +299959,13 @@
    "securepubads.g.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 1548,
+  "page_kb": 1928,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 93.3,
+  "score": 93.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -305554,37 +305865,44 @@
   "verdict": "Effectively ad-free"
  },
  "www.examcompass.com": {
-  "ad_domains": 5,
-  "ad_requests": 21,
-  "ad_slots": 2,
-  "ad_weight_pct": 34.4,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_domains": 16,
+  "ad_requests": 134,
+  "ad_slots": 3,
+  "ad_weight_pct": 74.2,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "bcp.crwdcntrl.net",
+   "c1.adform.net",
+   "cm.g.doubleclick.net",
+   "dsp.adkernel.com",
+   "dsum-sec.casalemedia.com",
+   "dt.adsafeprotected.com",
+   "fw.adsafeprotected.com",
    "googleads.g.doubleclick.net",
-   "match.adsrvr.org",
+   "googleads4.g.doubleclick.net",
+   "ib.adnxs.com",
+   "jsconfig.adsafeprotected.com",
    "pagead2.googlesyndication.com",
-   "www.googletagmanager.com"
+   "s0.2mdn.net"
   ],
   "ok": true,
-  "page_kb": 1820,
+  "page_kb": 3336,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 26.5,
+  "score": 10.0,
   "starred": 0,
   "status": "online",
-  "sticky_ads": 0,
+  "sticky_ads": 1,
   "title": "ExamCompass | Free Online IT Certification Practice Tests",
   "topics": [
    "Everything Else"
   ],
-  "trackers": 7,
+  "trackers": 0,
   "url": "https://www.examcompass.com/",
   "verdict": "Ad-saturated / hostile"
  },
@@ -306238,8 +306556,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 27.2,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 24.4,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -306248,13 +306566,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1171,
+  "page_kb": 1311,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 74.4,
+  "score": 75.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -311162,27 +311480,26 @@
   "verdict": "Effectively ad-free"
  },
  "www.freetaxusa.com": {
-  "ad_domains": 3,
-  "ad_requests": 3,
+  "ad_domains": 2,
+  "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 66.1,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A",
+  "grade": "B",
   "networks": [
    "ad.doubleclick.net",
-   "googleads.g.doubleclick.net",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 401,
+  "page_kb": 233,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 86.5,
+  "score": 76.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -311192,7 +311509,7 @@
   ],
   "trackers": 0,
   "url": "https://www.freetaxusa.com/",
-  "verdict": "Very clean"
+  "verdict": "Light advertising"
  },
  "www.freetogame.com": {
   "ad_domains": 6,
@@ -318254,7 +318571,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -322523,8 +322840,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 30.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 25.2,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -322532,13 +322849,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 976,
+  "page_kb": 1170,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 77.5,
+  "score": 79.9,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -322552,10 +322869,10 @@
  },
  "www.johnnylucky.org": {
   "ad_domains": 1,
-  "ad_requests": 2,
+  "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 26.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 26.2,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -322563,13 +322880,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 679,
+  "page_kb": 681,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 80.5,
+  "score": 81.9,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -324952,10 +325269,10 @@
  },
  "www.koyfin.com": {
   "ad_domains": 3,
-  "ad_requests": 6,
+  "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 7.5,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 7.9,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -324965,13 +325282,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 7188,
+  "page_kb": 1978,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 77.8,
+  "score": 81.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -324979,7 +325296,7 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 1,
+  "trackers": 2,
   "url": "https://www.koyfin.com/",
   "verdict": "Light advertising"
  },
@@ -327518,7 +327835,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 100.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -327827,8 +328144,8 @@
   "ad_domains": 4,
   "ad_requests": 5,
   "ad_slots": 3,
-  "ad_weight_pct": 12.7,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 12.8,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -327839,7 +328156,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1504,
+  "page_kb": 1512,
   "pages": [
    "Misc"
   ],
@@ -335843,13 +336160,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 143,
+  "page_kb": 218,
   "pages": [
    "Misc"
   ],
@@ -336024,7 +336341,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -340746,7 +341063,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -345108,33 +345425,36 @@
   "verdict": "Effectively ad-free"
  },
  "www.placestopostyourstartup.com": {
-  "ad_domains": 9,
-  "ad_requests": 44,
-  "ad_slots": 1,
-  "ad_weight_pct": 90.1,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_domains": 13,
+  "ad_requests": 87,
+  "ad_slots": 4,
+  "ad_weight_pct": 82.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
+   "b1sync.outbrain.com",
+   "c1.adform.net",
    "cm.g.doubleclick.net",
+   "cms.quantserve.com",
+   "dis.criteo.com",
    "googleads.g.doubleclick.net",
    "match.adsrvr.org",
+   "onetag-sys.com",
    "pagead2.googlesyndication.com",
-   "sync-tm.everesttech.net",
-   "sync.teads.tv",
    "tpc.googlesyndication.com",
    "trc.taboola.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 973,
+  "page_kb": 1422,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 24.5,
+  "score": 9.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -352188,6 +352508,38 @@
   "url": "https://www.renshuu.org/",
   "verdict": "Effectively ad-free"
  },
+ "www.rerace.lol": {
+  "ad_domains": 2,
+  "ad_requests": 4,
+  "ad_slots": 7,
+  "ad_weight_pct": 13.8,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "D",
+  "networks": [
+   "c.adskeeper.com",
+   "www.googletagmanager.com"
+  ],
+  "ok": true,
+  "page_kb": 2184,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 4,
+  "score": 50.6,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Rerace: Watch F1 Live Streams Free, Live Timing & Sports",
+  "topics": [
+   "Live TV & Sports"
+  ],
+  "trackers": 1,
+  "url": "https://www.rerace.lol/",
+  "verdict": "Heavy advertising"
+ },
  "www.rerace.net": {
   "ad_domains": 1,
   "ad_requests": 2,
@@ -353266,32 +353618,27 @@
   "verdict": "Effectively ad-free"
  },
  "www.rocketjumpninja.com": {
-  "ad_domains": 8,
-  "ad_requests": 37,
+  "ad_domains": 3,
+  "ad_requests": 13,
   "ad_slots": 1,
-  "ad_weight_pct": 23.6,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 13.5,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
-  "grade": "E",
+  "grade": "C",
   "networks": [
-   "cm.g.doubleclick.net",
-   "dsp.adkernel.com",
    "googleads.g.doubleclick.net",
    "pagead2.googlesyndication.com",
-   "static.doubleclick.net",
-   "sync-tm.everesttech.net",
-   "tpc.googlesyndication.com",
-   "trc.taboola.com"
+   "static.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 2282,
+  "page_kb": 1996,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 29.2,
+  "score": 59.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -353301,7 +353648,7 @@
   ],
   "trackers": 0,
   "url": "https://www.rocketjumpninja.com/",
-  "verdict": "Very heavy advertising"
+  "verdict": "Moderate advertising"
  },
  "www.rocketreviews.com": {
   "ad_domains": 0,
@@ -359111,10 +359458,10 @@
  },
  "www.smartrecovery.org": {
   "ad_domains": 4,
-  "ad_requests": 5,
+  "ad_requests": 6,
   "ad_slots": 0,
   "ad_weight_pct": 8.6,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -359125,13 +359472,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3681,
+  "page_kb": 3700,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 75.7,
+  "score": 74.2,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -366288,11 +366635,11 @@
   "ad_domains": 5,
   "ad_requests": 7,
   "ad_slots": 0,
-  "ad_weight_pct": 77.5,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 41.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
-  "grade": "D",
+  "grade": "C",
   "networks": [
    "ad.doubleclick.net",
    "googleads.g.doubleclick.net",
@@ -366301,13 +366648,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 651,
+  "page_kb": 1241,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 57.0,
+  "score": 58.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -366315,9 +366662,9 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 5,
+  "trackers": 3,
   "url": "https://www.themuse.com/search/",
-  "verdict": "Heavy advertising"
+  "verdict": "Moderate advertising"
  },
  "www.thenakedscientists.com": {
   "ad_domains": 3,
@@ -371016,8 +371363,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 3.3,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 5.2,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -371025,13 +371372,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 5296,
+  "page_kb": 3425,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 92.8,
+  "score": 90.9,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -371039,7 +371386,7 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 2,
+  "trackers": 4,
   "url": "https://www.ui.com/training/",
   "verdict": "Very clean"
  },
@@ -373976,24 +374323,24 @@
  },
  "www.warntracker.com": {
   "ad_domains": 1,
-  "ad_requests": 5,
+  "ad_requests": 7,
   "ad_slots": 0,
-  "ad_weight_pct": 2.9,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 4.6,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A",
+  "grade": "B",
   "networks": [
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 28812,
+  "page_kb": 18293,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 86.0,
+  "score": 80.7,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -374001,9 +374348,9 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 4,
+  "trackers": 7,
   "url": "https://www.warntracker.com/",
-  "verdict": "Very clean"
+  "verdict": "Light advertising"
  },
  "www.wasm.in": {
   "ad_domains": 0,
@@ -374038,8 +374385,8 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 11.1,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 11.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -374048,7 +374395,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1803,
+  "page_kb": 1829,
   "pages": [
    "Misc"
   ],
@@ -377669,37 +378016,33 @@
   "verdict": "Moderate advertising"
  },
  "www.writecream.com": {
-  "ad_domains": 3,
-  "ad_requests": 5,
+  "ad_domains": 0,
+  "ad_requests": 0,
   "ad_slots": 0,
-  "ad_weight_pct": 12.7,
-  "checked_utc": "2026-10-26T14:46:14+00:00",
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
   "error": "",
   "fails": 0,
-  "grade": "B",
-  "networks": [
-   "ad.doubleclick.net",
-   "googleads.g.doubleclick.net",
-   "www.googletagmanager.com"
-  ],
+  "grade": "A+",
+  "networks": [],
   "ok": true,
-  "page_kb": 3852,
+  "page_kb": 169,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 76.7,
+  "score": 100.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Writecream \u2014 AI SEO/GEO Writer | 1.5+ Million Users",
+  "title": "AI Marketing Team: Add Your Website, Get Customers | Writecream",
   "topics": [
    "Everything Else"
   ],
-  "trackers": 1,
+  "trackers": 0,
   "url": "https://www.writecream.com/",
-  "verdict": "Light advertising"
+  "verdict": "Effectively ad-free"
  },
  "www.wunderground.com": {
   "ad_domains": 72,
@@ -380376,6 +380719,35 @@
   "url": "https://xdmovies.com/",
   "verdict": "Effectively ad-free"
  },
+ "xdp.es": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 51,
+  "pages": [
+   "Adblock"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "xdp.es DNS | Public DNS in Spain against indiscriminate blocking",
+  "topics": [
+   "Adblocking"
+  ],
+  "trackers": 0,
+  "url": "https://xdp.es/",
+  "verdict": "Effectively ad-free"
+ },
  "xenova-doodle-dash.static.hf.space": {
   "ad_domains": 0,
   "ad_requests": 0,
@@ -382338,6 +382710,37 @@
   "trackers": 0,
   "url": "https://yopass.se/",
   "verdict": "Effectively ad-free"
+ },
+ "yoturkish.to": {
+  "ad_domains": 1,
+  "ad_requests": 1,
+  "ad_slots": 0,
+  "ad_weight_pct": 51.2,
+  "checked_utc": "2026-12-01T04:14:44+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "B",
+  "networks": [
+   "www.googletagmanager.com"
+  ],
+  "ok": true,
+  "page_kb": 348,
+  "pages": [
+   "Non-Eng"
+  ],
+  "popups": 0,
+  "refs": 1,
+  "score": 80.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "YoTurkish | Turkish Series (English Subtitles + FREE) \u2764\ufe0f",
+  "topics": [
+   "Non-English"
+  ],
+  "trackers": 1,
+  "url": "https://yoturkish.to/",
+  "verdict": "Light advertising"
  },
  "you-apps.net": {
   "ad_domains": 0,
