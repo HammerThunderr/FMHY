@@ -3488,24 +3488,6 @@
   {
     "page": "Adblock",
     "section": "Web Privacy",
-    "subsection": "Browser Privacy",
-    "subsubsection": null,
-    "title": "⁠Disable JavaScript",
-    "url": "https://disable-javascript.org/",
-    "description": "JavaScript Disabling Guide / Can Break Sites / Whitelisting Required",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "⁠Disable JavaScript",
-        "url": "https://disable-javascript.org/"
-      }
-    ]
-  },
-  {
-    "page": "Adblock",
-    "section": "Web Privacy",
     "subsection": "Password Privacy / 2FA",
     "subsubsection": null,
     "title": "2FA Directory",
@@ -4912,7 +4894,7 @@
     "subsubsection": null,
     "title": "CreepJS",
     "url": "https://abrahamjuliot.github.io/creepjs",
-    "description": ", , , , , or - Tracking / Fingerprinting Tests",
+    "description": ", , , or - Tracking / Fingerprinting Tests",
     "starred": true,
     "third_party_index": false,
     "section_link": false,
@@ -4920,14 +4902,6 @@
       {
         "text": "CreepJS",
         "url": "https://abrahamjuliot.github.io/creepjs"
-      },
-      {
-        "text": "webkay",
-        "url": "https://webkay.robinlinus.com/"
-      },
-      {
-        "text": "browserrecon",
-        "url": "https://www.computec.ch/projekte/browserrecon/?s=scan"
       },
       {
         "text": "TZP",
@@ -4940,10 +4914,6 @@
       {
         "text": "⁠DeviceInfo",
         "url": "https://www.deviceinfo.me/"
-      },
-      {
-        "text": "⁠BrowserScan",
-        "url": "https://www.browserscan.net/"
       }
     ]
   },
@@ -5046,17 +5016,35 @@
     "section": "Web Privacy",
     "subsection": "Fingerprinting / Tracking",
     "subsubsection": null,
-    "title": "BrowserLeaks",
-    "url": "https://browserleaks.com/",
-    "description": ", or - IP Leak Tests",
+    "title": "⁠BrowserScan",
+    "url": "https://www.browserscan.net/",
+    "description": "or - Browser Privacy Tests",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
+        "text": "⁠BrowserScan",
+        "url": "https://www.browserscan.net/"
+      },
+      {
         "text": "BrowserLeaks",
         "url": "https://browserleaks.com/"
-      },
+      }
+    ]
+  },
+  {
+    "page": "Adblock",
+    "section": "Web Privacy",
+    "subsection": "Fingerprinting / Tracking",
+    "subsubsection": null,
+    "title": "Do I leak?",
+    "url": "https://www.top10vpn.com/tools/do-i-leak/",
+    "description": "or - IP Leak Tests",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
       {
         "text": "Do I leak?",
         "url": "https://www.top10vpn.com/tools/do-i-leak/"
@@ -5126,6 +5114,24 @@
       {
         "text": "X.com Direct",
         "url": "https://greasyfork.org/en/scripts/404632"
+      }
+    ]
+  },
+  {
+    "page": "Adblock",
+    "section": "Web Privacy",
+    "subsection": "Fingerprinting / Tracking",
+    "subsubsection": null,
+    "title": "⁠Disable JavaScript",
+    "url": "https://disable-javascript.org/",
+    "description": "JavaScript Disabling Guide / Can Break Sites / Whitelisting Required",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠Disable JavaScript",
+        "url": "https://disable-javascript.org/"
       }
     ]
   },
@@ -10308,16 +10314,16 @@
     "section": "Video Generation",
     "subsection": null,
     "subsubsection": null,
-    "title": "Design Arena",
-    "url": "https://www.designarena.ai/",
+    "title": "Intelligence",
+    "url": "https://intelligence.ai/",
     "description": "Multiple Models / Video Editing / Random Models / Reset Limits / w/ Temp Mail / /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
-        "text": "Design Arena",
-        "url": "https://www.designarena.ai/"
+        "text": "Intelligence",
+        "url": "https://intelligence.ai/"
       },
       {
         "text": "X",
@@ -10376,7 +10382,7 @@
     "subsubsection": null,
     "title": "AIFreeVideo",
     "url": "https://aifreevideo.com/",
-    "description": "Unlimited / MiniMax Video-01 / 4 Daily / Sign-Up",
+    "description": "MiniMax Video-01 / 4 Daily / Sign-Up",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -10698,16 +10704,16 @@
     "section": "Image Generation",
     "subsection": null,
     "subsubsection": null,
-    "title": "Design Arena",
-    "url": "https://www.designarena.ai/",
+    "title": "Intelligence",
+    "url": "https://intelligence.ai/",
     "description": "Multiple Generators / Editing / Sign-Up / Random Models / Reset Limits / w/ Temp Mail /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
-        "text": "Design Arena",
-        "url": "https://www.designarena.ai/"
+        "text": "Intelligence",
+        "url": "https://intelligence.ai/"
       },
       {
         "text": "Discord",
@@ -11602,6 +11608,24 @@
       {
         "text": "ComfyUI-Zluda",
         "url": "https://github.com/patientx/ComfyUI-Zluda"
+      }
+    ]
+  },
+  {
+    "page": "Artificial-Intelligence",
+    "section": "Image Generation",
+    "subsection": "Local Frontends",
+    "subsubsection": null,
+    "title": "⁠MooshieUI",
+    "url": "https://mooshieui.com/",
+    "description": null,
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠MooshieUI",
+        "url": "https://mooshieui.com/"
       }
     ]
   },
@@ -18724,6 +18748,24 @@
     "section": "Courses",
     "subsection": "Downloading",
     "subsubsection": null,
+    "title": "General Torrent Sites",
+    "url": "https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/torrent",
+    "description": null,
+    "starred": false,
+    "third_party_index": false,
+    "section_link": true,
+    "all_links": [
+      {
+        "text": "General Torrent Sites",
+        "url": "https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/torrent"
+      }
+    ]
+  },
+  {
+    "page": "Educational",
+    "section": "Courses",
+    "subsection": "Downloading",
+    "subsubsection": null,
     "title": "Course Busters",
     "url": "https://www.cbusters.com/home",
     "description": "Course Busters Access / Telegram Required",
@@ -24846,6 +24888,24 @@
       {
         "text": "LibreTexts Med",
         "url": "https://med.libretexts.org/Bookshelves"
+      }
+    ]
+  },
+  {
+    "page": "Educational",
+    "section": "Science / Math",
+    "subsection": "Med School",
+    "subsubsection": null,
+    "title": "⁠NextGenU",
+    "url": "https://nextgenu.org/",
+    "description": "Health Science Courses",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠NextGenU",
+        "url": "https://nextgenu.org/"
       }
     ]
   },
@@ -53222,28 +53282,6 @@
     "section": "Special Interest",
     "subsection": null,
     "subsubsection": null,
-    "title": "LemmaSoft",
-    "url": "https://lemmasoft.renai.us/",
-    "description": "Visual Novel Games /",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "LemmaSoft",
-        "url": "https://lemmasoft.renai.us/"
-      },
-      {
-        "text": "Discord",
-        "url": "https://discord.gg/6ckxWYm"
-      }
-    ]
-  },
-  {
-    "page": "Gaming",
-    "section": "Special Interest",
-    "subsection": null,
-    "subsubsection": null,
     "title": "⁠Adventure Game Studio",
     "url": "https://www.adventuregamestudio.co.uk/#play",
     "description": "Point-And-Click Games / /",
@@ -77588,6 +77626,32 @@
     "section": "Linux Apps",
     "subsection": "Linux Gaming",
     "subsubsection": null,
+    "title": "⁠Nexus Launcher",
+    "url": "https://github.com/domsvoboda/nexus-launcher",
+    "description": "Microsoft Store Game Launcher / /",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠Nexus Launcher",
+        "url": "https://github.com/domsvoboda/nexus-launcher"
+      },
+      {
+        "text": "Compability",
+        "url": "https://github.com/domsvoboda/nexus-launcher/wiki/Compatibility"
+      },
+      {
+        "text": "Discord",
+        "url": "https://discord.gg/uu8ZfxFhm4"
+      }
+    ]
+  },
+  {
+    "page": "Linux",
+    "section": "Linux Apps",
+    "subsection": "Linux Gaming",
+    "subsubsection": null,
     "title": "Minigalaxy",
     "url": "https://wijsman.de/minigalaxy/",
     "description": "GOG Client",
@@ -82258,6 +82322,24 @@
       {
         "text": "GitHub",
         "url": "https://github.com/herbstluftwm/herbstluftwm"
+      }
+    ]
+  },
+  {
+    "page": "Linux",
+    "section": "Customization",
+    "subsection": "Window Managers",
+    "subsubsection": null,
+    "title": "⁠Kiri",
+    "url": "https://github.com/SeniorMatt/kiri",
+    "description": "Scrollable Tiling Window Manager",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠Kiri",
+        "url": "https://github.com/SeniorMatt/kiri"
       }
     ]
   },
@@ -110508,24 +110590,6 @@
     "section": "Useful Sites",
     "subsection": "Multi Tool Sites",
     "subsubsection": null,
-    "title": "⁠VidhyaGen",
-    "url": "https://vidhyagen.com/",
-    "description": "Image / PDF / Text",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "⁠VidhyaGen",
-        "url": "https://vidhyagen.com/"
-      }
-    ]
-  },
-  {
-    "page": "Misc",
-    "section": "Useful Sites",
-    "subsection": "Multi Tool Sites",
-    "subsubsection": null,
     "title": "ToolBox",
     "url": "https://footrue.com/",
     "description": "Image / Text / Code / PDF",
@@ -110590,24 +110654,6 @@
       {
         "text": "delphitools",
         "url": "https://delphi.tools/"
-      }
-    ]
-  },
-  {
-    "page": "Misc",
-    "section": "Useful Sites",
-    "subsection": "Multi Tool Sites",
-    "subsubsection": null,
-    "title": "MajorGeeks Tools",
-    "url": "https://tools.majorgeeks.com/",
-    "description": "Social Media / Text / Image / Code",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "MajorGeeks Tools",
-        "url": "https://tools.majorgeeks.com/"
       }
     ]
   },
@@ -114134,24 +114180,6 @@
     "section": "Fun Sites",
     "subsection": "Image / Video",
     "subsubsection": null,
-    "title": "Useless Certifications",
-    "url": "https://uselesscertifications.com/",
-    "description": "Useless Certifications",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Useless Certifications",
-        "url": "https://uselesscertifications.com/"
-      }
-    ]
-  },
-  {
-    "page": "Misc",
-    "section": "Fun Sites",
-    "subsection": "Image / Video",
-    "subsubsection": null,
     "title": "Anime Girls Holding Programming Books",
     "url": "https://cat-milk.github.io/Anime-Girls-Holding-Programming-Books/",
     "description": null,
@@ -115740,7 +115768,7 @@
         "url": "https://tw.2s4.me/"
       },
       {
-        "text": "OurWorldOfText",
+        "text": "YourWorldOfText",
         "url": "https://www.yourworldoftext.com/"
       }
     ]
@@ -119864,6 +119892,36 @@
     "section": "Android APKs",
     "subsection": "Modded APKs",
     "subsubsection": null,
+    "title": "ApkVision",
+    "url": "https://apkvision.org/",
+    "description": "or",
+    "starred": true,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "ApkVision",
+        "url": "https://apkvision.org/"
+      },
+      {
+        "text": "Request",
+        "url": "https://apkvision.org/request/"
+      },
+      {
+        "text": "Telegram",
+        "url": "https://t.me/apkvision"
+      },
+      {
+        "text": "APKBomb",
+        "url": "https://www.apkbomb.com/"
+      }
+    ]
+  },
+  {
+    "page": "Mobile",
+    "section": "Android APKs",
+    "subsection": "Modded APKs",
+    "subsubsection": null,
     "title": "AN1",
     "url": "https://an1.com/",
     "description": null,
@@ -119916,36 +119974,6 @@
       {
         "text": "Apps & Games Search",
         "url": "https://cse.google.com/cse?cx=066a762d5699f4d91"
-      }
-    ]
-  },
-  {
-    "page": "Mobile",
-    "section": "Android APKs",
-    "subsection": "Modded APKs",
-    "subsubsection": null,
-    "title": "APKVision",
-    "url": "https://apkvision.org/",
-    "description": "or",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "APKVision",
-        "url": "https://apkvision.org/"
-      },
-      {
-        "text": "Request",
-        "url": "https://apkvision.org/request/"
-      },
-      {
-        "text": "Telegram",
-        "url": "https://t.me/apkvision"
-      },
-      {
-        "text": "APKBomb",
-        "url": "https://www.apkbomb.com/"
       }
     ]
   },
@@ -130728,7 +130756,7 @@
     "subsubsection": null,
     "title": "Beeswax",
     "url": "https://beeswax.getflourish.org/",
-    "description": "App Blocker /",
+    "description": "App Blocker / /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -130736,6 +130764,10 @@
       {
         "text": "Beeswax",
         "url": "https://beeswax.getflourish.org/"
+      },
+      {
+        "text": "Source Code",
+        "url": "https://code.getflourish.org/"
       },
       {
         "text": "GitHub",
@@ -132054,6 +132086,24 @@
     "section": "Emulators",
     "subsection": "Linux on Android",
     "subsubsection": null,
+    "title": "⁠Tessera",
+    "url": "https://github.com/daryan044/tessera-linux",
+    "description": "Debian-Based",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠Tessera",
+        "url": "https://github.com/daryan044/tessera-linux"
+      }
+    ]
+  },
+  {
+    "page": "Mobile",
+    "section": "Emulators",
+    "subsection": "Linux on Android",
+    "subsubsection": null,
     "title": "⁠Linux Deploy",
     "url": "https://github.com/meefik/linuxdeploy",
     "description": "Install and run GNU/Linux on Android + TV Boxes",
@@ -132458,6 +132508,24 @@
     "section": "Android Reading",
     "subsection": null,
     "subsubsection": null,
+    "title": "MJ PDF",
+    "url": "https://github.com/mudlej/mj_pdf",
+    "description": "PDF Reader",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "MJ PDF",
+        "url": "https://github.com/mudlej/mj_pdf"
+      }
+    ]
+  },
+  {
+    "page": "Mobile",
+    "section": "Android Reading",
+    "subsection": null,
+    "subsubsection": null,
     "title": "ElevenReader",
     "url": "https://elevenreader.io/",
     "description": "or (reset trial) - Book to Audiobook Converters",
@@ -132710,24 +132778,6 @@
       {
         "text": "Sav PDF Viewer Pro",
         "url": "https://github.com/Sav22999/sav-pdf-viewer-pro"
-      }
-    ]
-  },
-  {
-    "page": "Mobile",
-    "section": "Android Reading",
-    "subsection": null,
-    "subsubsection": null,
-    "title": "MJ PDF",
-    "url": "https://github.com/mudlej/mj_pdf",
-    "description": "PDF Reader",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "MJ PDF",
-        "url": "https://github.com/mudlej/mj_pdf"
       }
     ]
   },
@@ -135738,24 +135788,6 @@
       {
         "text": "GitHub",
         "url": "https://github.com/akashdh11/skystream"
-      }
-    ]
-  },
-  {
-    "page": "Mobile",
-    "section": "Android Streaming",
-    "subsection": null,
-    "subsubsection": null,
-    "title": "CineHD",
-    "url": "https://cinehd.dev/",
-    "description": "Movies / TV / Anime / Drama / Live TV",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "CineHD",
-        "url": "https://cinehd.dev/"
       }
     ]
   },
@@ -141798,6 +141830,24 @@
     "section": "iOS iPAs",
     "subsection": "Telegram Channels",
     "subsubsection": null,
+    "title": "⁠Rifty IPA Library",
+    "url": "https://t.me/riftysipalibrary",
+    "description": "Tweaked Apps",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠Rifty IPA Library",
+        "url": "https://t.me/riftysipalibrary"
+      }
+    ]
+  },
+  {
+    "page": "Mobile",
+    "section": "iOS iPAs",
+    "subsection": "Telegram Channels",
+    "subsubsection": null,
     "title": "MelonsIPAs",
     "url": "https://t.me/melonipas",
     "description": "Tweaked Apps",
@@ -145320,7 +145370,7 @@
     "subsubsection": null,
     "title": "⁠am-hook",
     "url": "https://music.ak1ra.de5.net/",
-    "description": "Browser Music /",
+    "description": "Browser Music / Apple Music / ALAC / Atmos / /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -145328,6 +145378,10 @@
       {
         "text": "⁠am-hook",
         "url": "https://music.ak1ra.de5.net/"
+      },
+      {
+        "text": "Telegram",
+        "url": "https://t.me/apple_music_alac"
       },
       {
         "text": "GitHub",
@@ -145440,24 +145494,6 @@
       {
         "text": "⁠Arcod",
         "url": "https://player.arcod.xyz/"
-      }
-    ]
-  },
-  {
-    "page": "Music",
-    "section": "Audio Streaming",
-    "subsection": "Streaming Sites",
-    "subsubsection": null,
-    "title": "⁠PFlix Music",
-    "url": "https://pflix.net/music",
-    "description": "Browser Music",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "⁠PFlix Music",
-        "url": "https://pflix.net/music"
       }
     ]
   },
@@ -164978,17 +165014,13 @@
     "section": "Bulgarian / Български",
     "subsection": null,
     "subsubsection": null,
-    "title": "YavkA",
-    "url": "https://yavka.net/",
-    "description": ", or - Subtitles",
+    "title": "subsunacs",
+    "url": "https://subsunacs.net/",
+    "description": "or - Subtitles",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
-      {
-        "text": "YavkA",
-        "url": "https://yavka.net/"
-      },
       {
         "text": "subsunacs",
         "url": "https://subsunacs.net/"
@@ -187409,7 +187441,7 @@
     "subsection": "Streaming / İzleme",
     "subsubsection": null,
     "title": "Diziyou",
-    "url": "https://www.diziyou.one/",
+    "url": "https://www.diziyou.love/",
     "description": "TV / Sub / Dub / 1080p",
     "starred": false,
     "third_party_index": false,
@@ -187417,7 +187449,7 @@
     "all_links": [
       {
         "text": "Diziyou",
-        "url": "https://www.diziyou.one/"
+        "url": "https://www.diziyou.love/"
       }
     ]
   },
@@ -190800,24 +190832,6 @@
     "section": "Ebooks",
     "subsection": "Public Domain",
     "subsubsection": null,
-    "title": "⁠eLibrary",
-    "url": "https://elibrary.dev/",
-    "description": "Classics",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "⁠eLibrary",
-        "url": "https://elibrary.dev/"
-      }
-    ]
-  },
-  {
-    "page": "Reading",
-    "section": "Ebooks",
-    "subsection": "Public Domain",
-    "subsubsection": null,
     "title": "ExClassics",
     "url": "https://www.exclassics.com/",
     "description": "Obscure Books",
@@ -193224,17 +193238,13 @@
     "section": "Special Interest",
     "subsection": "Light Novels",
     "subsubsection": null,
-    "title": "⁠NovelFire",
-    "url": "https://novelfire.net/",
-    "description": "or - Online Reading",
+    "title": "NovelPhoenix",
+    "url": "https://novelphoenix.com/",
+    "description": "Online Reading",
     "starred": true,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
-      {
-        "text": "⁠NovelFire",
-        "url": "https://novelfire.net/"
-      },
       {
         "text": "NovelPhoenix",
         "url": "https://novelphoenix.com/"
@@ -194588,6 +194598,24 @@
     "section": "Special Interest",
     "subsection": "Newspapers",
     "subsubsection": null,
+    "title": "⁠English Trunk",
+    "url": "https://t.me/trunkietrunk",
+    "description": "Telegram",
+    "starred": true,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠English Trunk",
+        "url": "https://t.me/trunkietrunk"
+      }
+    ]
+  },
+  {
+    "page": "Reading",
+    "section": "Special Interest",
+    "subsection": "Newspapers",
+    "subsubsection": null,
     "title": "SoftArchive",
     "url": "https://softarchive.download/newspapers",
     "description": null,
@@ -194652,24 +194680,6 @@
       {
         "text": "newspaper_archive",
         "url": "https://t.me/newspaper_archive"
-      }
-    ]
-  },
-  {
-    "page": "Reading",
-    "section": "Special Interest",
-    "subsection": "Newspapers",
-    "subsubsection": null,
-    "title": "⁠English Trunk",
-    "url": "https://t.me/trunkietrunk",
-    "description": "Telegram",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "⁠English Trunk",
-        "url": "https://t.me/trunkietrunk"
       }
     ]
   },
@@ -196522,7 +196532,7 @@
     "subsubsection": null,
     "title": "MangaDot",
     "url": "https://mangadot.net/",
-    "description": ", , , /",
+    "description": ", /",
     "starred": true,
     "third_party_index": false,
     "section_link": false,
@@ -196533,14 +196543,6 @@
       },
       {
         "text": "2",
-        "url": "https://manga.st/"
-      },
-      {
-        "text": "3",
-        "url": "https://mangadot.st/"
-      },
-      {
-        "text": "4",
         "url": "https://mangadot.to/"
       },
       {
@@ -211258,24 +211260,6 @@
     "section": "Streaming Sites",
     "subsection": "Stream Aggregators",
     "subsubsection": null,
-    "title": "Vumeto",
-    "url": "https://vumeto.live/",
-    "description": "4K / Dual Audio / External Subs / Ad-Toggle",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Vumeto",
-        "url": "https://vumeto.live/"
-      }
-    ]
-  },
-  {
-    "page": "Streaming",
-    "section": "Streaming Sites",
-    "subsection": "Stream Aggregators",
-    "subsubsection": null,
     "title": "7Movies",
     "url": "https://7movies.mn/",
     "description": ", - 4K / Dual Audio / External Subs / Ad-Toggle / / /",
@@ -211588,28 +211572,16 @@
     "section": "Streaming Sites",
     "subsection": "Stream Aggregators",
     "subsubsection": null,
-    "title": "moanatv.",
-    "url": "https://moanatv.lfmx.app/beta",
-    "description": ", - 4K / Dual Audio / External Subs / Ad-Toggle / /",
-    "starred": true,
+    "title": "Vumeto",
+    "url": "https://vumeto.live/",
+    "description": "4K / Dual Audio / External Subs / Ad-Toggle",
+    "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
-        "text": "moanatv.",
-        "url": "https://moanatv.lfmx.app/beta"
-      },
-      {
-        "text": "2",
-        "url": "https://moanatv.live/"
-      },
-      {
-        "text": "Status",
-        "url": "https://rentry.co/moanatv"
-      },
-      {
-        "text": "Discord",
-        "url": "https://discord.gg/7CBgYwN82F"
+        "text": "Vumeto",
+        "url": "https://vumeto.live/"
       }
     ]
   },
@@ -211960,6 +211932,36 @@
     "section": "Streaming Sites",
     "subsection": "Stream Aggregators",
     "subsubsection": null,
+    "title": "moanatv.",
+    "url": "https://moanatv.lfmx.app/beta",
+    "description": ", - 4K / Dual Audio / External Subs / Ad-Toggle / /",
+    "starred": true,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "moanatv.",
+        "url": "https://moanatv.lfmx.app/beta"
+      },
+      {
+        "text": "2",
+        "url": "https://moanatv.live/"
+      },
+      {
+        "text": "Status",
+        "url": "https://rentry.co/moanatv"
+      },
+      {
+        "text": "Discord",
+        "url": "https://discord.gg/7CBgYwN82F"
+      }
+    ]
+  },
+  {
+    "page": "Streaming",
+    "section": "Streaming Sites",
+    "subsection": "Stream Aggregators",
+    "subsubsection": null,
     "title": "watched",
     "url": "https://watched.cx/",
     "description": "4K / Dual Audio / External Subs / Popup + Redirect Free",
@@ -212079,7 +212081,7 @@
     "subsection": "Stream Aggregators",
     "subsubsection": null,
     "title": "ThugTV",
-    "url": "https://thugtv.st",
+    "url": "https://thugtv.cc",
     "description": "4K / Dual Audio / Ad-Toggle / /",
     "starred": false,
     "third_party_index": false,
@@ -212087,7 +212089,7 @@
     "all_links": [
       {
         "text": "ThugTV",
-        "url": "https://thugtv.st"
+        "url": "https://thugtv.cc"
       },
       {
         "text": "Telegram",
@@ -212650,24 +212652,6 @@
       {
         "text": "VidPlay",
         "url": "https://vidplay.to/"
-      }
-    ]
-  },
-  {
-    "page": "Streaming",
-    "section": "Streaming Sites",
-    "subsection": "Stream Aggregators",
-    "subsubsection": null,
-    "title": "PFlix",
-    "url": "https://pflix.net/",
-    "description": "1080p / Popup + Redirect Free",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "PFlix",
-        "url": "https://pflix.net/"
       }
     ]
   },
@@ -214113,7 +214097,7 @@
     "subsection": "Multi-Server",
     "subsubsection": null,
     "title": "HydraHD",
-    "url": "https://hydrahd.gd/",
+    "url": "https://hydrahd.app/",
     "description": ", - 13 Sources / /",
     "starred": false,
     "third_party_index": false,
@@ -214121,7 +214105,7 @@
     "all_links": [
       {
         "text": "HydraHD",
-        "url": "https://hydrahd.gd/"
+        "url": "https://hydrahd.app/"
       },
       {
         "text": "2",
@@ -214652,36 +214636,6 @@
       {
         "text": "Ev01",
         "url": "https://ev01.ws/"
-      }
-    ]
-  },
-  {
-    "page": "Streaming",
-    "section": "Streaming Sites",
-    "subsection": "Multi-Server",
-    "subsubsection": null,
-    "title": "Warflix",
-    "url": "https://warflix.im/",
-    "description": "29 Sources / / /",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Warflix",
-        "url": "https://warflix.im/"
-      },
-      {
-        "text": "Mirrors",
-        "url": "https://warflix.cv/"
-      },
-      {
-        "text": "Telegram",
-        "url": "https://t.me/addlist/khVpZrgJToIxNTJl"
-      },
-      {
-        "text": "Discord",
-        "url": "https://discord.gg/qc4jksxk7a"
       }
     ]
   },
@@ -218904,28 +218858,6 @@
     "section": "Specialty Streaming",
     "subsection": "Drama Streaming",
     "subsubsection": null,
-    "title": "Vidbox",
-    "url": "https://vidbox.wtf/asian-drama",
-    "description": "TV / Movies /",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Vidbox",
-        "url": "https://vidbox.wtf/asian-drama"
-      },
-      {
-        "text": "Discord",
-        "url": "https://discord.gg/VGQKGPM9Ej"
-      }
-    ]
-  },
-  {
-    "page": "Streaming",
-    "section": "Specialty Streaming",
-    "subsection": "Drama Streaming",
-    "subsubsection": null,
     "title": "KissKH.dk",
     "url": "https://kisskh.dk/",
     "description": "TV / Movies",
@@ -220170,16 +220102,16 @@
     "section": "Live TV / Sports",
     "subsection": "Live TV",
     "subsubsection": null,
-    "title": "⁠PFlix Live",
-    "url": "https://pflix.net/live",
-    "description": "TV / Sports",
+    "title": "Watched",
+    "url": "https://watched.cx/live",
+    "description": "TV / Sports / Signup Required",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
-        "text": "⁠PFlix Live",
-        "url": "https://pflix.net/live"
+        "text": "Watched",
+        "url": "https://watched.cx/live"
       }
     ]
   },
@@ -221166,7 +221098,7 @@
     "subsubsection": null,
     "title": "Tap4Sport",
     "url": "https://tap4sport.st/",
-    "description": ", /",
+    "description": null,
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -221174,10 +221106,6 @@
       {
         "text": "Tap4Sport",
         "url": "https://tap4sport.st/"
-      },
-      {
-        "text": "2",
-        "url": "https://tap4sport.pw/"
       },
       {
         "text": "Status",
@@ -221299,7 +221227,7 @@
     "subsection": "Live Sports",
     "subsubsection": null,
     "title": "FSL",
-    "url": "https://freestreams-live1j.pk/",
+    "url": "https://freestreams-live1k.pk/",
     "description": null,
     "starred": false,
     "third_party_index": false,
@@ -221307,7 +221235,7 @@
     "all_links": [
       {
         "text": "FSL",
-        "url": "https://freestreams-live1j.pk/"
+        "url": "https://freestreams-live1k.pk/"
       },
       {
         "text": "Discord",
@@ -221391,7 +221319,7 @@
     "subsection": "Live Sports",
     "subsubsection": null,
     "title": "CricHD",
-    "url": "https://crichd.at/",
+    "url": "https://crichd.es/",
     "description": null,
     "starred": false,
     "third_party_index": false,
@@ -221399,7 +221327,7 @@
     "all_links": [
       {
         "text": "CricHD",
-        "url": "https://crichd.at/"
+        "url": "https://crichd.es/"
       }
     ]
   },
@@ -221418,6 +221346,24 @@
       {
         "text": "TheTVApp",
         "url": "https://thetvapp.plus/"
+      }
+    ]
+  },
+  {
+    "page": "Streaming",
+    "section": "Live TV / Sports",
+    "subsection": "Live Sports",
+    "subsubsection": null,
+    "title": "F1 Live",
+    "url": "https://flive.st/",
+    "description": null,
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "F1 Live",
+        "url": "https://flive.st/"
       }
     ]
   },
@@ -221481,7 +221427,7 @@
     "subsection": "Live Sports",
     "subsubsection": null,
     "title": "⁠FCTV33",
-    "url": "https://www.fctv33go.skin/",
+    "url": "https://www.fctv33go.quest/",
     "description": null,
     "starred": false,
     "third_party_index": false,
@@ -221489,7 +221435,7 @@
     "all_links": [
       {
         "text": "⁠FCTV33",
-        "url": "https://www.fctv33go.skin/"
+        "url": "https://www.fctv33go.quest/"
       },
       {
         "text": "Telegram",
@@ -221681,7 +221627,7 @@
     "subsection": "Live Sports",
     "subsubsection": null,
     "title": "FreeF1",
-    "url": "https://freef1-live.vercel.app/",
+    "url": "https://www.freef1.online/",
     "description": "Motorsports /",
     "starred": false,
     "third_party_index": false,
@@ -221689,29 +221635,11 @@
     "all_links": [
       {
         "text": "FreeF1",
-        "url": "https://freef1-live.vercel.app/"
+        "url": "https://www.freef1.online/"
       },
       {
         "text": "Discord",
         "url": "https://discord.com/invite/KYXHCAzhN4"
-      }
-    ]
-  },
-  {
-    "page": "Streaming",
-    "section": "Live TV / Sports",
-    "subsection": "Live Sports",
-    "subsubsection": null,
-    "title": "F1 Live",
-    "url": "https://flive.cc.cd/",
-    "description": "Motorsports",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "F1 Live",
-        "url": "https://flive.cc.cd/"
       }
     ]
   },
@@ -222563,7 +222491,7 @@
     "subsection": "Sports Replays",
     "subsubsection": null,
     "title": "FreeF1",
-    "url": "https://freef1-live.vercel.app/",
+    "url": "https://www.freef1.online/",
     "description": "Motorsports Replays",
     "starred": false,
     "third_party_index": false,
@@ -222571,7 +222499,7 @@
     "all_links": [
       {
         "text": "FreeF1",
-        "url": "https://freef1-live.vercel.app/"
+        "url": "https://www.freef1.online/"
       }
     ]
   },
@@ -222599,7 +222527,7 @@
     "subsection": "Sports Replays",
     "subsubsection": null,
     "title": "F1 Live",
-    "url": "https://flive.cc.cd/",
+    "url": "https://flive.st/",
     "description": "Motorsports Replays",
     "starred": false,
     "third_party_index": false,
@@ -222607,7 +222535,7 @@
     "all_links": [
       {
         "text": "F1 Live",
-        "url": "https://flive.cc.cd/"
+        "url": "https://flive.st/"
       }
     ]
   },
@@ -223608,24 +223536,6 @@
       {
         "text": "Telegram",
         "url": "https://t.me/av1core"
-      }
-    ]
-  },
-  {
-    "page": "Streaming",
-    "section": "Download Sites",
-    "subsection": null,
-    "subsubsection": null,
-    "title": "HdMoviesHub",
-    "url": "https://hdmovieshub.fyi/",
-    "description": "Movies / TV / 4K / HEVC",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "HdMoviesHub",
-        "url": "https://hdmovieshub.fyi/"
       }
     ]
   },
@@ -228510,7 +228420,7 @@
     "subsubsection": null,
     "title": "Atlantic",
     "url": "https://atlantic.bz/android",
-    "description": null,
+    "description": "Streaming App /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -228518,6 +228428,10 @@
       {
         "text": "Atlantic",
         "url": "https://atlantic.bz/android"
+      },
+      {
+        "text": "Discord",
+        "url": "https://discord.gg/rgrcFuRRS"
       }
     ]
   },
@@ -229004,7 +228918,7 @@
     "subsubsection": null,
     "title": "IMDb",
     "url": "https://www.imdb.com/",
-    "description": "Movie / TV Database / Ratings / Reviews / /",
+    "description": "Movie / TV Database / Ratings / Reviews /",
     "starred": true,
     "third_party_index": false,
     "section_link": false,
@@ -229016,10 +228930,6 @@
       {
         "text": "Advanced Search",
         "url": "https://www.imdb.com/search/"
-      },
-      {
-        "text": "Frontend",
-        "url": "https://libremdb.iket.me/"
       }
     ]
   },
@@ -229286,6 +229196,24 @@
     "section": "Tracking / Databases",
     "subsection": null,
     "subsubsection": null,
+    "title": "⁠Movieclip",
+    "url": "https://movieclip.co.uk/",
+    "description": "Movies / TV Database",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠Movieclip",
+        "url": "https://movieclip.co.uk/"
+      }
+    ]
+  },
+  {
+    "page": "Streaming",
+    "section": "Tracking / Databases",
+    "subsection": null,
+    "subsubsection": null,
     "title": "listal",
     "url": "https://www.listal.com/",
     "description": "Movie Database",
@@ -229362,6 +229290,24 @@
       {
         "text": "⁠The Numbers",
         "url": "https://www.the-numbers.com/"
+      }
+    ]
+  },
+  {
+    "page": "Streaming",
+    "section": "Tracking / Databases",
+    "subsection": null,
+    "subsubsection": null,
+    "title": "⁠Holodex",
+    "url": "https://holodex.net/",
+    "description": "VTuber Stream Tracker + Multi-View Player",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠Holodex",
+        "url": "https://holodex.net/"
       }
     ]
   },
@@ -230582,7 +230528,7 @@
     "subsubsection": null,
     "title": "Episode Calendar",
     "url": "https://episodecalendar.com/",
-    "description": "or - TV Schedules /",
+    "description": ", or - TV Schedules /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -230590,6 +230536,10 @@
       {
         "text": "Episode Calendar",
         "url": "https://episodecalendar.com/"
+      },
+      {
+        "text": "⁠Movieclip",
+        "url": "https://movieclip.co.uk/"
       },
       {
         "text": "Next Episode",
@@ -230608,7 +230558,7 @@
     "subsubsection": null,
     "title": "TrailerPunk",
     "url": "https://trailerpunk.com/",
-    "description": "Newest Movie Trailers",
+    "description": "or - Newest Movie Trailers",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -230616,6 +230566,10 @@
       {
         "text": "TrailerPunk",
         "url": "https://trailerpunk.com/"
+      },
+      {
+        "text": "⁠Movieclip",
+        "url": "https://movieclip.co.uk/"
       }
     ]
   },
@@ -230714,7 +230668,7 @@
     "subsubsection": null,
     "title": "Upcoming Anime Dubs",
     "url": "https://myanimelist.net/forum/?topicid=1692966",
-    "description": "or - Anime Dub Release Trackers",
+    "description": "or or - Anime Dub Release Trackers",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -230722,6 +230676,10 @@
       {
         "text": "Upcoming Anime Dubs",
         "url": "https://myanimelist.net/forum/?topicid=1692966"
+      },
+      {
+        "text": "⁠DubMorrow",
+        "url": "https://dubmorrow.com/"
       },
       {
         "text": "Dub Schedule",
