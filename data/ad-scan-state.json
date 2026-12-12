@@ -2852,13 +2852,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 33,
+  "page_kb": 207,
   "pages": [
    "Adblock"
   ],
@@ -4906,7 +4906,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -6217,7 +6217,7 @@
   "ad_requests": 0,
   "ad_slots": 2,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -7031,10 +7031,10 @@
  },
  "afratafreeh.com": {
   "ad_domains": 3,
-  "ad_requests": 8,
+  "ad_requests": 9,
   "ad_slots": 0,
-  "ad_weight_pct": 78.8,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 83.4,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -7044,13 +7044,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 669,
+  "page_kb": 840,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 63.5,
+  "score": 62.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -8333,13 +8333,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 962,
+  "page_kb": 934,
   "pages": [
    "Adblock"
   ],
@@ -10105,29 +10105,35 @@
   "verdict": "Light advertising"
  },
  "alternativeto.net": {
-  "ad_domains": 4,
-  "ad_requests": 21,
-  "ad_slots": 4,
-  "ad_weight_pct": 52.6,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_domains": 10,
+  "ad_requests": 67,
+  "ad_slots": 2,
+  "ad_weight_pct": 61.5,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
+   "cm.g.doubleclick.net",
+   "cms.quantserve.com",
    "googleads.g.doubleclick.net",
+   "match.adsrvr.org",
+   "onetag-sys.com",
    "pagead2.googlesyndication.com",
    "stats.g.doubleclick.net",
-   "www.googletagmanager.com"
+   "tpc.googlesyndication.com",
+   "www.googletagmanager.com",
+   "x.bidswitch.net"
   ],
   "ok": true,
-  "page_kb": 1265,
+  "page_kb": 1615,
   "pages": [
    "Downloading",
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 23.0,
+  "score": 20.0,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -17130,13 +17136,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 207,
+  "page_kb": 223,
   "pages": [
    "Educational",
    "Storage"
@@ -17399,13 +17405,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 432,
+  "page_kb": 434,
   "pages": [
    "Adblock"
   ],
@@ -20564,13 +20570,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1548,
+  "page_kb": 1457,
   "pages": [
    "Linux",
    "Torrenting"
@@ -22088,8 +22094,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 9.8,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 11.5,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -22097,14 +22103,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1811,
+  "page_kb": 1576,
   "pages": [
    "Artificial-Intelligence"
   ],
   "popups": 0,
-  "refs": 15,
-  "score": 89.6,
-  "starred": 2,
+  "refs": 13,
+  "score": 88.8,
+  "starred": 4,
   "status": "online",
   "sticky_ads": 0,
   "title": "Video Arena: Compare the Best AI Video Generators",
@@ -22237,7 +22243,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -25315,10 +25321,10 @@
  },
  "audiosex.pro": {
   "ad_domains": 4,
-  "ad_requests": 66,
+  "ad_requests": 27,
   "ad_slots": 3,
-  "ad_weight_pct": 54.7,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 70.9,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
@@ -25329,7 +25335,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2555,
+  "page_kb": 1236,
   "pages": [
    "Educational",
    "Music"
@@ -25450,13 +25456,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 530,
+  "page_kb": 608,
   "pages": [
    "Educational",
    "Music"
@@ -26754,13 +26760,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 490,
+  "page_kb": 514,
   "pages": [
    "Adblock"
   ],
@@ -35918,13 +35924,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 29,
+  "page_kb": 27,
   "pages": [
    "Educational"
   ],
@@ -36484,7 +36490,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -36780,7 +36786,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -36809,7 +36815,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -42302,13 +42308,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 182,
+  "page_kb": 274,
   "pages": [
    "Artificial-Intelligence"
   ],
@@ -42480,8 +42486,8 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 7.7,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 6.4,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -42490,13 +42496,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2260,
+  "page_kb": 2802,
   "pages": [
    "Artificial-Intelligence"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 86.7,
+  "score": 87.3,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -42604,8 +42610,8 @@
   "ad_domains": 4,
   "ad_requests": 9,
   "ad_slots": 0,
-  "ad_weight_pct": 31.7,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 31.9,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "D",
@@ -42616,7 +42622,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2383,
+  "page_kb": 2408,
   "pages": [
    "Artificial-Intelligence",
    "Storage"
@@ -42624,7 +42630,7 @@
   "popups": 0,
   "refs": 4,
   "score": 54.5,
-  "starred": 2,
+  "starred": 0,
   "status": "online",
   "sticky_ads": 0,
   "title": "Z.ai - Advanced AI Chatbot & Agent powered by GLM-5.3-Flash",
@@ -43385,13 +43391,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 84,
+  "page_kb": 85,
   "pages": [
    "Educational"
   ],
@@ -43401,7 +43407,7 @@
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Chess Second \u2014 Repertoire, Training & Opponent Prep for OTB Chess",
+  "title": "Chess Second \u2014 Repertoire, Training & Opponent Scouting for OTB Chess",
   "topics": [
    "Learning"
   ],
@@ -43505,13 +43511,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 94,
+  "page_kb": 95,
   "pages": [
    "Educational"
   ],
@@ -47272,7 +47278,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -49271,6 +49277,35 @@
   ],
   "trackers": 0,
   "url": "https://code.briarproject.org/briar/briar",
+  "verdict": "Effectively ad-free"
+ },
+ "code.getflourish.org": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 2,
+  "pages": [
+   "Mobile"
+  ],
+  "popups": 0,
+  "refs": 1,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "FlourishDev - Flourish Code: Notice your breath.",
+  "topics": [
+   "Android Apps"
+  ],
+  "trackers": 0,
+  "url": "https://code.getflourish.org/",
   "verdict": "Effectively ad-free"
  },
  "code.org": {
@@ -52046,13 +52081,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 472,
+  "page_kb": 461,
   "pages": [
    "Adblock",
    "Misc"
@@ -54039,13 +54074,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 91,
+  "page_kb": 108,
   "pages": [
    "Downloading"
   ],
@@ -54055,7 +54090,7 @@
   "starred": 3,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Support Our Website - CRACKSurl",
+  "title": "CRACKSurl",
   "topics": [
    "Downloads"
   ],
@@ -54468,6 +54503,35 @@
   ],
   "trackers": 0,
   "url": "https://crichd.at/",
+  "verdict": "Effectively ad-free"
+ },
+ "crichd.es": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 122,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "CricHD Live Cricket Streaming - Watch Live Cricket",
+  "topics": [
+   "Live TV & Sports"
+  ],
+  "trackers": 0,
+  "url": "https://crichd.es/",
   "verdict": "Effectively ad-free"
  },
  "crickmail.pages.dev": {
@@ -55072,7 +55136,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -62292,7 +62356,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -67420,13 +67484,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1075,
+  "page_kb": 1125,
   "pages": [
    "Adblock"
   ],
@@ -67509,7 +67573,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -71036,6 +71100,39 @@
   "url": "https://duanjuhk.com/",
   "verdict": "Very clean"
  },
+ "dubmorrow.com": {
+  "ad_domains": 3,
+  "ad_requests": 8,
+  "ad_slots": 0,
+  "ad_weight_pct": 6.0,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "B",
+  "networks": [
+   "googleads.g.doubleclick.net",
+   "pagead2.googlesyndication.com",
+   "www.googletagmanager.com"
+  ],
+  "ok": true,
+  "page_kb": 8282,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 1,
+  "score": 75.5,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Anime English Dub Calendar: English Dub Release Dates, Cast & Where to Watch | DubMorrow",
+  "topics": [
+   "Trackers & Databases"
+  ],
+  "trackers": 1,
+  "url": "https://dubmorrow.com/",
+  "verdict": "Light advertising"
+ },
  "dubolt.com": {
   "ad_domains": 1,
   "ad_requests": 1,
@@ -71942,7 +72039,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -76677,7 +76774,7 @@
   "ad_requests": 2,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -76686,7 +76783,7 @@
    "static.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 1313,
+  "page_kb": 1419,
   "pages": [
    "Adblock",
    "Mobile"
@@ -78752,7 +78849,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -85259,13 +85356,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1260,
+  "page_kb": 1364,
   "pages": [
    "Linux"
   ],
@@ -86180,6 +86277,37 @@
   "trackers": 1,
   "url": "https://flive.dpdns.org/",
   "verdict": "Light advertising"
+ },
+ "flive.st": {
+  "ad_domains": 1,
+  "ad_requests": 1,
+  "ad_slots": 0,
+  "ad_weight_pct": 11.6,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A",
+  "networks": [
+   "www.googletagmanager.com"
+  ],
+  "ok": true,
+  "page_kb": 1559,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 4,
+  "score": 89.2,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "flive \u2014 Live Sports Fixtures & Streams",
+  "topics": [
+   "Live TV & Sports"
+  ],
+  "trackers": 1,
+  "url": "https://flive.st/",
+  "verdict": "Very clean"
  },
  "flix.quest": {
   "ad_domains": 1,
@@ -87829,7 +87957,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -89237,13 +89365,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 186,
+  "page_kb": 180,
   "pages": [
    "Gaming",
    "Linux"
@@ -92413,6 +92541,37 @@
   ],
   "trackers": 2,
   "url": "https://freestreams-live1j.pk/",
+  "verdict": "Very clean"
+ },
+ "freestreams-live1k.pk": {
+  "ad_domains": 1,
+  "ad_requests": 1,
+  "ad_slots": 0,
+  "ad_weight_pct": 18.0,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A",
+  "networks": [
+   "www.googletagmanager.com"
+  ],
+  "ok": true,
+  "page_kb": 960,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 85.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Free Sports Streaming | FreeStreams-live1 | Football & NFL stream",
+  "topics": [
+   "Live TV & Sports"
+  ],
+  "trackers": 3,
+  "url": "https://freestreams-live1k.pk/",
   "verdict": "Very clean"
  },
  "freesub.live": {
@@ -97222,7 +97381,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -99065,7 +99224,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -99535,13 +99694,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 831,
+  "page_kb": 904,
   "pages": [
    "Linux",
    "Mobile"
@@ -101698,23 +101857,23 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 1.2,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 1.1,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A",
+  "grade": "A+",
   "networks": [
    "pagead2.googlesyndication.com"
   ],
   "ok": true,
-  "page_kb": 2077,
+  "page_kb": 2135,
   "pages": [
    "Artificial-Intelligence"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 94.9,
-  "starred": 2,
+  "score": 95.0,
+  "starred": 4,
   "status": "online",
   "sticky_ads": 0,
   "title": "Google Search",
@@ -101723,7 +101882,7 @@
   ],
   "trackers": 0,
   "url": "https://google.com/aimode",
-  "verdict": "Very clean"
+  "verdict": "Effectively ad-free"
  },
  "google.github.io": {
   "ad_domains": 0,
@@ -103073,13 +103232,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 11544,
+  "page_kb": 11625,
   "pages": [
    "Linux",
    "Mobile"
@@ -106728,13 +106887,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 200,
+  "page_kb": 191,
   "pages": [
    "Adblock"
   ],
@@ -108086,8 +108245,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 20.6,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 22.3,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -108095,13 +108254,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 864,
+  "page_kb": 810,
   "pages": [
    "Artificial-Intelligence"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 84.7,
+  "score": 83.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -108541,24 +108700,24 @@
   "ad_domains": 3,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 0.6,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 2.8,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A",
+  "grade": "B",
   "networks": [
    "ad.doubleclick.net",
    "googleads.g.doubleclick.net",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 28624,
+  "page_kb": 6171,
   "pages": [
    "Artificial-Intelligence"
   ],
   "popups": 0,
   "refs": 3,
-  "score": 85.7,
+  "score": 84.6,
   "starred": 3,
   "status": "online",
   "sticky_ads": 0,
@@ -108568,7 +108727,7 @@
   ],
   "trackers": 1,
   "url": "https://hermes-agent.nousresearch.com/",
-  "verdict": "Very clean"
+  "verdict": "Light advertising"
  },
  "heroicgameslauncher.com": {
   "ad_domains": 0,
@@ -110772,6 +110931,37 @@
   "url": "https://hollymoviehd.cc/",
   "verdict": "Effectively ad-free"
  },
+ "holodex.net": {
+  "ad_domains": 1,
+  "ad_requests": 2,
+  "ad_slots": 0,
+  "ad_weight_pct": 19.3,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "B",
+  "networks": [
+   "www.googletagmanager.com"
+  ],
+  "ok": true,
+  "page_kb": 1529,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 83.3,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Holodex",
+  "topics": [
+   "Trackers & Databases"
+  ],
+  "trackers": 2,
+  "url": "https://holodex.net/",
+  "verdict": "Light advertising"
+ },
  "holybooks.com": {
   "ad_domains": 10,
   "ad_requests": 64,
@@ -112222,13 +112412,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 347,
+  "page_kb": 613,
   "pages": [
    "Artificial-Intelligence",
    "Educational",
@@ -112738,10 +112928,10 @@
  },
  "hybrid-analysis.com": {
   "ad_domains": 4,
-  "ad_requests": 5,
+  "ad_requests": 6,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -112752,14 +112942,14 @@
    "secure.adnxs.com"
   ],
   "ok": true,
-  "page_kb": 1121,
+  "page_kb": 1119,
   "pages": [
    "Adblock",
    "Mobile"
   ],
   "popups": 0,
   "refs": 3,
-  "score": 80.5,
+  "score": 79.0,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -112829,6 +113019,37 @@
   "trackers": 0,
   "url": "https://hydraapp.io/",
   "verdict": "Effectively ad-free"
+ },
+ "hydrahd.app": {
+  "ad_domains": 1,
+  "ad_requests": 1,
+  "ad_slots": 0,
+  "ad_weight_pct": 11.5,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A",
+  "networks": [
+   "www.googletagmanager.com"
+  ],
+  "ok": true,
+  "page_kb": 1446,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 89.2,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "HydraHD - Watch Movies and Series in High Definition",
+  "topics": [
+   "Movies & TV"
+  ],
+  "trackers": 1,
+  "url": "https://hydrahd.app/",
+  "verdict": "Very clean"
  },
  "hydrahd.com": {
   "ad_domains": 1,
@@ -117706,6 +117927,35 @@
   "url": "https://intellectual.insprill.net/",
   "verdict": "Effectively ad-free"
  },
+ "intelligence.ai": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 269,
+  "pages": [
+   "Artificial-Intelligence"
+  ],
+  "popups": 0,
+  "refs": 4,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Intelligence | Create with AI, Compare Models",
+  "topics": [
+   "AI Tools"
+  ],
+  "trackers": 0,
+  "url": "https://intelligence.ai/",
+  "verdict": "Effectively ad-free"
+ },
  "inteltechniques.com": {
   "ad_domains": 0,
   "ad_requests": 0,
@@ -120138,8 +120388,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 9.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 10.7,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -120147,13 +120397,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1833,
+  "page_kb": 1570,
   "pages": [
    "Gaming"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 90.5,
+  "score": 89.7,
   "starred": 4,
   "status": "online",
   "sticky_ads": 0,
@@ -120504,35 +120754,33 @@
   "verdict": "Very clean"
  },
  "ivy.rest": {
-  "ad_domains": 1,
-  "ad_requests": 1,
+  "ad_domains": 0,
+  "ad_requests": 0,
   "ad_slots": 0,
-  "ad_weight_pct": 80.9,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
-  "grade": "B",
-  "networks": [
-   "www.googletagmanager.com"
-  ],
+  "grade": "A+",
+  "networks": [],
   "ok": true,
-  "page_kb": 220,
+  "page_kb": 0,
   "pages": [
    "Gaming"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 80.0,
+  "score": 100.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Google",
+  "title": "ivy moved",
   "topics": [
    "Browser Games"
   ],
-  "trackers": 1,
+  "trackers": 0,
   "url": "https://ivy.rest/",
-  "verdict": "Light advertising"
+  "verdict": "Effectively ad-free"
  },
  "ivypanda.com": {
   "ad_domains": 1,
@@ -120871,8 +121119,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 7.4,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 7.5,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -120880,7 +121128,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2388,
+  "page_kb": 2391,
   "pages": [
    "Artificial-Intelligence"
   ],
@@ -124124,7 +124372,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -131725,8 +131973,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 0.6,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 0.4,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -131734,13 +131982,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 50336,
+  "page_kb": 81518,
   "pages": [
    "Artificial-Intelligence"
   ],
   "popups": 0,
   "refs": 3,
-  "score": 92.2,
+  "score": 92.3,
   "starred": 3,
   "status": "online",
   "sticky_ads": 0,
@@ -136252,13 +136500,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 438,
+  "page_kb": 439,
   "pages": [
    "Adblock"
   ],
@@ -136457,13 +136705,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 111,
+  "page_kb": 123,
   "pages": [
    "Gaming"
   ],
@@ -139611,13 +139859,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 223,
+  "page_kb": 275,
   "pages": [
    "Artificial-Intelligence"
   ],
@@ -140068,13 +140316,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 13,
+  "page_kb": 15,
   "pages": [
    "Artificial-Intelligence"
   ],
@@ -140084,7 +140332,7 @@
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Download LM Studio - Mac, Linux, Windows",
+  "title": "Download LM Studio and Bionic",
   "topics": [
    "AI Tools"
   ],
@@ -143506,8 +143754,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 29.5,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 30.0,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -143515,14 +143763,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 582,
+  "page_kb": 583,
   "pages": [
    "Educational",
    "Music"
   ],
   "popups": 0,
   "refs": 3,
-  "score": 80.2,
+  "score": 80.0,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -154017,28 +154265,36 @@
   "verdict": "Effectively ad-free"
  },
  "minesweeper.online": {
-  "ad_domains": 4,
-  "ad_requests": 12,
+  "ad_domains": 16,
+  "ad_requests": 42,
   "ad_slots": 1,
-  "ad_weight_pct": 59.6,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 62.7,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
-  "grade": "D",
+  "grade": "F",
   "networks": [
+   "ad.doubleclick.net",
+   "d.agkn.com",
+   "dt.adsafeprotected.com",
+   "enduser.adsrvr.org",
+   "fw.adsafeprotected.com",
    "googleads.g.doubleclick.net",
+   "googleads4.g.doubleclick.net",
+   "jsconfig.adsafeprotected.com",
    "pagead2.googlesyndication.com",
-   "stats.g.doubleclick.net",
-   "www.googletagmanager.com"
+   "s.update.adsrvr.org",
+   "s0.2mdn.net",
+   "static.adsafeprotected.com"
   ],
   "ok": true,
-  "page_kb": 991,
+  "page_kb": 1396,
   "pages": [
    "Gaming"
   ],
   "popups": 0,
   "refs": 3,
-  "score": 44.0,
+  "score": 19.0,
   "starred": 3,
   "status": "online",
   "sticky_ads": 1,
@@ -154048,7 +154304,7 @@
   ],
   "trackers": 2,
   "url": "https://minesweeper.online/",
-  "verdict": "Heavy advertising"
+  "verdict": "Ad-saturated / hostile"
  },
  "minesweepergame.com": {
   "ad_domains": 0,
@@ -155311,26 +155567,27 @@
   "verdict": "Light advertising"
  },
  "mkpc.malahieude.net": {
-  "ad_domains": 2,
+  "ad_domains": 3,
   "ad_requests": 21,
   "ad_slots": 1,
-  "ad_weight_pct": 61.5,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 73.7,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
-  "grade": "D",
+  "grade": "E",
   "networks": [
    "googleads.g.doubleclick.net",
-   "pagead2.googlesyndication.com"
+   "pagead2.googlesyndication.com",
+   "tpc.googlesyndication.com"
   ],
   "ok": true,
-  "page_kb": 675,
+  "page_kb": 747,
   "pages": [
    "Gaming"
   ],
   "popups": 0,
   "refs": 3,
-  "score": 44.0,
+  "score": 41.0,
   "starred": 3,
   "status": "online",
   "sticky_ads": 0,
@@ -155340,7 +155597,7 @@
   ],
   "trackers": 0,
   "url": "https://mkpc.malahieude.net/mariokart.php",
-  "verdict": "Heavy advertising"
+  "verdict": "Very heavy advertising"
  },
  "mkvbase.site": {
   "ad_domains": 0,
@@ -157433,6 +157690,35 @@
   "url": "https://moonflix.website/",
   "verdict": "Very clean"
  },
+ "mooshieui.com": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 1,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 527,
+  "pages": [
+   "Artificial-Intelligence"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 95.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "MooshieUI - Interface for ComfyUI and NovelAI",
+  "topics": [
+   "AI Tools"
+  ],
+  "trackers": 0,
+  "url": "https://mooshieui.com/",
+  "verdict": "Effectively ad-free"
+ },
  "moovie.fun": {
   "ad_domains": 0,
   "ad_requests": 0,
@@ -158178,6 +158464,35 @@
   "trackers": 1,
   "url": "https://movieboxonline.net",
   "verdict": "Very clean"
+ },
+ "movieclip.co.uk": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
+  "error": "blocked: bot challenge page",
+  "fails": 1,
+  "grade": "A+",
+  "networks": [],
+  "ok": false,
+  "page_kb": 5,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 4,
+  "score": 100.0,
+  "starred": 0,
+  "status": "blocked",
+  "sticky_ads": 0,
+  "title": "Just a moment...",
+  "topics": [
+   "Trackers & Databases"
+  ],
+  "trackers": 0,
+  "url": "https://movieclip.co.uk/",
+  "verdict": "Effectively ad-free"
  },
  "moviedle.xyz": {
   "ad_domains": 22,
@@ -159496,7 +159811,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -160085,13 +160400,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1782,
+  "page_kb": 1804,
   "pages": [
    "Adblock"
   ],
@@ -161890,13 +162205,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1457,
+  "page_kb": 1460,
   "pages": [
    "Educational"
   ],
@@ -162013,13 +162328,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1249,
+  "page_kb": 1250,
   "pages": [
    "Artificial-Intelligence"
   ],
@@ -163066,39 +163381,38 @@
   "verdict": "Heavy advertising"
  },
  "mythopedia.com": {
-  "ad_domains": 35,
-  "ad_requests": 89,
-  "ad_slots": 6,
-  "ad_weight_pct": 13.2,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_domains": 11,
+  "ad_requests": 19,
+  "ad_slots": 5,
+  "ad_weight_pct": 11.2,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "7a75193f141b7af076c42c88ba06be30.safeframe.googlesyndication.com",
-   "a.teads.tv",
-   "api.id5-sync.com",
    "cdn.id5-sync.com",
-   "cm.g.doubleclick.net",
-   "direct.adsrvr.org",
-   "dsum-sec.casalemedia.com",
-   "eb2.3lift.com",
-   "fastlane.rubiconproject.com",
-   "g2.gumgum.com",
-   "grid-bidder.criteo.com",
-   "gum.criteo.com"
+   "gum.criteo.com",
+   "id.crwdcntrl.net",
+   "id5-sync.com",
+   "lb.eu-1-id5-sync.com",
+   "lbs.eu-1-id5-sync.com",
+   "match.adsrvr.org",
+   "pixel.rubiconproject.com",
+   "sb.scorecardresearch.com",
+   "securepubads.g.doubleclick.net",
+   "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4242,
+  "page_kb": 4177,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 2.9,
+  "score": 15.4,
   "starred": 0,
   "status": "online",
-  "sticky_ads": 1,
+  "sticky_ads": 0,
   "title": "Encyclopedia of Mythology \u2013 Mythopedia",
   "topics": [
    "Learning"
@@ -166367,6 +166681,35 @@
   "url": "https://nextdns.io",
   "verdict": "Effectively ad-free"
  },
+ "nextgenu.org": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
+  "error": "blocked: bot challenge page",
+  "fails": 1,
+  "grade": "A+",
+  "networks": [],
+  "ok": false,
+  "page_kb": 4,
+  "pages": [
+   "Educational"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 100.0,
+  "starred": 0,
+  "status": "blocked",
+  "sticky_ads": 0,
+  "title": "Just a moment...",
+  "topics": [
+   "Science & Maths"
+  ],
+  "trackers": 0,
+  "url": "https://nextgenu.org/",
+  "verdict": "Effectively ad-free"
+ },
  "nextjs.org": {
   "ad_domains": 0,
   "ad_requests": 0,
@@ -166882,7 +167225,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -173165,7 +173508,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -174455,7 +174798,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -174603,8 +174946,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 60.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 61.7,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -174613,7 +174956,7 @@
    "www.googletagservices.com"
   ],
   "ok": true,
-  "page_kb": 463,
+  "page_kb": 483,
   "pages": [
    "Educational",
    "Gaming"
@@ -178579,8 +178922,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 3.2,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 3.1,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -178589,13 +178932,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 10823,
+  "page_kb": 11388,
   "pages": [
    "Artificial-Intelligence"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 87.4,
+  "score": 87.5,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -179553,13 +179896,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 24,
+  "page_kb": 25,
   "pages": [
    "Gaming",
    "Misc"
@@ -182830,30 +183173,30 @@
   "verdict": "Effectively ad-free"
  },
  "pastebin.com": {
-  "ad_domains": 42,
-  "ad_requests": 73,
-  "ad_slots": 1,
-  "ad_weight_pct": 69.7,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_domains": 17,
+  "ad_requests": 33,
+  "ad_slots": 5,
+  "ad_weight_pct": 66.2,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
    "ads.pubmatic.com",
-   "ap.lijit.com",
-   "b1sync.outbrain.com",
    "bcp.crwdcntrl.net",
    "c.amazon-adsystem.com",
-   "c1.adform.net",
-   "cdn.id5-sync.com",
    "cm.g.doubleclick.net",
    "config.aps.amazon-adsystem.com",
-   "cs.media.net",
-   "csync.smartadserver.com",
-   "eb2.3lift.com"
+   "gum.criteo.com",
+   "id5-sync.com",
+   "image6.pubmatic.com",
+   "lb.eu-1-id5-sync.com",
+   "odb.outbrain.com",
+   "pagead2.googlesyndication.com",
+   "prg-apac.smartadserver.com"
   ],
   "ok": true,
-  "page_kb": 823,
+  "page_kb": 718,
   "pages": [
    "Downloading",
    "Misc",
@@ -182862,7 +183205,7 @@
   ],
   "popups": 0,
   "refs": 4,
-  "score": 24.5,
+  "score": 4.5,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -183739,7 +184082,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -184157,8 +184500,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 19.2,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 20.0,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -184167,13 +184510,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1493,
+  "page_kb": 1445,
   "pages": [
    "Artificial-Intelligence"
   ],
   "popups": 0,
   "refs": 10,
-  "score": 78.9,
+  "score": 78.5,
   "starred": 6,
   "status": "online",
   "sticky_ads": 0,
@@ -184893,33 +185236,32 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 17.1,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 17.8,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A",
+  "grade": "B",
   "networks": [
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1730,
+  "page_kb": 1679,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 85.0,
+  "score": 84.6,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
   "title": "PhET: Free online physics, chemistry, biology, earth science and math simulations | PhET S",
   "topics": [
-   "Courses",
    "Science & Maths"
   ],
   "trackers": 1,
   "url": "https://phet.colorado.edu/",
-  "verdict": "Very clean"
+  "verdict": "Light advertising"
  },
  "phi-phenomenon.org": {
   "ad_domains": 0,
@@ -185925,13 +186267,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1186,
+  "page_kb": 3249,
   "pages": [
    "Adblock"
   ],
@@ -196141,7 +196483,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -196703,13 +197045,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1011,
+  "page_kb": 1051,
   "pages": [
    "Adblock",
    "Misc"
@@ -196763,13 +197105,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 3428,
+  "page_kb": 3424,
   "pages": [
    "Adblock"
   ],
@@ -196779,7 +197121,7 @@
   "starred": 3,
   "status": "online",
   "sticky_ads": 0,
-  "title": "The best VPN for speed and security | Proton VPN",
+  "title": "The best VPN for speed and security",
   "topics": [
    "Adblocking"
   ],
@@ -198652,7 +198994,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -206787,7 +207129,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 100.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -206795,7 +207137,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 164,
+  "page_kb": 167,
   "pages": [
    "Adblock",
    "Artificial-Intelligence",
@@ -206813,9 +207155,9 @@
    "Torrenting"
   ],
   "popups": 0,
-  "refs": 297,
+  "refs": 311,
   "score": 80.0,
-  "starred": 64,
+  "starred": 69,
   "status": "online",
   "sticky_ads": 0,
   "title": "Base64",
@@ -206859,8 +207201,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 7.8,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 7.9,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -206868,7 +207210,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2116,
+  "page_kb": 2119,
   "pages": [
    "Artificial-Intelligence",
    "Downloading",
@@ -206880,8 +207222,8 @@
    "Reading"
   ],
   "popups": 0,
-  "refs": 30,
-  "score": 91.1,
+  "refs": 29,
+  "score": 91.0,
   "starred": 3,
   "status": "online",
   "sticky_ads": 0,
@@ -207590,30 +207932,30 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1088,
+  "page_kb": 2025,
   "pages": [
    "Adblock",
    "Mobile"
   ],
   "popups": 0,
-  "refs": 7,
+  "refs": 6,
   "score": 100.0,
-  "starred": 5,
+  "starred": 1,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Rethink | Fast, secure, configurable, private DNS + Firewall for Android.",
+  "title": "DNS + Firewall App for Android 6+ | Rethink",
   "topics": [
    "Adblocking",
    "Android Apps"
   ],
   "trackers": 0,
-  "url": "https://rethinkdns.com/",
+  "url": "https://rethinkdns.com/app",
   "verdict": "Effectively ad-free"
  },
  "retractionwatch.com": {
@@ -208010,37 +208352,35 @@
   "verdict": "Ad-saturated / hostile"
  },
  "retrogametalk.com": {
-  "ad_domains": 1,
-  "ad_requests": 1,
+  "ad_domains": 0,
+  "ad_requests": 0,
   "ad_slots": 0,
-  "ad_weight_pct": 2.5,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
-  "error": "",
-  "fails": 0,
-  "grade": "A",
-  "networks": [
-   "www.googletagmanager.com"
-  ],
-  "ok": true,
-  "page_kb": 7051,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
+  "error": "blocked: bot challenge page",
+  "fails": 1,
+  "grade": "A+",
+  "networks": [],
+  "ok": false,
+  "page_kb": 10,
   "pages": [
    "Gaming",
    "Misc"
   ],
   "popups": 0,
   "refs": 3,
-  "score": 93.8,
+  "score": 100.0,
   "starred": 2,
-  "status": "online",
+  "status": "blocked",
   "sticky_ads": 0,
-  "title": "Retro Gaming Community | RetroGameTalk",
+  "title": "Just a moment...",
   "topics": [
    "Emulation & ROMs",
    "Everything Else"
   ],
-  "trackers": 1,
+  "trackers": 0,
   "url": "https://retrogametalk.com/",
-  "verdict": "Very clean"
+  "verdict": "Effectively ad-free"
  },
  "retrogaming.dpdns.org": {
   "ad_domains": 2,
@@ -212699,7 +213039,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -213595,7 +213935,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -217528,13 +217868,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 68,
+  "page_kb": 71,
   "pages": [
    "Adblock",
    "Artificial-Intelligence"
@@ -222092,7 +222432,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -222702,7 +223042,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -226617,7 +226957,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -229664,7 +230004,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -230298,7 +230638,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -232351,13 +232691,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 340,
+  "page_kb": 341,
   "pages": [
    "Adblock"
   ],
@@ -234065,7 +234405,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -240216,8 +240556,8 @@
   "ad_domains": 4,
   "ad_requests": 9,
   "ad_slots": 0,
-  "ad_weight_pct": 36.8,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 46.3,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "D",
@@ -240228,13 +240568,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2063,
+  "page_kb": 1667,
   "pages": [
    "Adblock"
   ],
   "popups": 0,
-  "refs": 2,
-  "score": 56.0,
+  "refs": 4,
+  "score": 55.0,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -240242,7 +240582,7 @@
   "topics": [
    "Adblocking"
   ],
-  "trackers": 7,
+  "trackers": 9,
   "url": "https://tailscale.com/",
   "verdict": "Heavy advertising"
  },
@@ -244194,8 +244534,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 70.3,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 67.5,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -244203,7 +244543,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 420,
+  "page_kb": 441,
   "pages": [
    "Artificial-Intelligence"
   ],
@@ -246370,13 +246710,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 286,
+  "page_kb": 277,
   "pages": [
    "Adblock"
   ],
@@ -248510,6 +248850,35 @@
   ],
   "trackers": 0,
   "url": "https://thu-tram.github.io/tpl/",
+  "verdict": "Effectively ad-free"
+ },
+ "thugtv.cc": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 2343,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "ThugTV \u2014 Stream & Download Movies and TV Shows Free in HD",
+  "topics": [
+   "Movies & TV"
+  ],
+  "trackers": 0,
+  "url": "https://thugtv.cc",
   "verdict": "Effectively ad-free"
  },
  "thugtv.online": {
@@ -252338,7 +252707,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -254975,7 +255344,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -257229,13 +257598,13 @@
   "ad_requests": 0,
   "ad_slots": 1,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 2683,
+  "page_kb": 3006,
   "pages": [
    "Adblock",
    "Misc"
@@ -260907,13 +261276,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 905,
+  "page_kb": 829,
   "pages": [
    "Artificial-Intelligence"
   ],
@@ -261210,7 +261579,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -261839,13 +262208,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1052,
+  "page_kb": 1051,
   "pages": [
    "Linux"
   ],
@@ -265970,7 +266339,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 11.7,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -265978,7 +266347,7 @@
    "pagead2.googlesyndication.com"
   ],
   "ok": true,
-  "page_kb": 206,
+  "page_kb": 208,
   "pages": [
    "Downloading",
    "Gaming",
@@ -275415,7 +275784,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -277256,13 +277625,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 4566,
+  "page_kb": 4405,
   "pages": [
    "Adblock"
   ],
@@ -277470,7 +277839,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -279593,7 +279962,7 @@
   "ad_requests": 2,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -279602,7 +279971,7 @@
    "static.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 1112,
+  "page_kb": 1218,
   "pages": [
    "Gaming",
    "Misc",
@@ -284680,13 +285049,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 7693,
+  "page_kb": 6683,
   "pages": [
    "Artificial-Intelligence",
    "Reading"
@@ -289954,8 +290323,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 12.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 12.2,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -289964,14 +290333,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2734,
+  "page_kb": 2735,
   "pages": [
    "Artificial-Intelligence",
    "Music"
   ],
   "popups": 0,
   "refs": 6,
-  "score": 82.5,
+  "score": 82.4,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -290423,7 +290792,7 @@
   "ad_requests": 3,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -290431,7 +290800,7 @@
    "sb.scorecardresearch.com"
   ],
   "ok": true,
-  "page_kb": 1851,
+  "page_kb": 1451,
   "pages": [
    "Educational",
    "Music",
@@ -297795,7 +298164,7 @@
   "ad_requests": 4,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -297804,7 +298173,7 @@
    "static.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 2493,
+  "page_kb": 2638,
   "pages": [
    "Educational",
    "Music"
@@ -298360,8 +298729,8 @@
   "ad_domains": 10,
   "ad_requests": 18,
   "ad_slots": 0,
-  "ad_weight_pct": 7.5,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 8.0,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "D",
@@ -298378,13 +298747,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2248,
+  "page_kb": 2695,
   "pages": [
    "Adblock"
   ],
   "popups": 0,
   "refs": 3,
-  "score": 44.2,
+  "score": 44.0,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -304162,6 +304531,35 @@
   "url": "https://www.diziizle.you/",
   "verdict": "Heavy advertising"
  },
+ "www.diziyou.love": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
+  "error": "blocked: bot challenge page",
+  "fails": 1,
+  "grade": "A+",
+  "networks": [],
+  "ok": false,
+  "page_kb": 3,
+  "pages": [
+   "Non-Eng"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 100.0,
+  "starred": 0,
+  "status": "blocked",
+  "sticky_ads": 0,
+  "title": "Attention Required! | Cloudflare",
+  "topics": [
+   "Non-English"
+  ],
+  "trackers": 0,
+  "url": "https://www.diziyou.love/",
+  "verdict": "Effectively ad-free"
+ },
  "www.diziyou.one": {
   "ad_domains": 0,
   "ad_requests": 0,
@@ -306360,8 +306758,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 80.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 80.3,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -306369,7 +306767,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 204,
+  "page_kb": 207,
   "pages": [
    "Educational",
    "Reading"
@@ -307897,27 +308295,30 @@
   "verdict": "Effectively ad-free"
  },
  "www.emule-project.com": {
-  "ad_domains": 2,
-  "ad_requests": 20,
-  "ad_slots": 0,
-  "ad_weight_pct": 82.6,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_domains": 5,
+  "ad_requests": 58,
+  "ad_slots": 2,
+  "ad_weight_pct": 79.3,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
-  "grade": "D",
+  "grade": "E",
   "networks": [
+   "cm.g.doubleclick.net",
    "googleads.g.doubleclick.net",
-   "pagead2.googlesyndication.com"
+   "onetag-sys.com",
+   "pagead2.googlesyndication.com",
+   "tpc.googlesyndication.com"
   ],
   "ok": true,
-  "page_kb": 653,
+  "page_kb": 1155,
   "pages": [
    "Downloading",
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 49.0,
+  "score": 30.0,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -307928,7 +308329,7 @@
   ],
   "trackers": 0,
   "url": "https://www.emule-project.com/",
-  "verdict": "Heavy advertising"
+  "verdict": "Very heavy advertising"
  },
  "www.emuparadise.me": {
   "ad_domains": 59,
@@ -310420,13 +310821,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1940,
+  "page_kb": 9036,
   "pages": [
    "Educational",
    "Non-Eng",
@@ -310438,7 +310839,7 @@
   "starred": 3,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Facebook",
+  "title": "Log in to Facebook",
   "topics": [
    "Learning",
    "Non-English",
@@ -311172,6 +311573,37 @@
   "trackers": 0,
   "url": "https://www.fctv33go.hair/",
   "verdict": "Effectively ad-free"
+ },
+ "www.fctv33go.quest": {
+  "ad_domains": 1,
+  "ad_requests": 4,
+  "ad_slots": 0,
+  "ad_weight_pct": 94.7,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "B",
+  "networks": [
+   "www.googletagmanager.com"
+  ],
+  "ok": true,
+  "page_kb": 677,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 74.5,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "\u2060FCTV33",
+  "topics": [
+   "Live TV & Sports"
+  ],
+  "trackers": 3,
+  "url": "https://www.fctv33go.quest/",
+  "verdict": "Light advertising"
  },
  "www.fctv33go.skin": {
   "ad_domains": 1,
@@ -312996,13 +313428,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 5036,
+  "page_kb": 4566,
   "pages": [
    "Educational",
    "Misc"
@@ -314793,8 +315225,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 21.2,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 20.8,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -314802,13 +315234,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1437,
+  "page_kb": 1479,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 3,
-  "score": 82.9,
+  "score": 83.1,
   "starred": 3,
   "status": "online",
   "sticky_ads": 0,
@@ -314935,6 +315367,35 @@
   "trackers": 0,
   "url": "https://www.freedosgames.de/",
   "verdict": "Very clean"
+ },
+ "www.freef1.online": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 945,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 4,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Season Pre-Testing \u2014 FreeF1",
+  "topics": [
+   "Live TV & Sports"
+  ],
+  "trackers": 0,
+  "url": "https://www.freef1.online/",
+  "verdict": "Effectively ad-free"
  },
  "www.freeformradio.directory": {
   "ad_domains": 0,
@@ -321975,13 +322436,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 19961,
+  "page_kb": 28387,
   "pages": [
    "Educational",
    "Streaming"
@@ -326117,13 +326578,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 434,
+  "page_kb": 470,
   "pages": [
    "Adblock"
   ],
@@ -327781,7 +328242,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -328148,8 +328609,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 11.1,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 4.7,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -328157,22 +328618,22 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1504,
+  "page_kb": 3598,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 5,
-  "score": 90.0,
+  "score": 92.7,
   "starred": 4,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Khan Academy | Free Online Courses, Lessons & Practice",
+  "title": "Khan Academy | Khan Academy",
   "topics": [
    "Courses",
    "Science & Maths"
   ],
-  "trackers": 0,
+  "trackers": 1,
   "url": "https://www.khanacademy.org/",
   "verdict": "Very clean"
  },
@@ -333955,10 +334416,10 @@
  },
  "www.malwarebytes.com": {
   "ad_domains": 4,
-  "ad_requests": 8,
+  "ad_requests": 9,
   "ad_slots": 45,
-  "ad_weight_pct": 28.6,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 24.3,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
@@ -333969,14 +334430,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2633,
+  "page_kb": 1850,
   "pages": [
    "Adblock",
    "Linux"
   ],
   "popups": 0,
   "refs": 6,
-  "score": 26.2,
+  "score": 27.3,
   "starred": 6,
   "status": "online",
   "sticky_ads": 0,
@@ -333985,7 +334446,7 @@
    "Adblocking",
    "Linux & Mac"
   ],
-  "trackers": 11,
+  "trackers": 10,
   "url": "https://www.malwarebytes.com/",
   "verdict": "Ad-saturated / hostile"
  },
@@ -338729,13 +339190,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 537,
+  "page_kb": 830,
   "pages": [
    "Educational"
   ],
@@ -340926,8 +341387,8 @@
   "ad_domains": 1,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 1.8,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 1.4,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -340935,13 +341396,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 27251,
+  "page_kb": 33564,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 8,
-  "score": 90.1,
+  "score": 89.8,
   "starred": 4,
   "status": "online",
   "sticky_ads": 0,
@@ -340949,7 +341410,7 @@
   "topics": [
    "Learning"
   ],
-  "trackers": 3,
+  "trackers": 4,
   "url": "https://www.nasa.gov/",
   "verdict": "Very clean"
  },
@@ -343487,13 +343948,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 33,
+  "page_kb": 71,
   "pages": [
    "Adblock"
   ],
@@ -344341,7 +344802,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -352045,13 +352506,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 9596,
+  "page_kb": 9447,
   "pages": [
    "Adblock",
    "Educational",
@@ -353860,7 +354321,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -372587,46 +373048,35 @@
   "verdict": "Effectively ad-free"
  },
  "www.tokyvideo.com": {
-  "ad_domains": 10,
-  "ad_requests": 20,
+  "ad_domains": 0,
+  "ad_requests": 0,
   "ad_slots": 0,
-  "ad_weight_pct": 0.1,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
-  "error": "",
-  "fails": 0,
-  "grade": "D",
-  "networks": [
-   "cm.g.doubleclick.net",
-   "dpm.demdex.net",
-   "ib.adnxs.com",
-   "image6.pubmatic.com",
-   "match.adsrvr.org",
-   "pixel.rubiconproject.com",
-   "s.amazon-adsystem.com",
-   "secure.adnxs.com",
-   "sync.smartadserver.com",
-   "us-u.openx.net"
-  ],
-  "ok": true,
-  "page_kb": 2032,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.tokyvideo.com/\", waiting until \"domcontent",
+  "fails": 1,
+  "grade": "A+",
+  "networks": [],
+  "ok": false,
+  "page_kb": 0,
   "pages": [
    "Educational",
    "Streaming"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 45.0,
+  "score": 100.0,
   "starred": 0,
-  "status": "online",
+  "status": "error",
   "sticky_ads": 0,
-  "title": "TokyVideo - Follow your favs",
+  "title": "\u2060TokyVideo",
   "topics": [
    "Learning",
    "Movies & TV"
   ],
   "trackers": 0,
   "url": "https://www.tokyvideo.com/",
-  "verdict": "Heavy advertising"
+  "verdict": "Effectively ad-free"
  },
  "www.tomshardware.com": {
   "ad_domains": 15,
@@ -373013,7 +373463,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -377434,7 +377884,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -377451,7 +377901,7 @@
   "starred": 5,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Official Download of VLC media player for Android\u2122 - VideoLAN",
+  "title": "VLC media player for Android: official download and APK - VideoLAN",
   "topics": [
    "Android Apps",
    "Linux & Mac"
@@ -377770,8 +378220,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 13.1,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 14.2,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -377780,14 +378230,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2364,
+  "page_kb": 2193,
   "pages": [
    "Adblock",
    "Downloading"
   ],
   "popups": 0,
   "refs": 5,
-  "score": 81.5,
+  "score": 80.9,
   "starred": 3,
   "status": "online",
   "sticky_ads": 0,
@@ -380230,13 +380680,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 746,
+  "page_kb": 623,
   "pages": [
    "Adblock"
   ],
@@ -380977,8 +381427,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 46.8,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 47.2,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -380986,7 +381436,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 350,
+  "page_kb": 353,
   "pages": [
    "Adblock"
   ],
@@ -383953,13 +384403,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 143,
+  "page_kb": 145,
   "pages": [
    "Educational"
   ],
@@ -384803,16 +385253,15 @@
   "verdict": "Effectively ad-free"
  },
  "xdaforums.com": {
-  "ad_domains": 19,
-  "ad_requests": 27,
+  "ad_domains": 20,
+  "ad_requests": 41,
   "ad_slots": 11,
-  "ad_weight_pct": 29.6,
-  "checked_utc": "2026-11-12T08:52:56+00:00",
+  "ad_weight_pct": 28.8,
+  "checked_utc": "2026-12-12T10:19:54+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "api.id5-sync.com",
    "bcp.crwdcntrl.net",
    "c.amazon-adsystem.com",
    "cdn.id5-sync.com",
@@ -384823,10 +385272,11 @@
    "image2.pubmatic.com",
    "lb.eu-1-id5-sync.com",
    "lbs.eu-1-id5-sync.com",
-   "match.adsrvr.org"
+   "match.adsrvr.org",
+   "rtb.gumgum.com"
   ],
   "ok": true,
-  "page_kb": 1655,
+  "page_kb": 2348,
   "pages": [
    "Downloading",
    "Mobile",
