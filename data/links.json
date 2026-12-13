@@ -10277,7 +10277,7 @@
     "title": "Vibes",
     "url": "https://vibes.ai/",
     "description": "Unlimited / Meta Sign-Up",
-    "starred": false,
+    "starred": true,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
@@ -28236,6 +28236,24 @@
     "section": "Aerospace Engineering",
     "subsection": "Drones",
     "subsubsection": null,
+    "title": "Awesome Flying FPV",
+    "url": "https://github.com/Matthias84/awesome-flying-fpv",
+    "description": "Remote Copter / Plane Resources",
+    "starred": false,
+    "third_party_index": true,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "Awesome Flying FPV",
+        "url": "https://github.com/Matthias84/awesome-flying-fpv"
+      }
+    ]
+  },
+  {
+    "page": "Educational",
+    "section": "Aerospace Engineering",
+    "subsection": "Drones",
+    "subsubsection": null,
     "title": "⁠UAVs FYI",
     "url": "https://www.uavs.fyi/",
     "description": "Drone Information, Resources, Hardware & Supply Chain Analysis /",
@@ -33648,7 +33666,7 @@
     "subsubsection": null,
     "title": "Muted",
     "url": "https://muted.io/",
-    "description": ", / , , , , , or - Music Theory Learning",
+    "description": ", / , , , , or - Music Theory Learning",
     "starred": true,
     "third_party_index": false,
     "section_link": false,
@@ -33668,10 +33686,6 @@
       {
         "text": "Chromatone",
         "url": "https://chromatone.center/"
-      },
-      {
-        "text": "Teoria",
-        "url": "https://www.teoria.com/index.php"
       },
       {
         "text": "SimplifyingTheory",
@@ -50112,17 +50126,13 @@
     "section": "Educational Tools",
     "subsection": "Research Tools",
     "subsubsection": null,
-    "title": "MyBib",
-    "url": "https://www.mybib.com/",
-    "description": ", , , , , , , or - Citation Generators /",
+    "title": "CiteMaker",
+    "url": "https://www.citemaker.com/",
+    "description": ", , , , , , or - Citation Generators /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
-      {
-        "text": "MyBib",
-        "url": "https://www.mybib.com/"
-      },
       {
         "text": "CiteMaker",
         "url": "https://www.citemaker.com/"
@@ -88699,14 +88709,18 @@
     "subsection": null,
     "subsubsection": null,
     "title": "FMHY Android",
-    "url": "https://github.com/omeg4-dev/fmhy-android",
-    "description": "FMHY Android App",
+    "url": "https://omeg4-dev.github.io/fmhy-android/",
+    "description": "FMHY Android App /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
         "text": "FMHY Android",
+        "url": "https://omeg4-dev.github.io/fmhy-android/"
+      },
+      {
+        "text": "GitHub",
         "url": "https://github.com/omeg4-dev/fmhy-android"
       }
     ]
@@ -126689,14 +126703,18 @@
     "subsection": "Android Utilities",
     "subsubsection": null,
     "title": "FMHY Android",
-    "url": "https://github.com/omeg4-dev/fmhy-android",
-    "description": "FMHY Android App",
+    "url": "https://omeg4-dev.github.io/fmhy-android/",
+    "description": "FMHY Android App /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
         "text": "FMHY Android",
+        "url": "https://omeg4-dev.github.io/fmhy-android/"
+      },
+      {
+        "text": "GitHub",
         "url": "https://github.com/omeg4-dev/fmhy-android"
       }
     ]
@@ -130746,7 +130764,7 @@
     "subsubsection": null,
     "title": "Beeswax",
     "url": "https://beeswax.getflourish.org/",
-    "description": "App Blocker / /",
+    "description": "App Blocker /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -130758,10 +130776,6 @@
       {
         "text": "Source Code",
         "url": "https://code.getflourish.org/"
-      },
-      {
-        "text": "GitHub",
-        "url": "https://github.com/flourish-today/beeswax"
       }
     ]
   },
@@ -133416,40 +133430,6 @@
     "section": "Android Audio",
     "subsection": null,
     "subsubsection": null,
-    "title": "Friend Activity",
-    "url": "https://spotivity.me/",
-    "description": ", / /",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Friend Activity",
-        "url": "https://spotivity.me/"
-      },
-      {
-        "text": "Mute Ads",
-        "url": "https://play.google.com/store/apps/details?id=live.teekamsuthar.mutify"
-      },
-      {
-        "text": "2",
-        "url": "https://github.com/aghontpi/ad-silence"
-      },
-      {
-        "text": "Stats",
-        "url": "https://stats.fm/"
-      },
-      {
-        "text": "Improved Lyrics",
-        "url": "https://github.com/WXRIW/Lyricify-App"
-      }
-    ]
-  },
-  {
-    "page": "Mobile",
-    "section": "Android Audio",
-    "subsection": null,
-    "subsubsection": null,
     "title": "⁠LibrePods",
     "url": "https://github.com/kavishdevar/librepods",
     "description": "Add AirPod Features to Android /",
@@ -134202,20 +134182,54 @@
     "section": "Android Audio",
     "subsection": "Android Music Streaming",
     "subsubsection": null,
-    "title": "Spotify (official)",
-    "url": "https://play.google.com/store/apps/details?id=com.spotify.music",
-    "description": "Spotify App /",
+    "title": "Encore",
+    "url": "https://rentry.co/FMHYB64#encore",
+    "description": "or - Spotify App",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
-        "text": "Spotify (official)",
-        "url": "https://play.google.com/store/apps/details?id=com.spotify.music"
+        "text": "Encore",
+        "url": "https://rentry.co/FMHYB64#encore"
       },
       {
-        "text": "Warning",
-        "url": "https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/android-spotify-note.md"
+        "text": "Spotify (official)",
+        "url": "https://play.google.com/store/apps/details?id=com.spotify.music"
+      }
+    ]
+  },
+  {
+    "page": "Mobile",
+    "section": "Android Audio",
+    "subsection": "Android Music Streaming",
+    "subsubsection": null,
+    "title": "Friend Activity",
+    "url": "https://spotivity.me/",
+    "description": ", / /",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "Friend Activity",
+        "url": "https://spotivity.me/"
+      },
+      {
+        "text": "Mute Ads",
+        "url": "https://play.google.com/store/apps/details?id=live.teekamsuthar.mutify"
+      },
+      {
+        "text": "2",
+        "url": "https://github.com/aghontpi/ad-silence"
+      },
+      {
+        "text": "Stats",
+        "url": "https://stats.fm/"
+      },
+      {
+        "text": "Improved Lyrics",
+        "url": "https://github.com/WXRIW/Lyricify-App"
       }
     ]
   },
@@ -134574,6 +134588,28 @@
     "section": "Android Audio",
     "subsection": "YouTube Music",
     "subsubsection": null,
+    "title": "⁠ViWaves",
+    "url": "https://github.com/heyjumanji/ViWave",
+    "description": "YouTube Music Player /",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠ViWaves",
+        "url": "https://github.com/heyjumanji/ViWave"
+      },
+      {
+        "text": "Discord",
+        "url": "https://discord.gg/YJez4tpVk2"
+      }
+    ]
+  },
+  {
+    "page": "Mobile",
+    "section": "Android Audio",
+    "subsection": "YouTube Music",
+    "subsubsection": null,
     "title": "Musify",
     "url": "https://gokadzev.github.io/Musify/",
     "description": "YouTube Music Player /",
@@ -134662,28 +134698,6 @@
       {
         "text": "GitHub",
         "url": "https://github.com/TheVolecitor/BeatBoss"
-      }
-    ]
-  },
-  {
-    "page": "Mobile",
-    "section": "Android Audio",
-    "subsection": "YouTube Music",
-    "subsubsection": null,
-    "title": "⁠ViWaves",
-    "url": "https://github.com/heyjumanji/ViWave",
-    "description": "YouTube Music Player /",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "⁠ViWaves",
-        "url": "https://github.com/heyjumanji/ViWave"
-      },
-      {
-        "text": "Discord",
-        "url": "https://discord.gg/YJez4tpVk2"
       }
     ]
   },
@@ -144080,7 +144094,7 @@
     "subsubsection": null,
     "title": "MyAnimeList Client",
     "url": "https://apps.apple.com/app/id1469330778",
-    "description": "or - MyAnimeList Clients",
+    "description": "MyAnimeList Clients",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -144088,10 +144102,6 @@
       {
         "text": "MyAnimeList Client",
         "url": "https://apps.apple.com/app/id1469330778"
-      },
-      {
-        "text": "Kitsune",
-        "url": "https://apps.apple.com/app/id6466716447"
       }
     ]
   },
@@ -148810,6 +148820,24 @@
     "section": "Radio Streaming",
     "subsection": "Internet Radio",
     "subsubsection": null,
+    "title": "⁠Worldwide FM",
+    "url": "https://www.worldwidefm.net/",
+    "description": "Independent Internet Radio",
+    "starred": true,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠Worldwide FM",
+        "url": "https://www.worldwidefm.net/"
+      }
+    ]
+  },
+  {
+    "page": "Music",
+    "section": "Radio Streaming",
+    "subsection": "Internet Radio",
+    "subsubsection": null,
     "title": "⁠WFMU",
     "url": "https://wfmu.org/",
     "description": "Independent Internet Radio",
@@ -149106,24 +149134,6 @@
       {
         "text": "⁠The Lot Radio",
         "url": "https://www.thelotradio.com/"
-      }
-    ]
-  },
-  {
-    "page": "Music",
-    "section": "Radio Streaming",
-    "subsection": "Internet Radio",
-    "subsubsection": null,
-    "title": "⁠Worldwide FM",
-    "url": "https://www.worldwidefm.net/",
-    "description": "Independent Internet Radio",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "⁠Worldwide FM",
-        "url": "https://www.worldwidefm.net/"
       }
     ]
   },
@@ -182632,7 +182642,7 @@
     "subsubsection": null,
     "title": "Knowledge Base",
     "url": "https://dontaz.com/knowledge-base",
-    "description": ", , , - Educational Recommendations",
+    "description": ", , - Educational Recommendations",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -182643,15 +182653,11 @@
       },
       {
         "text": "2",
-        "url": "https://dontaz.github.io/"
+        "url": "https://dontaz.github.io/knowledge-base"
       },
       {
         "text": "3",
-        "url": "https://dontaz.pages.dev/"
-      },
-      {
-        "text": "4",
-        "url": "https://dontaz.vercel.app/"
+        "url": "https://dontaz.pages.dev/knowledge-base"
       }
     ]
   },
@@ -205588,7 +205594,7 @@
     "subsubsection": null,
     "title": "The Book Prize Index",
     "url": "https://book-prize-index.vercel.app/",
-    "description": "Nonfiction Awards / Searchable Prize Database /",
+    "description": "Literary Awards Database /",
     "starred": true,
     "third_party_index": false,
     "section_link": false,
@@ -211270,28 +211276,6 @@
     "section": "Streaming Sites",
     "subsection": "Stream Aggregators",
     "subsubsection": null,
-    "title": "Catflix",
-    "url": "https://catflix.mov/",
-    "description": "4K / External Subs / Ad-Toggle /",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Catflix",
-        "url": "https://catflix.mov/"
-      },
-      {
-        "text": "Discord",
-        "url": "https://discord.gg/mSKTq4FnC"
-      }
-    ]
-  },
-  {
-    "page": "Streaming",
-    "section": "Streaming Sites",
-    "subsection": "Stream Aggregators",
-    "subsubsection": null,
     "title": "PopcornMovies",
     "url": "https://popcornmovies.st/",
     "description": "or - 4K / External Subs / Ad-Toggle",
@@ -211600,40 +211584,20 @@
     "section": "Streaming Sites",
     "subsection": "Stream Aggregators",
     "subsubsection": null,
-    "title": "Rive",
-    "url": "https://www.rivestream.app/",
-    "description": ", , , or , - 4K / Dual Audio / External Subs / Ad-Toggle /",
-    "starred": true,
+    "title": "Catflix",
+    "url": "https://catflix.mov/",
+    "description": "4K / External Subs / Ad-Toggle /",
+    "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
       {
-        "text": "Rive",
-        "url": "https://www.rivestream.app/"
+        "text": "Catflix",
+        "url": "https://catflix.mov/"
       },
       {
-        "text": "2",
-        "url": "https://rivestream.st/"
-      },
-      {
-        "text": "3",
-        "url": "https://rivestream.pro/"
-      },
-      {
-        "text": "4",
-        "url": "https://rivestream.cz/"
-      },
-      {
-        "text": "CorsFlix",
-        "url": "https://watch.corsflix.net"
-      },
-      {
-        "text": "2",
-        "url": "https://watch.corsflix.dpdns.org"
-      },
-      {
-        "text": "Status",
-        "url": "https://rentry.co/rivestream"
+        "text": "Discord",
+        "url": "https://discord.gg/mSKTq4FnC"
       }
     ]
   },
@@ -211964,6 +211928,48 @@
       {
         "text": "Coreflix",
         "url": "https://coreflix.tv/"
+      }
+    ]
+  },
+  {
+    "page": "Streaming",
+    "section": "Streaming Sites",
+    "subsection": "Stream Aggregators",
+    "subsubsection": null,
+    "title": "Rive",
+    "url": "https://www.rivestream.app/",
+    "description": ", , , or , - 4K / Dual Audio / External Subs / Ad-Toggle /",
+    "starred": true,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "Rive",
+        "url": "https://www.rivestream.app/"
+      },
+      {
+        "text": "2",
+        "url": "https://rivestream.st/"
+      },
+      {
+        "text": "3",
+        "url": "https://rivestream.pro/"
+      },
+      {
+        "text": "4",
+        "url": "https://rivestream.cz/"
+      },
+      {
+        "text": "CorsFlix",
+        "url": "https://watch.corsflix.net"
+      },
+      {
+        "text": "2",
+        "url": "https://watch.corsflix.dpdns.org"
+      },
+      {
+        "text": "Status",
+        "url": "https://rentry.co/rivestream"
       }
     ]
   },
@@ -212404,13 +212410,17 @@
     "section": "Streaming Sites",
     "subsection": "Stream Aggregators",
     "subsubsection": null,
-    "title": "Plyx",
-    "url": "https://plyx.cc/",
-    "description": "1080p / Dual Audio / External Subs",
+    "title": "Chillnight",
+    "url": "https://chillnight.cc/",
+    "description": "or - 1080p / Dual Audio / External Subs",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
     "all_links": [
+      {
+        "text": "Chillnight",
+        "url": "https://chillnight.cc/"
+      },
       {
         "text": "Plyx",
         "url": "https://plyx.cc/"
@@ -214638,7 +214648,7 @@
     "subsubsection": null,
     "title": "Ev01",
     "url": "https://ev01.ws/",
-    "description": "54 Sources",
+    "description": ", , , - 54 Sources",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -214646,6 +214656,18 @@
       {
         "text": "Ev01",
         "url": "https://ev01.ws/"
+      },
+      {
+        "text": "2",
+        "url": "https://bingebox24.org/"
+      },
+      {
+        "text": "3",
+        "url": "https://cine2am.org/"
+      },
+      {
+        "text": "4",
+        "url": "https://take2tv.org/"
       }
     ]
   },
@@ -216960,7 +216982,7 @@
     "subsubsection": null,
     "title": "Kuroko",
     "url": "https://kuroko.cc/",
-    "description": "Sub / Dub / Auto-Next /",
+    "description": "Sub / Dub / Auto-Next / /",
     "starred": false,
     "third_party_index": false,
     "section_link": false,
@@ -216968,6 +216990,10 @@
       {
         "text": "Kuroko",
         "url": "https://kuroko.cc/"
+      },
+      {
+        "text": "Subreddit",
+        "url": "https://www.reddit.com/r/officialKuroko/"
       },
       {
         "text": "Discord",
@@ -219904,28 +219930,6 @@
     "section": "Live TV / Sports",
     "subsection": "Live TV",
     "subsubsection": null,
-    "title": "Cinevid",
-    "url": "https://cinevid.sbs/channels",
-    "description": "TV / Sports /",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Cinevid",
-        "url": "https://cinevid.sbs/channels"
-      },
-      {
-        "text": "Status",
-        "url": "https://cinevid.link/"
-      }
-    ]
-  },
-  {
-    "page": "Streaming",
-    "section": "Live TV / Sports",
-    "subsection": "Live TV",
-    "subsubsection": null,
     "title": "kool.to",
     "url": "https://kool.ws/",
     "description": ", , or - TV / Sports / European",
@@ -220144,6 +220148,28 @@
       {
         "text": "CXtv",
         "url": "https://www.cxtvlive.com/"
+      }
+    ]
+  },
+  {
+    "page": "Streaming",
+    "section": "Live TV / Sports",
+    "subsection": "Live TV",
+    "subsubsection": null,
+    "title": "Live24",
+    "url": "https://livelive24.com/",
+    "description": ", - TV / Sports",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "Live24",
+        "url": "https://livelive24.com/"
+      },
+      {
+        "text": "2",
+        "url": "https://livelive24.st/"
       }
     ]
   },
@@ -220844,28 +220870,6 @@
     "section": "Live TV / Sports",
     "subsection": "Live Sports",
     "subsubsection": null,
-    "title": "Cinevid",
-    "url": "https://cinevid.sbs/events",
-    "description": null,
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Cinevid",
-        "url": "https://cinevid.sbs/events"
-      },
-      {
-        "text": "Status",
-        "url": "https://cinevid.link/"
-      }
-    ]
-  },
-  {
-    "page": "Streaming",
-    "section": "Live TV / Sports",
-    "subsection": "Live Sports",
-    "subsubsection": null,
     "title": "⁠offside(st)",
     "url": "https://offside.st/",
     "description": null,
@@ -221070,6 +221074,28 @@
     "section": "Live TV / Sports",
     "subsection": "Live Sports",
     "subsubsection": null,
+    "title": "Live24",
+    "url": "https://livelive24.com/",
+    "description": ",",
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "Live24",
+        "url": "https://livelive24.com/"
+      },
+      {
+        "text": "2",
+        "url": "https://livelive24.st/"
+      }
+    ]
+  },
+  {
+    "page": "Streaming",
+    "section": "Live TV / Sports",
+    "subsection": "Live Sports",
+    "subsubsection": null,
     "title": "Sportsurge",
     "url": "https://v2.sportsurge.net/",
     "description": null,
@@ -221080,6 +221106,24 @@
       {
         "text": "Sportsurge",
         "url": "https://v2.sportsurge.net/"
+      }
+    ]
+  },
+  {
+    "page": "Streaming",
+    "section": "Live TV / Sports",
+    "subsection": "Live Sports",
+    "subsubsection": null,
+    "title": "⁠Full90",
+    "url": "https://full90.org/",
+    "description": null,
+    "starred": false,
+    "third_party_index": false,
+    "section_link": false,
+    "all_links": [
+      {
+        "text": "⁠Full90",
+        "url": "https://full90.org/"
       }
     ]
   },
@@ -221164,28 +221208,6 @@
       {
         "text": "⁠Fantastic Soda",
         "url": "https://fantasticsoda.com/"
-      }
-    ]
-  },
-  {
-    "page": "Streaming",
-    "section": "Live TV / Sports",
-    "subsection": "Live Sports",
-    "subsubsection": null,
-    "title": "Live24",
-    "url": "https://livelive24.com/",
-    "description": ",",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "Live24",
-        "url": "https://livelive24.com/"
-      },
-      {
-        "text": "2",
-        "url": "https://livelive24.st/"
       }
     ]
   },
@@ -221418,24 +221440,6 @@
       {
         "text": "MainPortal66",
         "url": "https://mainportal66.com/"
-      }
-    ]
-  },
-  {
-    "page": "Streaming",
-    "section": "Live TV / Sports",
-    "subsection": "Live Sports",
-    "subsubsection": null,
-    "title": "⁠Full90",
-    "url": "https://full90.org/",
-    "description": null,
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "⁠Full90",
-        "url": "https://full90.org/"
       }
     ]
   },
@@ -232846,24 +232850,6 @@
       {
         "text": "DaMagNet",
         "url": "https://damag.net/"
-      }
-    ]
-  },
-  {
-    "page": "Torrenting",
-    "section": "Torrent Sites",
-    "subsection": "Aggregators",
-    "subsubsection": null,
-    "title": "TorrentProject",
-    "url": "https://torrentproject.cc/",
-    "description": "DHT-Based",
-    "starred": false,
-    "third_party_index": false,
-    "section_link": false,
-    "all_links": [
-      {
-        "text": "TorrentProject",
-        "url": "https://torrentproject.cc/"
       }
     ]
   },
