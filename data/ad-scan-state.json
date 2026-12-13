@@ -2794,13 +2794,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 35,
+  "page_kb": 39,
   "pages": [
    "Misc"
   ],
@@ -17949,7 +17949,7 @@
   "ad_requests": 2,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -17958,7 +17958,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 55452,
+  "page_kb": 28716,
   "pages": [
    "Adblock"
   ],
@@ -20166,30 +20166,30 @@
   "verdict": "Effectively ad-free"
  },
  "applegamingwiki.com": {
-  "ad_domains": 61,
-  "ad_requests": 282,
+  "ad_domains": 29,
+  "ad_requests": 55,
   "ad_slots": 5,
-  "ad_weight_pct": 59.2,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_weight_pct": 41.5,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "51011971ffa7391b4e2bf1cb928a6372.safeframe.googlesyndication.com",
-   "aa.agkn.com",
-   "aax-eu.amazon-adsystem.com",
-   "acdn.adnxs.com",
+   "158b6a2182294b94fe316aaac609de55.safeframe.googlesyndication.com",
    "ad.doubleclick.net",
    "ads.pubmatic.com",
-   "ap.lijit.com",
-   "api.id5-sync.com",
-   "b1sync.outbrain.com",
    "bcp.crwdcntrl.net",
-   "btlr.sharethrough.com",
-   "c.amazon-adsystem.com"
+   "c.amazon-adsystem.com",
+   "cdn.id5-sync.com",
+   "cm.g.doubleclick.net",
+   "config.aps.amazon-adsystem.com",
+   "direct.adsrvr.org",
+   "dpm.demdex.net",
+   "fastlane.rubiconproject.com",
+   "gum.criteo.com"
   ],
   "ok": true,
-  "page_kb": 1456,
+  "page_kb": 1140,
   "pages": [
    "Linux"
   ],
@@ -20203,7 +20203,7 @@
   "topics": [
    "Linux & Mac"
   ],
-  "trackers": 3,
+  "trackers": 1,
   "url": "https://applegamingwiki.com/",
   "verdict": "Ad-saturated / hostile"
  },
@@ -20859,7 +20859,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -20867,7 +20867,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 30264,
+  "page_kb": 29673,
   "pages": [
    "Linux"
   ],
@@ -25581,7 +25581,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -28123,37 +28123,36 @@
   "verdict": "Effectively ad-free"
  },
  "bakingcalculators.com": {
-  "ad_domains": 3,
-  "ad_requests": 27,
-  "ad_slots": 1,
-  "ad_weight_pct": 82.6,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_domains": 2,
+  "ad_requests": 10,
+  "ad_slots": 0,
+  "ad_weight_pct": 68.3,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
-  "grade": "E",
+  "grade": "C",
   "networks": [
    "googleads.g.doubleclick.net",
-   "pagead2.googlesyndication.com",
-   "s0.2mdn.net"
+   "pagead2.googlesyndication.com"
   ],
   "ok": true,
-  "page_kb": 707,
+  "page_kb": 560,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 36.0,
+  "score": 64.0,
   "starred": 2,
   "status": "online",
-  "sticky_ads": 1,
+  "sticky_ads": 0,
   "title": "Baking Calculators - Free Recipe Conversion",
   "topics": [
    "Everything Else"
   ],
   "trackers": 0,
   "url": "https://bakingcalculators.com/",
-  "verdict": "Very heavy advertising"
+  "verdict": "Moderate advertising"
  },
  "balkandownload.org": {
   "ad_domains": 0,
@@ -29804,13 +29803,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 982,
+  "page_kb": 969,
   "pages": [
    "Misc"
   ],
@@ -29820,7 +29819,7 @@
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
-  "title": "BEANCONQUEROR",
+  "title": "BeanConqueror \u2013 The Ultimate Open-Source Coffee Brewing App",
   "topics": [
    "Everything Else"
   ],
@@ -32285,6 +32284,48 @@
   "trackers": 0,
   "url": "https://bingebox.st/",
   "verdict": "Effectively ad-free"
+ },
+ "bingebox24.org": {
+  "ad_domains": 18,
+  "ad_requests": 46,
+  "ad_slots": 0,
+  "ad_weight_pct": 3.3,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "E",
+  "networks": [
+   "bcp.crwdcntrl.net",
+   "c1.adform.net",
+   "cm.g.doubleclick.net",
+   "ib.adnxs.com",
+   "id5-sync.com",
+   "match.adsrvr.org",
+   "onetag-sys.com",
+   "pxdrop.lijit.com",
+   "rtd-tm.everesttech.net",
+   "secure.adnxs.com",
+   "ssum-sec.casalemedia.com",
+   "sync-tm.everesttech.net"
+  ],
+  "ok": true,
+  "page_kb": 505,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 1,
+  "score": 43.4,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "BingeBox24 - Watch Full Movies & TV Series Free",
+  "topics": [
+   "Movies & TV"
+  ],
+  "trackers": 0,
+  "url": "https://bingebox24.org/",
+  "verdict": "Very heavy advertising"
  },
  "binged.net": {
   "ad_domains": 0,
@@ -36688,10 +36729,10 @@
  },
  "breathball.com": {
   "ad_domains": 1,
-  "ad_requests": 2,
+  "ad_requests": 3,
   "ad_slots": 1,
-  "ad_weight_pct": 30.7,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_weight_pct": 20.2,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -36699,21 +36740,21 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 983,
+  "page_kb": 2370,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 72.5,
+  "score": 76.9,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Breath Ball: The best breathing exercises in one app.",
+  "title": "Breath Ball: Free Guided Breathing App with HRV",
   "topics": [
    "Everything Else"
   ],
-  "trackers": 3,
+  "trackers": 1,
   "url": "https://breathball.com/",
   "verdict": "Light advertising"
  },
@@ -43890,6 +43931,37 @@
   "url": "https://chillhop.com/",
   "verdict": "Light advertising"
  },
+ "chillnight.cc": {
+  "ad_domains": 1,
+  "ad_requests": 1,
+  "ad_slots": 0,
+  "ad_weight_pct": 3.1,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A",
+  "networks": [
+   "www.googletagmanager.com"
+  ],
+  "ok": true,
+  "page_kb": 5939,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 93.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Chillnight \u2014 Free movies and TV shows streaming | HD",
+  "topics": [
+   "Movies & TV"
+  ],
+  "trackers": 2,
+  "url": "https://chillnight.cc/",
+  "verdict": "Very clean"
+ },
  "chimera.coolstar.org": {
   "ad_domains": 5,
   "ad_requests": 80,
@@ -44763,6 +44835,44 @@
   "trackers": 0,
   "url": "https://cine24h.online/",
   "verdict": "Effectively ad-free"
+ },
+ "cine2am.org": {
+  "ad_domains": 8,
+  "ad_requests": 16,
+  "ad_slots": 0,
+  "ad_weight_pct": 3.4,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "D",
+  "networks": [
+   "aa.agkn.com",
+   "bcp.crwdcntrl.net",
+   "cm.g.doubleclick.net",
+   "d.agkn.com",
+   "match.adsrvr.org",
+   "pxdrop.lijit.com",
+   "secure.adnxs.com",
+   "tags.crwdcntrl.net"
+  ],
+  "ok": true,
+  "page_kb": 506,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 1,
+  "score": 50.3,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Cine2AM - Watch Full Movies & TV Series Free",
+  "topics": [
+   "Movies & TV"
+  ],
+  "trackers": 0,
+  "url": "https://cine2am.org/",
+  "verdict": "Heavy advertising"
  },
  "cineaste.co.kr": {
   "ad_domains": 0,
@@ -49273,13 +49383,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 849,
+  "page_kb": 850,
   "pages": [
    "Adblock"
   ],
@@ -53790,7 +53900,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -55797,13 +55907,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 711,
+  "page_kb": 707,
   "pages": [
    "Misc"
   ],
@@ -56099,7 +56209,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -58172,8 +58282,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 34.9,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_weight_pct": 33.3,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -58181,7 +58291,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 481,
+  "page_kb": 513,
   "pages": [
    "Misc"
   ],
@@ -64711,13 +64821,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 246,
+  "page_kb": 2882,
   "pages": [
    "Adblock",
    "Mobile"
@@ -67643,13 +67753,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1091,
+  "page_kb": 1088,
   "pages": [
    "Misc"
   ],
@@ -71181,7 +71291,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -72169,23 +72279,29 @@
   "verdict": "Light advertising"
  },
  "eartheasy.com": {
-  "ad_domains": 0,
-  "ad_requests": 0,
+  "ad_domains": 5,
+  "ad_requests": 10,
   "ad_slots": 0,
-  "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_weight_pct": 12.0,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A+",
-  "networks": [],
+  "grade": "C",
+  "networks": [
+   "ad.doubleclick.net",
+   "googleads.g.doubleclick.net",
+   "stats.g.doubleclick.net",
+   "www.googleadservices.com",
+   "www.googletagmanager.com"
+  ],
   "ok": true,
-  "page_kb": 921,
+  "page_kb": 7301,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 100.0,
+  "score": 62.5,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -72193,9 +72309,9 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 0,
+  "trackers": 3,
   "url": "https://eartheasy.com/blogs/yard-garden",
-  "verdict": "Effectively ad-free"
+  "verdict": "Moderate advertising"
  },
  "earthobservatory.nasa.gov": {
   "ad_domains": 1,
@@ -72509,7 +72625,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -72525,7 +72641,7 @@
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "EasyPeasy",
+  "title": "Introduction \u00b7 EasyPeasy",
   "topics": [
    "Everything Else"
   ],
@@ -95537,8 +95653,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 6.3,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_weight_pct": 20.5,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -95546,13 +95662,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1392,
+  "page_kb": 426,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 92.3,
+  "score": 85.2,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -99201,13 +99317,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 245,
+  "page_kb": 237,
   "pages": [
    "Adblock",
    "Linux"
@@ -100435,46 +100551,35 @@
   "verdict": "Very clean"
  },
  "globe.adsbexchange.com": {
-  "ad_domains": 71,
-  "ad_requests": 226,
-  "ad_slots": 2,
-  "ad_weight_pct": 29.1,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
-  "error": "",
-  "fails": 0,
-  "grade": "F",
+  "ad_domains": 1,
+  "ad_requests": 2,
+  "ad_slots": 0,
+  "ad_weight_pct": 28.5,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://globe.adsbexchange.com/\", waiting until \"domco",
+  "fails": 1,
+  "grade": "B",
   "networks": [
-   "65bd5039232f6f1d95a3b277ad828447.safeframe.googlesyndication.com",
-   "acdn.adnxs.com",
-   "ad.doubleclick.net",
-   "ads.pubmatic.com",
-   "ads.yieldmo.com",
-   "ap.lijit.com",
-   "api.id5-sync.com",
-   "apps.smartadserver.com",
-   "bcp.crwdcntrl.net",
-   "be.durationmedia.net",
-   "bid.g.doubleclick.net",
-   "c.amazon-adsystem.com"
+   "www.googletagmanager.com"
   ],
-  "ok": true,
-  "page_kb": 5364,
+  "ok": false,
+  "page_kb": 1252,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 16.0,
+  "score": 79.8,
   "starred": 2,
-  "status": "online",
+  "status": "error",
   "sticky_ads": 0,
-  "title": "ADS-B Exchange - track aircraft live",
+  "title": "ADS-B Exchange",
   "topics": [
    "Everything Else"
   ],
-  "trackers": 9,
+  "trackers": 0,
   "url": "https://globe.adsbexchange.com/",
-  "verdict": "Ad-saturated / hostile"
+  "verdict": "Light advertising"
  },
  "globe.airplanes.live": {
   "ad_domains": 0,
@@ -163629,7 +163734,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -165291,13 +165396,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 422,
+  "page_kb": 420,
   "pages": [
    "Adblock"
   ],
@@ -165757,7 +165862,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -166280,7 +166385,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -166367,7 +166472,7 @@
   "ad_requests": 2,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -166376,7 +166481,7 @@
    "static.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 1409,
+  "page_kb": 1495,
   "pages": [
    "Misc"
   ],
@@ -168055,13 +168160,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 210,
+  "page_kb": 214,
   "pages": [
    "Adblock"
   ],
@@ -168793,13 +168898,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1491,
+  "page_kb": 1848,
   "pages": [
    "Misc"
   ],
@@ -174322,6 +174427,37 @@
   ],
   "trackers": 0,
   "url": "https://olympusxyz.com/",
+  "verdict": "Effectively ad-free"
+ },
+ "omeg4-dev.github.io": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 192,
+  "pages": [
+   "Misc",
+   "Mobile"
+  ],
+  "popups": 0,
+  "refs": 4,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "FMHY for Android",
+  "topics": [
+   "Android Apps",
+   "Everything Else"
+  ],
+  "trackers": 0,
+  "url": "https://omeg4-dev.github.io/fmhy-android/",
   "verdict": "Effectively ad-free"
  },
  "omega-destroyer.github.io": {
@@ -195853,13 +195989,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 157,
+  "page_kb": 974,
   "pages": [
    "Adblock",
    "Mobile"
@@ -195884,13 +196020,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 985,
+  "page_kb": 976,
   "pages": [
    "Adblock",
    "Mobile"
@@ -196151,7 +196287,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -199778,7 +199914,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -203506,8 +203642,8 @@
   "ad_domains": 3,
   "ad_requests": 5,
   "ad_slots": 0,
-  "ad_weight_pct": 25.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_weight_pct": 24.8,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -203517,21 +203653,21 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2026,
+  "page_kb": 2079,
   "pages": [
    "Linux"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 67.5,
+  "score": 67.1,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Documents by Readdle for iOS and iPad. The best file manager. Download our app",
+  "title": "Documents by Readdle: The best file manager for iPhone & iPad",
   "topics": [
    "Linux & Mac"
   ],
-  "trackers": 7,
+  "trackers": 8,
   "url": "https://readdle.com/documents",
   "verdict": "Moderate advertising"
  },
@@ -207512,7 +207648,7 @@
   "ad_requests": 0,
   "ad_slots": 2,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -209514,7 +209650,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -213273,13 +213409,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 635,
+  "page_kb": 684,
   "pages": [
    "Misc"
   ],
@@ -213330,8 +213466,8 @@
   "ad_domains": 2,
   "ad_requests": 6,
   "ad_slots": 0,
-  "ad_weight_pct": 13.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_weight_pct": 13.2,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -213340,13 +213476,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 5333,
+  "page_kb": 5349,
   "pages": [
    "Artificial-Intelligence"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 76.5,
+  "score": 76.4,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -214454,7 +214590,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -221680,13 +221816,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 79881,
+  "page_kb": 113315,
   "pages": [
    "Linux"
   ],
@@ -222488,13 +222624,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 8953,
+  "page_kb": 14435,
   "pages": [
    "Adblock"
   ],
@@ -230692,46 +230828,46 @@
   "verdict": "Effectively ad-free"
  },
  "sporked.com": {
-  "ad_domains": 85,
-  "ad_requests": 347,
-  "ad_slots": 0,
-  "ad_weight_pct": 25.2,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_domains": 110,
+  "ad_requests": 657,
+  "ad_slots": 5,
+  "ad_weight_pct": 46.9,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
-  "grade": "E",
+  "grade": "F",
   "networks": [
-   "aax-eu.amazon-adsystem.com",
+   "1315ef27cf34fba9bda1748fbc67d353.safeframe.googlesyndication.com",
+   "a.teads.tv",
    "acdn.adnxs.com",
+   "ad.adsrvr.org",
    "ad.doubleclick.net",
    "addkt-d.openx.net",
+   "ade.googlesyndication.com",
    "ads.pubmatic.com",
-   "api.id5-sync.com",
+   "ads.yieldmo.com",
+   "ap.lijit.com",
    "api.viglink.com",
-   "apps.smartadserver.com",
-   "b1sync.outbrain.com",
-   "c1.adform.net",
-   "c21lg-d.media.net",
-   "cdn.id5-sync.com"
+   "apps.smartadserver.com"
   ],
   "ok": true,
-  "page_kb": 4164,
+  "page_kb": 6392,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 29.4,
+  "score": 0.0,
   "starred": 2,
   "status": "online",
-  "sticky_ads": 0,
+  "sticky_ads": 1,
   "title": "Sporked | your grocery store companion",
   "topics": [
    "Everything Else"
   ],
-  "trackers": 6,
+  "trackers": 7,
   "url": "https://sporked.com/",
-  "verdict": "Very heavy advertising"
+  "verdict": "Ad-saturated / hostile"
  },
  "sport-video-archive.pages.dev": {
   "ad_domains": 0,
@@ -231940,8 +232076,8 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 25.7,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_weight_pct": 25.9,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -231950,13 +232086,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 685,
+  "page_kb": 691,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 77.7,
+  "score": 77.5,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -236005,7 +236141,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -240523,13 +240659,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1264,
+  "page_kb": 1385,
   "pages": [
    "Adblock"
   ],
@@ -240761,6 +240897,48 @@
   "trackers": 0,
   "url": "https://taizen.moe/",
   "verdict": "Effectively ad-free"
+ },
+ "take2tv.org": {
+  "ad_domains": 17,
+  "ad_requests": 42,
+  "ad_slots": 0,
+  "ad_weight_pct": 3.2,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "E",
+  "networks": [
+   "aa.agkn.com",
+   "bcp.crwdcntrl.net",
+   "c1.adform.net",
+   "ce.lijit.com",
+   "dpm.demdex.net",
+   "ib.adnxs.com",
+   "id5-sync.com",
+   "image6.pubmatic.com",
+   "match.adsrvr.org",
+   "pxdrop.lijit.com",
+   "rtd-tm.everesttech.net",
+   "s.amazon-adsystem.com"
+  ],
+  "ok": true,
+  "page_kb": 504,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 1,
+  "score": 43.4,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Take2TV - Watch Full Movies & TV Series Free",
+  "topics": [
+   "Movies & TV"
+  ],
+  "trackers": 0,
+  "url": "https://take2tv.org/",
+  "verdict": "Very heavy advertising"
  },
  "takemetal.org": {
   "ad_domains": 12,
@@ -252667,7 +252845,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -253021,13 +253199,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 262,
+  "page_kb": 141,
   "pages": [
    "Misc"
   ],
@@ -279148,13 +279326,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1579,
+  "page_kb": 1503,
   "pages": [
    "Misc"
   ],
@@ -279164,7 +279342,7 @@
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Open Food Facts - world",
+  "title": "Open Food Facts - World",
   "topics": [
    "Everything Else"
   ],
@@ -283542,36 +283720,36 @@
   "verdict": "Effectively ad-free"
  },
  "www.aerolopa.com": {
-  "ad_domains": 65,
-  "ad_requests": 195,
-  "ad_slots": 0,
-  "ad_weight_pct": 55.7,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_domains": 39,
+  "ad_requests": 76,
+  "ad_slots": 3,
+  "ad_weight_pct": 56.9,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
-  "grade": "E",
+  "grade": "F",
   "networks": [
-   "0fffa0d2af17b94c2006422b38ae3491.safeframe.googlesyndication.com",
    "aa.agkn.com",
    "ad.doubleclick.net",
    "ads.pubmatic.com",
-   "ads.yieldmo.com",
-   "ap.lijit.com",
    "api.id5-sync.com",
-   "b1sync.outbrain.com",
    "bcp.crwdcntrl.net",
    "c.amazon-adsystem.com",
-   "c1.adform.net",
-   "cdn.id5-sync.com"
+   "cdn.id5-sync.com",
+   "ce.lijit.com",
+   "cm.g.doubleclick.net",
+   "config.aps.amazon-adsystem.com",
+   "contextual.media.net",
+   "d.adroll.com"
   ],
   "ok": true,
-  "page_kb": 1660,
+  "page_kb": 1082,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 29.5,
+  "score": 14.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -283581,7 +283759,7 @@
   ],
   "trackers": 1,
   "url": "https://www.aerolopa.com/",
-  "verdict": "Very heavy advertising"
+  "verdict": "Ad-saturated / hostile"
  },
  "www.affixes.org": {
   "ad_domains": 0,
@@ -284461,8 +284639,8 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 19.6,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_weight_pct": 11.4,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -284471,13 +284649,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 992,
+  "page_kb": 1733,
   "pages": [
    "Linux"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 80.7,
+  "score": 84.8,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -289002,30 +289180,30 @@
   "verdict": "Light advertising"
  },
  "www.atlasobscura.com": {
-  "ad_domains": 57,
-  "ad_requests": 148,
+  "ad_domains": 68,
+  "ad_requests": 181,
   "ad_slots": 5,
-  "ad_weight_pct": 20.9,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_weight_pct": 25.8,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "4d140e84d655514fb239708ef44a50fc.safeframe.googlesyndication.com",
-   "bb.lijit.com",
+   "45a8dcefa685232fa2e081bf6fc3032e.safeframe.googlesyndication.com",
+   "ad.doubleclick.net",
+   "ads.scorecardresearch.com",
    "bcp.crwdcntrl.net",
    "c.amazon-adsystem.com",
    "c1.adform.net",
    "cdn.id5-sync.com",
    "ce.lijit.com",
    "cm.g.doubleclick.net",
+   "cms.quantserve.com",
    "config.aps.amazon-adsystem.com",
-   "cs.media.net",
-   "dis.criteo.com",
-   "dpm.demdex.net"
+   "cs.media.net"
   ],
   "ok": true,
-  "page_kb": 7284,
+  "page_kb": 7686,
   "pages": [
    "Misc"
   ],
@@ -289039,7 +289217,7 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 22,
+  "trackers": 21,
   "url": "https://www.atlasobscura.com/",
   "verdict": "Ad-saturated / hostile"
  },
@@ -293276,26 +293454,25 @@
   "verdict": "Effectively ad-free"
  },
  "www.boostcamp.app": {
-  "ad_domains": 2,
-  "ad_requests": 3,
+  "ad_domains": 1,
+  "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 16.3,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_weight_pct": 6.0,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
-  "grade": "B",
+  "grade": "A",
   "networks": [
-   "stats.g.doubleclick.net",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1925,
+  "page_kb": 5009,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 79.3,
+  "score": 90.0,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -293303,9 +293480,9 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 4,
+  "trackers": 2,
   "url": "https://www.boostcamp.app/",
-  "verdict": "Light advertising"
+  "verdict": "Very clean"
  },
  "www.boredbutton.com": {
   "ad_domains": 3,
@@ -293943,26 +294120,26 @@
  "www.browserscan.net": {
   "ad_domains": 3,
   "ad_requests": 8,
-  "ad_slots": 0,
-  "ad_weight_pct": 7.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_slots": 2,
+  "ad_weight_pct": 6.8,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
-  "grade": "B",
+  "grade": "C",
   "networks": [
    "googleads.g.doubleclick.net",
    "pagead2.googlesyndication.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 6140,
+  "page_kb": 6519,
   "pages": [
    "Adblock"
   ],
   "popups": 0,
-  "refs": 1,
-  "score": 75.0,
-  "starred": 1,
+  "refs": 2,
+  "score": 65.1,
+  "starred": 0,
   "status": "online",
   "sticky_ads": 0,
   "title": "Best BrowserScan Fingerprint Detection Tool - Improve your online privacy security | Brows",
@@ -293971,7 +294148,7 @@
   ],
   "trackers": 1,
   "url": "https://www.browserscan.net/",
-  "verdict": "Light advertising"
+  "verdict": "Moderate advertising"
  },
  "www.bruji.com": {
   "ad_domains": 0,
@@ -299329,13 +299506,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 3606,
+  "page_kb": 3607,
   "pages": [
    "Misc"
   ],
@@ -303551,13 +303728,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 34,
+  "page_kb": 35,
   "pages": [
    "Adblock"
   ],
@@ -310774,8 +310951,8 @@
   "ad_domains": 2,
   "ad_requests": 9,
   "ad_slots": 0,
-  "ad_weight_pct": 14.2,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_weight_pct": 16.7,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -310784,13 +310961,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3673,
+  "page_kb": 3182,
   "pages": [
    "Adblock"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 70.4,
+  "score": 69.2,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -318405,7 +318582,7 @@
   "ad_requests": 3,
   "ad_slots": 0,
   "ad_weight_pct": 27.2,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -318414,7 +318591,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1315,
+  "page_kb": 1339,
   "pages": [
    "Misc"
   ],
@@ -319291,30 +319468,30 @@
   "verdict": "Effectively ad-free"
  },
  "www.goodnewsnetwork.org": {
-  "ad_domains": 40,
-  "ad_requests": 140,
+  "ad_domains": 39,
+  "ad_requests": 196,
   "ad_slots": 6,
-  "ad_weight_pct": 36.9,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_weight_pct": 48.5,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "2d67a2abb6157a3a835ea8b6c60a522f.safeframe.googlesyndication.com",
-   "980542b27e4d2bfd8b0c1ddd9bbfec8f.safeframe.googlesyndication.com",
+   "13513dbd537bf4e29be366ab56af69aa.safeframe.googlesyndication.com",
+   "9f84416ae782bc023a78d936be183601.safeframe.googlesyndication.com",
+   "a47f9fb53fe3c94ecab61fdcc4de843a.safeframe.googlesyndication.com",
+   "a696dec0cd9898353f7563516ac06eaa.safeframe.googlesyndication.com",
    "ad.doubleclick.net",
-   "ads.pubmatic.com",
-   "ads.yieldmo.com",
-   "api-taboola.com",
    "api.id5-sync.com",
    "bcp.crwdcntrl.net",
    "c.amazon-adsystem.com",
+   "c1a72287050c87b3b3b2a925afceb09a.safeframe.googlesyndication.com",
    "cdn.id5-sync.com",
-   "cdn.taboola.com",
-   "cds.taboola.com"
+   "ce.lijit.com",
+   "cm.g.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 4512,
+  "page_kb": 5566,
   "pages": [
    "Misc"
   ],
@@ -322665,13 +322842,13 @@
   "ad_requests": 0,
   "ad_slots": 1,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 2853,
+  "page_kb": 1373,
   "pages": [
    "Misc"
   ],
@@ -323065,13 +323242,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 274,
+  "page_kb": 436,
   "pages": [
    "Linux"
   ],
@@ -327731,13 +327908,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 0,
+  "page_kb": 77,
   "pages": [
    "Adblock"
   ],
@@ -328859,13 +329036,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 706,
+  "page_kb": 696,
   "pages": [
    "Misc"
   ],
@@ -343050,7 +343227,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 1.5,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -343058,7 +343235,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 11104,
+  "page_kb": 11107,
   "pages": [
    "Misc"
   ],
@@ -346627,13 +346804,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1628,
+  "page_kb": 1627,
   "pages": [
    "Misc"
   ],
@@ -350171,26 +350348,26 @@
  },
  "www.plannedparenthood.org": {
   "ad_domains": 3,
-  "ad_requests": 24,
+  "ad_requests": 18,
   "ad_slots": 0,
-  "ad_weight_pct": 41.4,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_weight_pct": 26.1,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
-  "grade": "E",
+  "grade": "D",
   "networks": [
    "ade.googlesyndication.com",
    "pagead2.googlesyndication.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2609,
+  "page_kb": 4220,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 43.5,
+  "score": 49.5,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -350198,9 +350375,9 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 5,
+  "trackers": 3,
   "url": "https://www.plannedparenthood.org/",
-  "verdict": "Very heavy advertising"
+  "verdict": "Heavy advertising"
  },
  "www.plantmaps.com": {
   "ad_domains": 6,
@@ -354350,7 +354527,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -355798,13 +355975,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 13882,
+  "page_kb": 14233,
   "pages": [
    "Linux"
   ],
@@ -359229,8 +359406,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 29.4,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_weight_pct": 51.6,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -359239,13 +359416,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1024,
+  "page_kb": 589,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 74.3,
+  "score": 74.0,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -366942,36 +367119,36 @@
   "verdict": "Effectively ad-free"
  },
  "www.stilltasty.com": {
-  "ad_domains": 95,
-  "ad_requests": 352,
-  "ad_slots": 2,
-  "ad_weight_pct": 73.6,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_domains": 33,
+  "ad_requests": 50,
+  "ad_slots": 0,
+  "ad_weight_pct": 66.2,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
-  "grade": "F",
+  "grade": "E",
   "networks": [
-   "4c8a9b7bdf7a1cc2f61d48001cfb8987.safeframe.googlesyndication.com",
-   "aax-eu.amazon-adsystem.com",
-   "acdn.adnxs.com",
    "ad.doubleclick.net",
-   "ads.pubmatic.com",
-   "ads.scorecardresearch.com",
    "ads.yieldmo.com",
    "ap.lijit.com",
-   "api.id5-sync.com",
-   "apps.smartadserver.com",
    "bcp.crwdcntrl.net",
-   "be.durationmedia.net"
+   "c.amazon-adsystem.com",
+   "cdn.id5-sync.com",
+   "cm.g.doubleclick.net",
+   "config.aps.amazon-adsystem.com",
+   "fastlane.rubiconproject.com",
+   "fid.agkn.com",
+   "g2.gumgum.com",
+   "googleads.g.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 1959,
+  "page_kb": 1105,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 18.0,
+  "score": 28.5,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -366979,9 +367156,9 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 4,
+  "trackers": 3,
   "url": "https://www.stilltasty.com/",
-  "verdict": "Ad-saturated / hostile"
+  "verdict": "Very heavy advertising"
  },
  "www.stitz-zeager.com": {
   "ad_domains": 0,
@@ -368262,18 +368439,19 @@
   "verdict": "Light advertising"
  },
  "www.supercook.com": {
-  "ad_domains": 87,
-  "ad_requests": 644,
+  "ad_domains": 94,
+  "ad_requests": 775,
   "ad_slots": 1,
-  "ad_weight_pct": 19.2,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_weight_pct": 23.9,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
-  "grade": "E",
+  "grade": "F",
   "networks": [
-   "06bed882cbbd65742b1eebdecb58c24f.safeframe.googlesyndication.com",
+   "aa.agkn.com",
    "aax-eu.amazon-adsystem.com",
    "aax.amazon-adsystem.com",
+   "acdn.adnxs.com",
    "ads.pubmatic.com",
    "ads.yieldmo.com",
    "ap.lijit.com",
@@ -368281,17 +368459,16 @@
    "bcp.crwdcntrl.net",
    "c.amazon-adsystem.com",
    "c1.adform.net",
-   "cdn.id5-sync.com",
-   "ce.lijit.com"
+   "c21lg-d.media.net"
   ],
   "ok": true,
-  "page_kb": 3518,
+  "page_kb": 3915,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 29.9,
+  "score": 27.5,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -368301,7 +368478,7 @@
   ],
   "trackers": 1,
   "url": "https://www.supercook.com/",
-  "verdict": "Very heavy advertising"
+  "verdict": "Ad-saturated / hostile"
  },
  "www.superfridaychart.com": {
   "ad_domains": 0,
@@ -381610,8 +381787,8 @@
   "ad_domains": 4,
   "ad_requests": 4,
   "ad_slots": 0,
-  "ad_weight_pct": 23.9,
-  "checked_utc": "2026-11-13T08:49:10+00:00",
+  "ad_weight_pct": 24.9,
+  "checked_utc": "2026-12-13T23:09:32+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -381622,13 +381799,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 808,
+  "page_kb": 819,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 69.5,
+  "score": 69.0,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
