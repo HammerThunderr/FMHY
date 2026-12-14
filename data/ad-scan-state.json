@@ -4315,36 +4315,36 @@
   "verdict": "Effectively ad-free"
  },
  "a-z-animals.com": {
-  "ad_domains": 13,
-  "ad_requests": 22,
-  "ad_slots": 0,
-  "ad_weight_pct": 14.7,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_domains": 54,
+  "ad_requests": 215,
+  "ad_slots": 2,
+  "ad_weight_pct": 42.7,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
-  "grade": "E",
+  "grade": "F",
   "networks": [
-   "api.id5-sync.com",
+   "a.teads.tv",
+   "ade.googlesyndication.com",
+   "ads.yieldmo.com",
+   "b1sync.outbrain.com",
    "cdn.id5-sync.com",
-   "gum.criteo.com",
-   "id.crwdcntrl.net",
-   "id5-sync.com",
-   "lb.eu-1-id5-sync.com",
-   "lbs.eu-1-id5-sync.com",
-   "match.adsrvr.org",
-   "pagead2.googlesyndication.com",
-   "pixel.rubiconproject.com",
-   "sb.scorecardresearch.com",
-   "securepubads.g.doubleclick.net"
+   "cm.g.doubleclick.net",
+   "cs.media.net",
+   "d.agkn.com",
+   "d1be92bcc18e598fdb2c90f26c92e7ff.safeframe.googlesyndication.com",
+   "direct.adsrvr.org",
+   "dis.criteo.com",
+   "dsum-sec.casalemedia.com"
   ],
   "ok": true,
-  "page_kb": 2267,
+  "page_kb": 3597,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 36.6,
+  "score": 19.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -4354,7 +4354,7 @@
   ],
   "trackers": 2,
   "url": "https://a-z-animals.com/",
-  "verdict": "Very heavy advertising"
+  "verdict": "Ad-saturated / hostile"
  },
  "a.zli.li": {
   "ad_domains": 0,
@@ -5112,37 +5112,46 @@
   "verdict": "Light advertising"
  },
  "academo.org": {
-  "ad_domains": 3,
-  "ad_requests": 8,
-  "ad_slots": 1,
-  "ad_weight_pct": 39.1,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_domains": 64,
+  "ad_requests": 236,
+  "ad_slots": 2,
+  "ad_weight_pct": 35.3,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
-  "grade": "D",
+  "grade": "F",
   "networks": [
-   "googleads.g.doubleclick.net",
-   "pagead2.googlesyndication.com",
-   "www.googletagmanager.com"
+   "a.teads.tv",
+   "aax-eu.amazon-adsystem.com",
+   "ads.pubmatic.com",
+   "ads.yieldmo.com",
+   "ap.lijit.com",
+   "b1sync.outbrain.com",
+   "cdn.id5-sync.com",
+   "ce.lijit.com",
+   "cm.adform.net",
+   "cm.g.doubleclick.net",
+   "cs.media.net",
+   "direct.adsrvr.org"
   ],
   "ok": true,
-  "page_kb": 1139,
+  "page_kb": 1936,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 57.5,
-  "starred": 1,
+  "score": 13.5,
+  "starred": 0,
   "status": "online",
-  "sticky_ads": 0,
+  "sticky_ads": 1,
   "title": "Home | Academo.org - Free, interactive, education.",
   "topics": [
    "Courses"
   ],
   "trackers": 3,
   "url": "https://academo.org/",
-  "verdict": "Heavy advertising"
+  "verdict": "Ad-saturated / hostile"
  },
  "academy.hubspot.com": {
   "ad_domains": 0,
@@ -18447,7 +18456,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 1.6,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -18455,7 +18464,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 10135,
+  "page_kb": 10138,
   "pages": [
    "Educational"
   ],
@@ -18732,7 +18741,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -23899,13 +23908,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 7852,
+  "page_kb": 7857,
   "pages": [
    "Educational"
   ],
@@ -25013,8 +25022,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 9.2,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 4.1,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -25022,13 +25031,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1931,
+  "page_kb": 4366,
   "pages": [
    "Reading"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 90.4,
+  "score": 93.0,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -33379,13 +33388,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1884,
+  "page_kb": 2008,
   "pages": [
    "Downloading"
   ],
@@ -37469,7 +37478,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -38930,13 +38939,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 4238,
+  "page_kb": 4240,
   "pages": [
    "Educational"
   ],
@@ -44575,13 +44584,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 2576,
+  "page_kb": 2657,
   "pages": [
    "Educational"
   ],
@@ -55559,10 +55568,10 @@
  },
  "css-tip.com": {
   "ad_domains": 2,
-  "ad_requests": 5,
+  "ad_requests": 7,
   "ad_slots": 0,
-  "ad_weight_pct": 48.7,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 48.5,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -55571,13 +55580,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 346,
+  "page_kb": 355,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 71.0,
+  "score": 68.0,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -55686,46 +55695,44 @@
   "verdict": "Very clean"
  },
  "cstimer.net": {
-  "ad_domains": 13,
-  "ad_requests": 42,
-  "ad_slots": 1,
-  "ad_weight_pct": 89.5,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_domains": 10,
+  "ad_requests": 18,
+  "ad_slots": 0,
+  "ad_weight_pct": 47.4,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
-  "grade": "F",
+  "grade": "E",
   "networks": [
    "cdn.id5-sync.com",
-   "ce.lijit.com",
-   "fid.agkn.com",
    "googleads.g.doubleclick.net",
    "id5-sync.com",
+   "image6.pubmatic.com",
    "lb.eu-1-id5-sync.com",
    "lbs.eu-1-id5-sync.com",
+   "match.adsrvr.org",
    "pagead2.googlesyndication.com",
-   "s0.2mdn.net",
-   "ssum-sec.casalemedia.com",
    "stats.g.doubleclick.net",
-   "token.rubiconproject.com"
+   "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 840,
+  "page_kb": 908,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 19.0,
+  "score": 32.5,
   "starred": 1,
   "status": "online",
-  "sticky_ads": 1,
+  "sticky_ads": 0,
   "title": "csTimer - Professional Rubik's Cube Speedsolving/Training Timer",
   "topics": [
    "Learning"
   ],
-  "trackers": 2,
+  "trackers": 1,
   "url": "https://cstimer.net/",
-  "verdict": "Ad-saturated / hostile"
+  "verdict": "Very heavy advertising"
  },
  "ctext.org": {
   "ad_domains": 0,
@@ -58861,8 +58868,8 @@
   "ad_domains": 1,
   "ad_requests": 4,
   "ad_slots": 0,
-  "ad_weight_pct": 32.5,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 33.0,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -58870,7 +58877,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1908,
+  "page_kb": 1905,
   "pages": [
    "Educational"
   ],
@@ -58953,8 +58960,8 @@
   "ad_domains": 1,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 6.9,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 7.0,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -58962,7 +58969,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 7079,
+  "page_kb": 7085,
   "pages": [
    "Educational"
   ],
@@ -59015,8 +59022,8 @@
   "ad_domains": 7,
   "ad_requests": 11,
   "ad_slots": 0,
-  "ad_weight_pct": 13.6,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 13.2,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "D",
@@ -59030,13 +59037,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1267,
+  "page_kb": 1336,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 53.2,
+  "score": 53.4,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -59309,8 +59316,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 10.4,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 16.5,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -59318,13 +59325,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1727,
+  "page_kb": 1109,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 89.8,
+  "score": 86.8,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -67367,7 +67374,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -70578,7 +70585,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -70586,7 +70593,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4070,
+  "page_kb": 3734,
   "pages": [
    "Educational"
   ],
@@ -72378,8 +72385,8 @@
   "ad_domains": 3,
   "ad_requests": 8,
   "ad_slots": 0,
-  "ad_weight_pct": 15.7,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 15.2,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -72389,13 +72396,13 @@
    "static.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 1610,
+  "page_kb": 1719,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 71.2,
+  "score": 71.4,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -72654,13 +72661,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1298,
+  "page_kb": 4451,
   "pages": [
    "Educational"
   ],
@@ -72670,7 +72677,7 @@
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
-  "title": "EasySubs \u2013 Learn languages from videos you watch",
+  "title": "Easysubs \u00b7 Learn from videos",
   "topics": [
    "Courses"
   ],
@@ -73896,8 +73903,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 53.1,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 53.5,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -73905,7 +73912,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 333,
+  "page_kb": 337,
   "pages": [
    "Educational"
   ],
@@ -78533,13 +78540,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 0,
+  "page_kb": 18,
   "pages": [
    "Downloading"
   ],
@@ -85112,23 +85119,23 @@
  },
  "flagid.org": {
   "ad_domains": 6,
-  "ad_requests": 33,
+  "ad_requests": 29,
   "ad_slots": 1,
-  "ad_weight_pct": 42.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 48.8,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "E",
   "networks": [
    "cm.g.doubleclick.net",
-   "dsp.adkernel.com",
    "googleads.g.doubleclick.net",
    "pagead2.googlesyndication.com",
    "tpc.googlesyndication.com",
+   "trc.taboola.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1602,
+  "page_kb": 1318,
   "pages": [
    "Educational"
   ],
@@ -85567,33 +85574,30 @@
   "verdict": "Very clean"
  },
  "flavourmachine.com": {
-  "ad_domains": 9,
-  "ad_requests": 52,
+  "ad_domains": 6,
+  "ad_requests": 33,
   "ad_slots": 1,
-  "ad_weight_pct": 5.3,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 4.8,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "E",
   "networks": [
    "cm.g.doubleclick.net",
-   "dsum-sec.casalemedia.com",
    "googleads.g.doubleclick.net",
-   "googleads4.g.doubleclick.net",
-   "ib.adnxs.com",
    "pagead2.googlesyndication.com",
-   "s0.2mdn.net",
    "tpc.googlesyndication.com",
+   "trc.taboola.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 14959,
+  "page_kb": 14159,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 35.3,
+  "score": 42.6,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -94608,7 +94612,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -97133,7 +97137,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -103095,13 +103099,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1634,
+  "page_kb": 1627,
   "pages": [
    "Downloading",
    "Streaming"
@@ -111463,7 +111467,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -113463,7 +113467,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -115323,36 +115327,33 @@
   "verdict": "Light advertising"
  },
  "iep.utm.edu": {
-  "ad_domains": 2,
-  "ad_requests": 2,
+  "ad_domains": 0,
+  "ad_requests": 0,
   "ad_slots": 0,
-  "ad_weight_pct": 25.1,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
-  "error": "",
-  "fails": 0,
-  "grade": "B",
-  "networks": [
-   "stats.g.doubleclick.net",
-   "www.googletagmanager.com"
-  ],
-  "ok": true,
-  "page_kb": 652,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://iep.utm.edu/fallacy/\", waiting until \"domconte",
+  "fails": 1,
+  "grade": "A+",
+  "networks": [],
+  "ok": false,
+  "page_kb": 0,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 3,
-  "score": 77.0,
+  "score": 100.0,
   "starred": 1,
-  "status": "online",
+  "status": "error",
   "sticky_ads": 0,
-  "title": "Fallacies | Internet Encyclopedia of Philosophy",
+  "title": "Stanford Encyclopedia of Philosophy",
   "topics": [
    "Learning"
   ],
-  "trackers": 3,
+  "trackers": 0,
   "url": "https://iep.utm.edu/fallacy/",
-  "verdict": "Light advertising"
+  "verdict": "Effectively ad-free"
  },
  "iestudar.com": {
   "ad_domains": 4,
@@ -116312,8 +116313,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 0.4,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 0.5,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -116321,13 +116322,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 38985,
+  "page_kb": 36575,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 94.3,
+  "score": 94.2,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -126996,7 +126997,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -134635,27 +134636,29 @@
   "verdict": "Effectively ad-free"
  },
  "leetcode.ca": {
-  "ad_domains": 3,
-  "ad_requests": 17,
-  "ad_slots": 1,
-  "ad_weight_pct": 27.6,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_domains": 5,
+  "ad_requests": 32,
+  "ad_slots": 2,
+  "ad_weight_pct": 33.7,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
-  "grade": "D",
+  "grade": "E",
   "networks": [
+   "cm.g.doubleclick.net",
    "googleads.g.doubleclick.net",
    "pagead2.googlesyndication.com",
+   "tpc.googlesyndication.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1562,
+  "page_kb": 1798,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 46.2,
+  "score": 29.5,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -134665,7 +134668,7 @@
   ],
   "trackers": 1,
   "url": "https://leetcode.ca/",
-  "verdict": "Heavy advertising"
+  "verdict": "Very heavy advertising"
  },
  "leetcode.com": {
   "ad_domains": 0,
@@ -136905,7 +136908,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 10.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -136913,7 +136916,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1755,
+  "page_kb": 1783,
   "pages": [
    "Artificial-Intelligence"
   ],
@@ -136932,29 +136935,27 @@
   "verdict": "Very clean"
  },
  "lifeprint.com": {
-  "ad_domains": 5,
-  "ad_requests": 28,
-  "ad_slots": 1,
-  "ad_weight_pct": 30.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_domains": 3,
+  "ad_requests": 10,
+  "ad_slots": 0,
+  "ad_weight_pct": 22.7,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
-  "grade": "E",
+  "grade": "C",
   "networks": [
-   "cm.g.doubleclick.net",
    "googleads.g.doubleclick.net",
    "pagead2.googlesyndication.com",
-   "static.doubleclick.net",
-   "tpc.googlesyndication.com"
+   "static.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 1637,
+  "page_kb": 1540,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 35.0,
+  "score": 64.7,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -136964,7 +136965,7 @@
   ],
   "trackers": 0,
   "url": "https://lifeprint.com/",
-  "verdict": "Very heavy advertising"
+  "verdict": "Moderate advertising"
  },
  "lifesaver.org.uk": {
   "ad_domains": 2,
@@ -139941,7 +139942,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -149597,19 +149598,15 @@
   "verdict": "Effectively ad-free"
  },
  "material-properties.org": {
-  "ad_domains": 5,
-  "ad_requests": 14,
+  "ad_domains": 1,
+  "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 10.7,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 10.8,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
-  "grade": "C",
+  "grade": "A",
   "networks": [
-   "cdn.id5-sync.com",
-   "id5-sync.com",
-   "lb.eu-1-id5-sync.com",
-   "lbs.eu-1-id5-sync.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
@@ -149619,7 +149616,7 @@
   ],
   "popups": 0,
   "refs": 1,
-  "score": 58.1,
+  "score": 88.1,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -149629,7 +149626,7 @@
   ],
   "trackers": 1,
   "url": "https://material-properties.org/",
-  "verdict": "Moderate advertising"
+  "verdict": "Very clean"
  },
  "material-shell.com": {
   "ad_domains": 2,
@@ -149697,7 +149694,7 @@
   "ad_requests": 2,
   "ad_slots": 0,
   "ad_weight_pct": 5.8,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -149706,7 +149703,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2856,
+  "page_kb": 2881,
   "pages": [
    "Educational"
   ],
@@ -149758,13 +149755,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 2519,
+  "page_kb": 2517,
   "pages": [
    "Educational"
   ],
@@ -152196,13 +152193,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 277,
+  "page_kb": 446,
   "pages": [
    "Educational",
    "Gaming"
@@ -159980,7 +159977,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -164533,7 +164530,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -170576,37 +170573,35 @@
   "verdict": "Effectively ad-free"
  },
  "ntrs.nasa.gov": {
-  "ad_domains": 1,
-  "ad_requests": 1,
+  "ad_domains": 0,
+  "ad_requests": 0,
   "ad_slots": 0,
-  "ad_weight_pct": 40.3,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
-  "error": "",
-  "fails": 0,
-  "grade": "B",
-  "networks": [
-   "www.googletagmanager.com"
-  ],
-  "ok": true,
-  "page_kb": 405,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://ntrs.nasa.gov/collections/pubspace\", waiting u",
+  "fails": 1,
+  "grade": "A+",
+  "networks": [],
+  "ok": false,
+  "page_kb": 220,
   "pages": [
    "Educational",
    "Reading"
   ],
   "popups": 0,
   "refs": 3,
-  "score": 80.5,
+  "score": 100.0,
   "starred": 1,
-  "status": "online",
+  "status": "error",
   "sticky_ads": 0,
-  "title": "Search - NASA Technical Reports Server (NTRS)",
+  "title": "NASA",
   "topics": [
    "Articles & Docs",
    "Learning"
   ],
   "trackers": 0,
   "url": "https://ntrs.nasa.gov/collections/pubspace",
-  "verdict": "Light advertising"
+  "verdict": "Effectively ad-free"
  },
  "ntv.cx": {
   "ad_domains": 1,
@@ -172880,8 +172875,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 51.5,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 51.7,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -172889,7 +172884,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 576,
+  "page_kb": 579,
   "pages": [
    "Educational"
   ],
@@ -172912,13 +172907,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 3,
+  "page_kb": 159,
   "pages": [
    "Downloading"
   ],
@@ -177788,7 +177783,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -179241,7 +179236,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -179254,7 +179249,7 @@
   "popups": 0,
   "refs": 1,
   "score": 100.0,
-  "starred": 0,
+  "starred": 1,
   "status": "online",
   "sticky_ads": 0,
   "title": "oPhysics",
@@ -181038,7 +181033,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -201382,8 +201377,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 7.3,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 7.4,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -201391,7 +201386,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4012,
+  "page_kb": 4016,
   "pages": [
    "Educational"
   ],
@@ -203791,22 +203786,22 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 0.5,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 53.9,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A",
+  "grade": "B",
   "networks": [
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 36649,
+  "page_kb": 338,
   "pages": [
    "Reading"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 94.2,
+  "score": 80.0,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -203814,9 +203809,9 @@
   "topics": [
    "Ebooks"
   ],
-  "trackers": 2,
+  "trackers": 1,
   "url": "https://readest.com/",
-  "verdict": "Very clean"
+  "verdict": "Light advertising"
  },
  "readfrom.net": {
   "ad_domains": 0,
@@ -212022,36 +212017,36 @@
   "verdict": "Moderate advertising"
  },
  "rpgbot.net": {
-  "ad_domains": 44,
-  "ad_requests": 125,
+  "ad_domains": 56,
+  "ad_requests": 160,
   "ad_slots": 2,
-  "ad_weight_pct": 43.8,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 38.5,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "4ee4d1afe74e1c4510b36a04267ca438.safeframe.googlesyndication.com",
+   "8a673bf90c7abefa07ae9ea72918146b.safeframe.googlesyndication.com",
    "a.teads.tv",
+   "aa.agkn.com",
+   "ads.pubmatic.com",
    "ads.yieldmo.com",
-   "api.id5-sync.com",
+   "ap.lijit.com",
+   "b1sync.outbrain.com",
    "c1.adform.net",
-   "cdn.doubleverify.com",
    "cdn.id5-sync.com",
    "cm.g.doubleclick.net",
    "cms.quantserve.com",
-   "d.adroll.com",
-   "direct.adsrvr.org",
-   "dsum-sec.casalemedia.com"
+   "d.adroll.com"
   ],
   "ok": true,
-  "page_kb": 2627,
+  "page_kb": 1879,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 12.0,
+  "score": 15.0,
   "starred": 1,
   "status": "online",
   "sticky_ads": 1,
@@ -212059,7 +212054,7 @@
   "topics": [
    "Learning"
   ],
-  "trackers": 6,
+  "trackers": 0,
   "url": "https://rpgbot.net/",
   "verdict": "Ad-saturated / hostile"
  },
@@ -212583,15 +212578,16 @@
   "verdict": "Effectively ad-free"
  },
  "rubikstrainer.com": {
-  "ad_domains": 5,
-  "ad_requests": 47,
-  "ad_slots": 2,
-  "ad_weight_pct": 66.6,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_domains": 6,
+  "ad_requests": 49,
+  "ad_slots": 3,
+  "ad_weight_pct": 63.8,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
+   "cm.g.doubleclick.net",
    "googleads.g.doubleclick.net",
    "pagead2.googlesyndication.com",
    "stats.g.doubleclick.net",
@@ -212599,13 +212595,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1326,
+  "page_kb": 1379,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 24.5,
+  "score": 16.5,
   "starred": 1,
   "status": "online",
   "sticky_ads": 1,
@@ -213863,13 +213859,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 26,
+  "page_kb": 29,
   "pages": [
    "Educational"
   ],
@@ -216596,8 +216592,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 61.4,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 61.8,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -216605,7 +216601,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 274,
+  "page_kb": 277,
   "pages": [
    "Downloading",
    "Linux",
@@ -222517,40 +222513,38 @@
   "verdict": "Effectively ad-free"
  },
  "signacademy.org": {
-  "ad_domains": 6,
-  "ad_requests": 75,
-  "ad_slots": 7,
-  "ad_weight_pct": 10.7,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_domains": 4,
+  "ad_requests": 19,
+  "ad_slots": 1,
+  "ad_weight_pct": 4.3,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
-  "grade": "F",
+  "grade": "D",
   "networks": [
    "googleads.g.doubleclick.net",
    "pagead2.googlesyndication.com",
-   "s0.2mdn.net",
    "stats.g.doubleclick.net",
-   "tpc.googlesyndication.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 12118,
+  "page_kb": 11165,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 6.2,
+  "score": 51.9,
   "starred": 1,
   "status": "online",
-  "sticky_ads": 2,
+  "sticky_ads": 0,
   "title": "Learn Sign Language. Free. The World's Sign Languages. One Platform. For Everyone. - Sign ",
   "topics": [
    "Courses"
   ],
   "trackers": 1,
   "url": "https://signacademy.org/",
-  "verdict": "Ad-saturated / hostile"
+  "verdict": "Heavy advertising"
  },
  "signal.org": {
   "ad_domains": 0,
@@ -222678,13 +222672,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 447,
+  "page_kb": 452,
   "pages": [
    "Educational"
   ],
@@ -229282,33 +229276,33 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 3.4,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 3.0,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A",
+  "grade": "B",
   "networks": [
    "stats.g.doubleclick.net",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 5307,
+  "page_kb": 6162,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 86.3,
+  "score": 84.0,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
-  "title": "SpaceFromSpace | Satellite Imagery Archive",
+  "title": "Declassified Spy Satellite Images Archive | SpaceFromSpace",
   "topics": [
    "Learning"
   ],
-  "trackers": 3,
+  "trackers": 8,
   "url": "https://spacefromspace.com/",
-  "verdict": "Very clean"
+  "verdict": "Light advertising"
  },
  "spacesim.co": {
   "ad_domains": 0,
@@ -231656,27 +231650,29 @@
   "verdict": "Light advertising"
  },
  "sqlbolt.com": {
-  "ad_domains": 3,
-  "ad_requests": 19,
+  "ad_domains": 5,
+  "ad_requests": 21,
   "ad_slots": 1,
-  "ad_weight_pct": 61.4,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 61.7,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "E",
   "networks": [
+   "cm.g.doubleclick.net",
    "googleads.g.doubleclick.net",
    "pagead2.googlesyndication.com",
+   "tpc.googlesyndication.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 936,
+  "page_kb": 957,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 42.0,
+  "score": 34.5,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -234227,32 +234223,36 @@
   "verdict": "Effectively ad-free"
  },
  "store.rg-adguard.net": {
-  "ad_domains": 8,
-  "ad_requests": 24,
+  "ad_domains": 18,
+  "ad_requests": 74,
   "ad_slots": 2,
-  "ad_weight_pct": 56.8,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 73.8,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "cc31b7d97c42b24d94cdc4ba179ea0d7.safeframe.googlesyndication.com",
+   "cdn.flashtalking.com",
    "cm.g.doubleclick.net",
+   "d2600d61b62802cc0edb1ea9dd47297b.safeframe.googlesyndication.com",
+   "dsum-sec.casalemedia.com",
+   "dt.adsafeprotected.com",
+   "fdz.flashtalking.com",
+   "fw.adsafeprotected.com",
    "googleads.g.doubleclick.net",
-   "pagead2.googlesyndication.com",
-   "securepubads.g.doubleclick.net",
-   "stats.g.doubleclick.net",
-   "tpc.googlesyndication.com",
-   "www.googletagmanager.com"
+   "googleads4.g.doubleclick.net",
+   "ib.adnxs.com",
+   "jsconfig.adsafeprotected.com",
+   "pagead2.googlesyndication.com"
   ],
   "ok": true,
-  "page_kb": 1091,
+  "page_kb": 1346,
   "pages": [
    "Downloading"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 13.5,
+  "score": 12.0,
   "starred": 1,
   "status": "online",
   "sticky_ads": 1,
@@ -234260,7 +234260,7 @@
   "topics": [
    "Downloads"
   ],
-  "trackers": 5,
+  "trackers": 6,
   "url": "https://store.rg-adguard.net/",
   "verdict": "Ad-saturated / hostile"
  },
@@ -236830,13 +236830,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 441,
+  "page_kb": 438,
   "pages": [
    "Educational"
   ],
@@ -244410,23 +244410,36 @@
   "verdict": "Light advertising"
  },
  "teuteuf.fr": {
-  "ad_domains": 0,
-  "ad_requests": 0,
-  "ad_slots": 0,
-  "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_domains": 87,
+  "ad_requests": 600,
+  "ad_slots": 1,
+  "ad_weight_pct": 58.9,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A+",
-  "networks": [],
+  "grade": "F",
+  "networks": [
+   "61fe32b4bfa00758b6c1b963cf9e5da8.safeframe.googlesyndication.com",
+   "aa.agkn.com",
+   "aax.amazon-adsystem.com",
+   "ads.pubmatic.com",
+   "ads.yieldmo.com",
+   "ap.lijit.com",
+   "b1sync.outbrain.com",
+   "bb.lijit.com",
+   "bcp.crwdcntrl.net",
+   "bid.g.doubleclick.net",
+   "c.amazon-adsystem.com",
+   "c1.adform.net"
+  ],
   "ok": true,
-  "page_kb": 171,
+  "page_kb": 1275,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 100.0,
+  "score": 25.0,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -244436,7 +244449,7 @@
   ],
   "trackers": 0,
   "url": "https://teuteuf.fr/",
-  "verdict": "Effectively ad-free"
+  "verdict": "Ad-saturated / hostile"
  },
  "texasarchive.org": {
   "ad_domains": 4,
@@ -245139,7 +245152,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -248992,7 +249005,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -254954,8 +254967,8 @@
   "ad_domains": 3,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 13.4,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 12.6,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -254965,13 +254978,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1327,
+  "page_kb": 1431,
   "pages": [
    "Reading"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 79.3,
+  "score": 79.2,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -254979,7 +254992,7 @@
   "topics": [
    "Ebooks"
   ],
-  "trackers": 1,
+  "trackers": 2,
   "url": "https://translator.bookfere.com",
   "verdict": "Light advertising"
  },
@@ -255167,7 +255180,7 @@
   "ad_requests": 2,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -255176,7 +255189,7 @@
    "static.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 1007,
+  "page_kb": 1108,
   "pages": [
    "Educational"
   ],
@@ -263407,24 +263420,24 @@
  },
  "vads.ac.uk": {
   "ad_domains": 1,
-  "ad_requests": 2,
+  "ad_requests": 8,
   "ad_slots": 0,
-  "ad_weight_pct": 6.5,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 6.6,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A",
+  "grade": "B",
   "networks": [
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4062,
+  "page_kb": 4064,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 88.8,
+  "score": 79.7,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -263434,7 +263447,7 @@
   ],
   "trackers": 4,
   "url": "https://vads.ac.uk/digital/",
-  "verdict": "Very clean"
+  "verdict": "Light advertising"
  },
  "vagalume.fm": {
   "ad_domains": 8,
@@ -264890,13 +264903,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
-  "error": "",
-  "fails": 0,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
+  "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+  "fails": 1,
   "grade": "A+",
   "networks": [],
-  "ok": true,
-  "page_kb": 1326,
+  "ok": false,
+  "page_kb": 189,
   "pages": [
    "Educational"
   ],
@@ -264904,9 +264917,9 @@
   "refs": 1,
   "score": 100.0,
   "starred": 1,
-  "status": "online",
+  "status": "error",
   "sticky_ads": 0,
-  "title": "Vexilo - Discover Flags from Around the World",
+  "title": "Flags of the World",
   "topics": [
    "Learning"
   ],
@@ -265888,8 +265901,8 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 10.7,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 10.9,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -265898,13 +265911,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1633,
+  "page_kb": 1637,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 83.7,
+  "score": 83.5,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -266785,30 +266798,30 @@
   "verdict": "Effectively ad-free"
  },
  "virtualvacation.us": {
-  "ad_domains": 57,
-  "ad_requests": 201,
-  "ad_slots": 3,
-  "ad_weight_pct": 19.5,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_domains": 46,
+  "ad_requests": 116,
+  "ad_slots": 2,
+  "ad_weight_pct": 15.9,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "4dfebe4c8b50239ef07bd63f2e08bfdb.safeframe.googlesyndication.com",
-   "aax-eu.amazon-adsystem.com",
+   "344b5c8dc3d1a5e3e1c19c3e6e098864.safeframe.googlesyndication.com",
    "ads.pubmatic.com",
    "ads.yieldmo.com",
    "ap.lijit.com",
-   "b1sync.outbrain.com",
    "bcp.crwdcntrl.net",
    "c1.adform.net",
    "cdn.id5-sync.com",
    "cm.adform.net",
    "cm.g.doubleclick.net",
-   "dis.criteo.com"
+   "dis.criteo.com",
+   "eb2.3lift.com",
+   "eus.rubiconproject.com"
   ],
   "ok": true,
-  "page_kb": 7360,
+  "page_kb": 7040,
   "pages": [
    "Educational",
    "Gaming",
@@ -266816,10 +266829,10 @@
   ],
   "popups": 0,
   "refs": 4,
-  "score": 14.8,
+  "score": 26.5,
   "starred": 1,
   "status": "online",
-  "sticky_ads": 1,
+  "sticky_ads": 0,
   "title": "City Guesser - Can you guess what city you're in?",
   "topics": [
    "Browser Games",
@@ -267356,7 +267369,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -269645,30 +269658,34 @@
   "verdict": "Moderate advertising"
  },
  "walkccc.me": {
-  "ad_domains": 3,
-  "ad_requests": 38,
-  "ad_slots": 4,
-  "ad_weight_pct": 29.5,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_domains": 7,
+  "ad_requests": 67,
+  "ad_slots": 5,
+  "ad_weight_pct": 32.3,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
+   "cm.g.doubleclick.net",
    "googleads.g.doubleclick.net",
+   "googleads4.g.doubleclick.net",
    "pagead2.googlesyndication.com",
+   "s0.2mdn.net",
+   "tpc.googlesyndication.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3125,
+  "page_kb": 3269,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 20.8,
+  "score": 0.0,
   "starred": 1,
   "status": "online",
-  "sticky_ads": 1,
+  "sticky_ads": 2,
   "title": "LeetCode Solutions",
   "topics": [
    "Courses"
@@ -269743,7 +269760,7 @@
   "ad_requests": 2,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -269752,7 +269769,7 @@
    "static.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 1389,
+  "page_kb": 1926,
   "pages": [
    "Educational"
   ],
@@ -272564,13 +272581,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 8549,
+  "page_kb": 1060,
   "pages": [
    "Educational"
   ],
@@ -275912,7 +275929,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -279483,8 +279500,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 33.8,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 34.1,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -279492,7 +279509,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 473,
+  "page_kb": 476,
   "pages": [
    "Educational"
   ],
@@ -283230,7 +283247,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -285953,8 +285970,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 9.8,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 10.1,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -285963,13 +285980,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3212,
+  "page_kb": 3165,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 83.1,
+  "score": 83.0,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -285986,7 +286003,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -285999,7 +286016,7 @@
   "popups": 0,
   "refs": 1,
   "score": 100.0,
-  "starred": 0,
+  "starred": 1,
   "status": "online",
   "sticky_ads": 0,
   "title": "Physics animations and film clips: Physclips.",
@@ -287439,8 +287456,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 68.7,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 69.1,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -287448,7 +287465,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 258,
+  "page_kb": 262,
   "pages": [
    "Educational"
   ],
@@ -288958,8 +288975,8 @@
   "ad_domains": 4,
   "ad_requests": 8,
   "ad_slots": 0,
-  "ad_weight_pct": 8.3,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 8.6,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -288970,13 +288987,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 7156,
+  "page_kb": 7063,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 70.8,
+  "score": 70.7,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -295513,13 +295530,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 732,
+  "page_kb": 832,
   "pages": [
    "Educational"
   ],
@@ -298357,13 +298374,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1100,
+  "page_kb": 1199,
   "pages": [
    "Educational"
   ],
@@ -301464,13 +301481,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 878,
+  "page_kb": 1238,
   "pages": [
    "Educational"
   ],
@@ -301722,8 +301739,8 @@
   "ad_domains": 3,
   "ad_requests": 4,
   "ad_slots": 0,
-  "ad_weight_pct": 12.2,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 11.7,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -301733,13 +301750,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2423,
+  "page_kb": 2552,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 78.4,
+  "score": 78.7,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -301755,8 +301772,8 @@
   "ad_domains": 3,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 11.2,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 10.7,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -301766,13 +301783,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1502,
+  "page_kb": 1604,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 79.4,
+  "score": 79.7,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -309705,13 +309722,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 4267,
+  "page_kb": 4225,
   "pages": [
    "Educational"
   ],
@@ -312516,13 +312533,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 525,
+  "page_kb": 526,
   "pages": [
    "Educational",
    "Streaming"
@@ -313192,7 +313209,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -321205,36 +321222,36 @@
   "verdict": "Effectively ad-free"
  },
  "www.handspeak.com": {
-  "ad_domains": 72,
-  "ad_requests": 321,
+  "ad_domains": 47,
+  "ad_requests": 279,
   "ad_slots": 6,
-  "ad_weight_pct": 29.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 1.9,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
    "a.teads.tv",
-   "a6179.casalemedia.com",
-   "aa.agkn.com",
-   "aax-eu.amazon-adsystem.com",
+   "a2f5b4c52a7ddd0fa347fb0b5f914e75.safeframe.googlesyndication.com",
+   "ad.doubleclick.net",
    "ade.googlesyndication.com",
-   "ads.pubmatic.com",
-   "ads.yieldmo.com",
-   "ap.lijit.com",
-   "api.id5-sync.com",
-   "b1sync.outbrain.com",
-   "bid.g.doubleclick.net",
-   "cdn.id5-sync.com"
+   "cdn.id5-sync.com",
+   "cm.g.doubleclick.net",
+   "direct.adsrvr.org",
+   "dt.adsafeprotected.com",
+   "fastlane.rubiconproject.com",
+   "fw.adsafeprotected.com",
+   "g2.gumgum.com",
+   "googleads.g.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 9439,
+  "page_kb": 70238,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 0.0,
+  "score": 3.0,
   "starred": 1,
   "status": "online",
   "sticky_ads": 2,
@@ -323688,7 +323705,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -324771,7 +324788,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -327310,37 +327327,37 @@
   "verdict": "Effectively ad-free"
  },
  "www.jetpunk.com": {
-  "ad_domains": 38,
-  "ad_requests": 153,
+  "ad_domains": 60,
+  "ad_requests": 210,
   "ad_slots": 1,
-  "ad_weight_pct": 61.2,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 62.1,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "1e976504e3fd4c0047c8a99a844ca688.safeframe.googlesyndication.com",
    "a.teads.tv",
+   "aax-eu.amazon-adsystem.com",
+   "acdn.adnxs.com",
+   "ads.pubmatic.com",
    "ads.yieldmo.com",
+   "apps.smartadserver.com",
+   "ascendeum-d.openx.net",
    "b1sync.outbrain.com",
    "bb.lijit.com",
    "btlr.sharethrough.com",
    "c.amazon-adsystem.com",
-   "cdn.doubleverify.com",
-   "cm.g.doubleclick.net",
-   "config.aps.amazon-adsystem.com",
-   "direct.adsrvr.org",
-   "fastlane.rubiconproject.com"
+   "cdn.flashtalking.com"
   ],
   "ok": true,
-  "page_kb": 2190,
+  "page_kb": 2038,
   "pages": [
    "Educational",
    "Gaming"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 24.5,
+  "score": 24.0,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -327349,7 +327366,7 @@
    "Browser Games",
    "Learning"
   ],
-  "trackers": 1,
+  "trackers": 2,
   "url": "https://www.jetpunk.com/",
   "verdict": "Ad-saturated / hostile"
  },
@@ -327784,8 +327801,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 13.9,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 10.7,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -327794,13 +327811,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2585,
+  "page_kb": 3406,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 82.0,
+  "score": 83.7,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -329758,13 +329775,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 952,
+  "page_kb": 1031,
   "pages": [
    "Reading"
   ],
@@ -331745,8 +331762,8 @@
   "ad_domains": 3,
   "ad_requests": 4,
   "ad_slots": 0,
-  "ad_weight_pct": 80.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 80.7,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -331756,7 +331773,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 406,
+  "page_kb": 409,
   "pages": [
    "Educational"
   ],
@@ -331871,7 +331888,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -332104,30 +332121,30 @@
   "verdict": "Ad-saturated / hostile"
  },
  "www.linguee.es": {
-  "ad_domains": 43,
-  "ad_requests": 186,
+  "ad_domains": 67,
+  "ad_requests": 167,
   "ad_slots": 2,
-  "ad_weight_pct": 91.1,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 71.7,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "3324fd26ad7072eecc9eca199caa9324.safeframe.googlesyndication.com",
+   "aa.agkn.com",
    "aax.amazon-adsystem.com",
-   "ad.doubleclick.net",
    "ads.pubmatic.com",
+   "ads.scorecardresearch.com",
    "bcp.crwdcntrl.net",
    "c.amazon-adsystem.com",
+   "c1.adform.net",
    "cdn.id5-sync.com",
+   "ce.lijit.com",
+   "cm.adform.net",
    "cm.g.doubleclick.net",
-   "config.aps.amazon-adsystem.com",
-   "eus.rubiconproject.com",
-   "fastlane.rubiconproject.com",
-   "g2.gumgum.com"
+   "config.aps.amazon-adsystem.com"
   ],
   "ok": true,
-  "page_kb": 4196,
+  "page_kb": 1360,
   "pages": [
    "Educational"
   ],
@@ -333630,8 +333647,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 17.1,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 17.4,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -333639,13 +333656,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1034,
+  "page_kb": 1037,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 85.5,
+  "score": 85.3,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -335953,43 +335970,40 @@
   "verdict": "Effectively ad-free"
  },
  "www.masterstech-home.com": {
-  "ad_domains": 2,
-  "ad_requests": 32,
-  "ad_slots": 1,
-  "ad_weight_pct": 77.2,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
-  "error": "",
-  "fails": 0,
-  "grade": "D",
-  "networks": [
-   "googleads.g.doubleclick.net",
-   "pagead2.googlesyndication.com"
-  ],
-  "ok": true,
-  "page_kb": 791,
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.masterstech-home.com/ASLDict.html\", waitin",
+  "fails": 1,
+  "grade": "A+",
+  "networks": [],
+  "ok": false,
+  "page_kb": 0,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 44.0,
+  "score": 100.0,
   "starred": 1,
-  "status": "online",
+  "status": "error",
   "sticky_ads": 0,
-  "title": "A Basic Guide to ASL",
+  "title": "ASL Dictionary",
   "topics": [
    "Courses"
   ],
   "trackers": 0,
   "url": "https://www.masterstech-home.com/ASLDict.html",
-  "verdict": "Heavy advertising"
+  "verdict": "Effectively ad-free"
  },
  "www.math.umd.edu": {
   "ad_domains": 0,
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -338323,7 +338337,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -338480,7 +338494,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -339306,8 +339320,8 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 18.9,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 19.2,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -339316,13 +339330,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 952,
+  "page_kb": 955,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 81.0,
+  "score": 80.9,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -340517,7 +340531,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -341083,7 +341097,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -341096,7 +341110,7 @@
   "popups": 0,
   "refs": 3,
   "score": 100.0,
-  "starred": 0,
+  "starred": 1,
   "status": "online",
   "sticky_ads": 0,
   "title": "myPhysicsLab Two Chaotic Pendulums",
@@ -342102,29 +342116,31 @@
   "verdict": "Effectively ad-free"
  },
  "www.ndpsoftware.com": {
-  "ad_domains": 5,
-  "ad_requests": 37,
+  "ad_domains": 7,
+  "ad_requests": 31,
   "ad_slots": 1,
-  "ad_weight_pct": 78.2,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 75.6,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
-  "grade": "E",
+  "grade": "F",
   "networks": [
    "googleads.g.doubleclick.net",
+   "googleads4.g.doubleclick.net",
    "pagead2.googlesyndication.com",
+   "s0.2mdn.net",
    "stats.g.doubleclick.net",
    "tpc.googlesyndication.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1182,
+  "page_kb": 1187,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 33.0,
+  "score": 27.5,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -342132,9 +342148,9 @@
   "topics": [
    "Courses"
   ],
-  "trackers": 4,
+  "trackers": 3,
   "url": "https://www.ndpsoftware.com/git-cheatsheet.html#loc=index;",
-  "verdict": "Very heavy advertising"
+  "verdict": "Ad-saturated / hostile"
  },
  "www.needrom.com": {
   "ad_domains": 0,
@@ -342480,29 +342496,28 @@
   "verdict": "Effectively ad-free"
  },
  "www.netknots.com": {
-  "ad_domains": 5,
-  "ad_requests": 7,
+  "ad_domains": 4,
+  "ad_requests": 5,
   "ad_slots": 0,
-  "ad_weight_pct": 31.3,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 32.2,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
-  "grade": "D",
+  "grade": "C",
   "networks": [
-   "pagead2.googlesyndication.com",
    "securepubads.g.doubleclick.net",
    "stats.g.doubleclick.net",
    "www.googletagmanager.com",
    "www.googletagservices.com"
   ],
   "ok": true,
-  "page_kb": 1461,
+  "page_kb": 1482,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 56.5,
+  "score": 62.5,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -342512,7 +342527,7 @@
   ],
   "trackers": 6,
   "url": "https://www.netknots.com/",
-  "verdict": "Heavy advertising"
+  "verdict": "Moderate advertising"
  },
  "www.netmovies.com.br": {
   "ad_domains": 4,
@@ -349369,30 +349384,30 @@
   "verdict": "Moderate advertising"
  },
  "www.phptutorial.net": {
-  "ad_domains": 79,
-  "ad_requests": 329,
+  "ad_domains": 71,
+  "ad_requests": 293,
   "ad_slots": 4,
-  "ad_weight_pct": 84.7,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 88.0,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
    "aa.agkn.com",
-   "aax-eu.amazon-adsystem.com",
    "ads.pubmatic.com",
    "ads.yieldmo.com",
-   "aed3c837ec79032b9f613ee20a7b9f67.safeframe.googlesyndication.com",
    "ap.lijit.com",
    "b1sync.outbrain.com",
    "c1.adform.net",
-   "c21lg-d.media.net",
    "cdn.flashtalking.com",
    "ce.lijit.com",
-   "cm.adform.net"
+   "cm.adform.net",
+   "cm.g.doubleclick.net",
+   "contextual.media.net",
+   "cs.media.net"
   ],
   "ok": true,
-  "page_kb": 2117,
+  "page_kb": 1956,
   "pages": [
    "Educational"
   ],
@@ -349451,8 +349466,8 @@
   "ad_domains": 4,
   "ad_requests": 4,
   "ad_slots": 2,
-  "ad_weight_pct": 28.7,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 30.4,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "D",
@@ -349463,13 +349478,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 864,
+  "page_kb": 829,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 47.1,
+  "score": 46.5,
   "starred": 1,
   "status": "online",
   "sticky_ads": 2,
@@ -353118,8 +353133,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 44.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 44.4,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -353127,14 +353142,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 403,
+  "page_kb": 406,
   "pages": [
    "Educational"
   ],
   "popups": 0,
-  "refs": 1,
+  "refs": 2,
   "score": 80.0,
-  "starred": 1,
+  "starred": 0,
   "status": "online",
   "sticky_ads": 0,
   "title": "The Manual for the Universe",
@@ -361520,8 +361535,8 @@
   "ad_domains": 1,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 13.1,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 13.2,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -361529,13 +361544,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3748,
+  "page_kb": 3766,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 84.0,
+  "score": 84.4,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -361543,7 +361558,7 @@
   "topics": [
    "Learning"
   ],
-  "trackers": 4,
+  "trackers": 3,
   "url": "https://www.sentinel-hub.com/",
   "verdict": "Light advertising"
  },
@@ -362805,7 +362820,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -362833,8 +362848,8 @@
   "ad_domains": 4,
   "ad_requests": 5,
   "ad_slots": 0,
-  "ad_weight_pct": 28.1,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 26.6,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -362845,13 +362860,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1279,
+  "page_kb": 1374,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 62.0,
+  "score": 62.7,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -363055,8 +363070,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 27.8,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 24.6,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -363064,13 +363079,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 583,
+  "page_kb": 670,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 81.1,
+  "score": 82.7,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -363847,7 +363862,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -365880,30 +365895,39 @@
   "verdict": "Light advertising"
  },
  "www.splung.com": {
-  "ad_domains": 3,
-  "ad_requests": 71,
-  "ad_slots": 6,
-  "ad_weight_pct": 77.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_domains": 17,
+  "ad_requests": 234,
+  "ad_slots": 5,
+  "ad_weight_pct": 94.8,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
+   "b1sync.outbrain.com",
+   "bid.g.doubleclick.net",
+   "c1.adform.net",
+   "cm.g.doubleclick.net",
+   "cms.quantserve.com",
+   "dis.criteo.com",
+   "dsp.adkernel.com",
+   "gcdn.2mdn.net",
    "googleads.g.doubleclick.net",
+   "onetag-sys.com",
    "pagead2.googlesyndication.com",
-   "tpc.googlesyndication.com"
+   "rr5---sn-p5qlsndr.c.2mdn.net"
   ],
   "ok": true,
-  "page_kb": 1497,
+  "page_kb": 15372,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 5.0,
+  "score": 0.0,
   "starred": 1,
   "status": "online",
-  "sticky_ads": 2,
+  "sticky_ads": 1,
   "title": "Physics Online, Physics Help, Physics Course",
   "topics": [
    "Science & Maths"
@@ -366302,7 +366326,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -367619,10 +367643,10 @@
  },
  "www.strongasl.com": {
   "ad_domains": 3,
-  "ad_requests": 8,
+  "ad_requests": 7,
   "ad_slots": 0,
-  "ad_weight_pct": 32.5,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 33.1,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -367632,13 +367656,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1322,
+  "page_kb": 1334,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 60.5,
+  "score": 64.5,
   "starred": 1,
   "status": "online",
   "sticky_ads": 0,
@@ -367646,7 +367670,7 @@
   "topics": [
    "Courses"
   ],
-  "trackers": 7,
+  "trackers": 2,
   "url": "https://www.strongasl.com/",
   "verdict": "Moderate advertising"
  },
@@ -368308,13 +368332,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1340,
+  "page_kb": 1437,
   "pages": [
    "Reading"
   ],
@@ -370397,8 +370421,8 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 49.7,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 50.0,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -370407,14 +370431,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 372,
+  "page_kb": 376,
   "pages": [
    "Educational"
   ],
   "popups": 0,
-  "refs": 2,
+  "refs": 1,
   "score": 75.5,
-  "starred": 2,
+  "starred": 1,
   "status": "online",
   "sticky_ads": 0,
   "title": "teoria : Music Theory Web",
@@ -371835,7 +371859,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -374152,8 +374176,8 @@
   "ad_domains": 5,
   "ad_requests": 7,
   "ad_slots": 0,
-  "ad_weight_pct": 32.7,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 33.1,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -374165,7 +374189,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1539,
+  "page_kb": 1547,
   "pages": [
    "Educational"
   ],
@@ -378420,7 +378444,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 6.2,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -378428,7 +378452,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2685,
+  "page_kb": 2728,
   "pages": [
    "Educational"
   ],
@@ -382164,36 +382188,34 @@
   "verdict": "Moderate advertising"
  },
  "www.worlddata.info": {
-  "ad_domains": 9,
-  "ad_requests": 62,
+  "ad_domains": 7,
+  "ad_requests": 47,
   "ad_slots": 4,
-  "ad_weight_pct": 76.9,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "ad_weight_pct": 67.3,
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "c1.adform.net",
    "cm.g.doubleclick.net",
    "googleads.g.doubleclick.net",
-   "match.adsrvr.org",
    "pagead2.googlesyndication.com",
+   "partners.tremorhub.com",
    "s0.2mdn.net",
-   "sync-tm.everesttech.net",
-   "sync.teads.tv",
+   "sync.search.spotxchange.com",
    "tpc.googlesyndication.com"
   ],
   "ok": true,
-  "page_kb": 1388,
+  "page_kb": 1322,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 1,
-  "score": 5.0,
+  "score": 14.0,
   "starred": 1,
   "status": "online",
-  "sticky_ads": 1,
+  "sticky_ads": 0,
   "title": "Worlddata: The world in numbers",
   "topics": [
    "Learning"
@@ -385903,13 +385925,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-13T20:42:05+00:00",
+  "checked_utc": "2026-12-14T16:23:02+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 169,
+  "page_kb": 246,
   "pages": [
    "Reading"
   ],
@@ -385919,7 +385941,7 @@
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
-  "title": "xkcd: Ultimate Movie Series",
+  "title": "xkcd: Bank Exchange",
   "topics": [
    "Comics & Manga"
   ],
