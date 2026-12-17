@@ -6258,7 +6258,7 @@
   "ad_requests": 0,
   "ad_slots": 2,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -7887,6 +7887,35 @@
   "trackers": 1,
   "url": "https://aidn.jp/",
   "verdict": "Very clean"
+ },
+ "aidoku-community.github.io": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 2442,
+  "pages": [
+   "Mobile"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 100.0,
+  "starred": 1,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Aidoku Community Sources",
+  "topics": [
+   "iOS Apps"
+  ],
+  "trackers": 0,
+  "url": "https://aidoku-community.github.io/sources/",
+  "verdict": "Effectively ad-free"
  },
  "aidoku.app": {
   "ad_domains": 0,
@@ -10115,7 +10144,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -10924,13 +10953,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1595,
+  "page_kb": 2256,
   "pages": [
    "Adblock"
   ],
@@ -17142,6 +17171,35 @@
   "url": "https://anixx.fun/",
   "verdict": "Very clean"
  },
+ "aniyan.to": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 160,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Aniyan - Watch Anime Online Free, Stream Anime in HD",
+  "topics": [
+   "Anime & Specialty"
+  ],
+  "trackers": 0,
+  "url": "https://aniyan.to/",
+  "verdict": "Effectively ad-free"
+ },
  "anizm.net": {
   "ad_domains": 0,
   "ad_requests": 0,
@@ -17775,24 +17833,26 @@
   "verdict": "Effectively ad-free"
  },
  "anthropeum.com": {
-  "ad_domains": 0,
-  "ad_requests": 0,
+  "ad_domains": 1,
+  "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 39.3,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A+",
-  "networks": [],
+  "grade": "B",
+  "networks": [
+   "www.googletagmanager.com"
+  ],
   "ok": true,
-  "page_kb": 810,
+  "page_kb": 462,
   "pages": [
    "Educational",
    "Gaming"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 100.0,
+  "score": 79.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -17801,9 +17861,9 @@
    "Browser Games",
    "Learning"
   ],
-  "trackers": 0,
+  "trackers": 2,
   "url": "https://anthropeum.com/",
-  "verdict": "Effectively ad-free"
+  "verdict": "Light advertising"
  },
  "anthropic.skilljar.com": {
   "ad_domains": 2,
@@ -23110,8 +23170,8 @@
   "ad_domains": 3,
   "ad_requests": 7,
   "ad_slots": 0,
-  "ad_weight_pct": 70.3,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 70.9,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -23121,7 +23181,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 583,
+  "page_kb": 596,
   "pages": [
    "Educational",
    "Misc"
@@ -24602,28 +24662,31 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-10-06T19:04:30+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 9073,
+  "page_kb": 155,
   "pages": [
+   "Mobile",
    "Streaming"
   ],
   "popups": 0,
-  "refs": 2,
+  "refs": 6,
   "score": 100.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Atlantic \u2014 Watch Movies and TV Shows Free",
+  "title": "Atlantic for Android \u2014 Atlantic",
   "topics": [
-   "Movies & TV"
+   "Android Apps",
+   "Movies & TV",
+   "Smart TV"
   ],
   "trackers": 0,
-  "url": "https://atlantic.st/",
+  "url": "https://atlantic.st/android",
   "verdict": "Effectively ad-free"
  },
  "atlas.hks.harvard.edu": {
@@ -30583,6 +30646,35 @@
   ],
   "trackers": 0,
   "url": "https://benoitessiambre.com/macro.html",
+  "verdict": "Effectively ad-free"
+ },
+ "bergelmir.mantton.com": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 2771,
+  "pages": [
+   "Mobile"
+  ],
+  "popups": 0,
+  "refs": 1,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "V7 Beta",
+  "topics": [
+   "iOS Apps"
+  ],
+  "trackers": 0,
+  "url": "https://bergelmir.mantton.com/",
   "verdict": "Effectively ad-free"
  },
  "berty.tech": {
@@ -37152,8 +37244,8 @@
   "ad_domains": 3,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 9.4,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 9.1,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -37163,14 +37255,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1879,
+  "page_kb": 1986,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 81.3,
+  "score": 81.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -42794,7 +42886,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -42921,8 +43013,8 @@
   "ad_domains": 4,
   "ad_requests": 5,
   "ad_slots": 0,
-  "ad_weight_pct": 17.3,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 21.8,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -42933,14 +43025,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1174,
+  "page_kb": 952,
   "pages": [
    "Artificial-Intelligence",
    "Mobile"
   ],
   "popups": 0,
   "refs": 5,
-  "score": 71.3,
+  "score": 69.1,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -42959,7 +43051,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -48081,7 +48173,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -49923,26 +50015,27 @@
   "verdict": "Very clean"
  },
  "codepen.io": {
-  "ad_domains": 1,
-  "ad_requests": 2,
+  "ad_domains": 2,
+  "ad_requests": 3,
   "ad_slots": 1,
-  "ad_weight_pct": 0.7,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 0.4,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A",
+  "grade": "B",
   "networks": [
-   "ad.doubleclick.net"
+   "ad.doubleclick.net",
+   "tps.doubleverify.com"
   ],
   "ok": true,
-  "page_kb": 71,
+  "page_kb": 110,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 13,
-  "score": 88.7,
+  "score": 84.3,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -49954,7 +50047,7 @@
   ],
   "trackers": 0,
   "url": "https://codepen.io/neave",
-  "verdict": "Very clean"
+  "verdict": "Light advertising"
  },
  "codepip.com": {
   "ad_domains": 2,
@@ -51435,8 +51528,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 35.6,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 36.1,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -51444,7 +51537,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 497,
+  "page_kb": 501,
   "pages": [
    "Downloading",
    "Gaming"
@@ -52689,8 +52782,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 33.7,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 32.3,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -52699,7 +52792,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 952,
+  "page_kb": 1011,
   "pages": [
    "Adblock"
   ],
@@ -54717,7 +54810,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 0.5,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -54725,7 +54818,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 37977,
+  "page_kb": 34639,
   "pages": [
    "Artificial-Intelligence"
   ],
@@ -67947,6 +68040,35 @@
   "url": "https://docs.python-guide.org/",
   "verdict": "Light advertising"
  },
+ "docs.quad9.net": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 193,
+  "pages": [
+   "Adblock"
+  ],
+  "popups": 0,
+  "refs": 1,
+  "score": 100.0,
+  "starred": 1,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Overview - Quad9 Documentation",
+  "topics": [
+   "Adblocking"
+  ],
+  "trackers": 0,
+  "url": "https://docs.quad9.net/",
+  "verdict": "Effectively ad-free"
+ },
  "docs.rocketpy.org": {
   "ad_domains": 0,
   "ad_requests": 0,
@@ -79938,8 +80060,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 12.2,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 12.4,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -79947,14 +80069,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2432,
+  "page_kb": 2436,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 6,
-  "score": 86.9,
+  "score": 87.3,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -79963,7 +80085,7 @@
    "Everything Else",
    "Science & Maths"
   ],
-  "trackers": 2,
+  "trackers": 1,
   "url": "https://experiments.withgoogle.com/collections",
   "verdict": "Very clean"
  },
@@ -80689,13 +80811,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 2611,
+  "page_kb": 2618,
   "pages": [
    "Adblock",
    "Educational",
@@ -82066,10 +82188,10 @@
  },
  "fashionhistory.fitnyc.edu": {
   "ad_domains": 2,
-  "ad_requests": 3,
+  "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 2.9,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 3.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -82078,14 +82200,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 5821,
+  "page_kb": 5836,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 87.5,
+  "score": 89.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -83416,7 +83538,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -84203,8 +84325,8 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 21.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 21.8,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -84213,7 +84335,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 830,
+  "page_kb": 819,
   "pages": [
    "Adblock",
    "Misc",
@@ -84221,7 +84343,7 @@
   ],
   "popups": 0,
   "refs": 6,
-  "score": 80.0,
+  "score": 79.6,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -88603,8 +88725,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 1,
-  "ad_weight_pct": 31.5,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 31.8,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -88612,7 +88734,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 913,
+  "page_kb": 916,
   "pages": [
    "Educational",
    "Misc"
@@ -92888,13 +93010,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 161,
+  "page_kb": 167,
   "pages": [
    "Adblock",
    "Storage"
@@ -93657,8 +93779,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 33.2,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 30.8,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -93666,21 +93788,21 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 510,
+  "page_kb": 562,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 77.0,
+  "score": 77.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "#fretflip",
+  "title": "#fretflip \u2014 Interactive Guitar Fretboard, Scales & Chords Tool",
   "topics": [
    "Learning"
   ],
-  "trackers": 7,
+  "trackers": 6,
   "url": "https://fretflip.com/",
   "verdict": "Light advertising"
  },
@@ -104375,8 +104497,8 @@
   "ad_domains": 2,
   "ad_requests": 6,
   "ad_slots": 0,
-  "ad_weight_pct": 21.5,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 21.8,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -104385,14 +104507,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3654,
+  "page_kb": 3670,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 5,
-  "score": 72.8,
+  "score": 72.6,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -110067,13 +110189,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 2090,
+  "page_kb": 776,
   "pages": [
    "Adblock"
   ],
@@ -110083,7 +110205,7 @@
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Home - Hiddify",
+  "title": "Hiddify | Free, open-source and ad-free internet freedom app",
   "topics": [
    "Adblocking"
   ],
@@ -113046,8 +113168,8 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 5.6,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 5.7,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -113056,7 +113178,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2909,
+  "page_kb": 2945,
   "pages": [
    "Educational"
   ],
@@ -117961,8 +118083,8 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 4.7,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 5.1,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -117971,14 +118093,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3394,
+  "page_kb": 3228,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 88.2,
+  "score": 88.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -134147,13 +134269,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 2334,
+  "page_kb": 2243,
   "pages": [
    "Adblock",
    "Artificial-Intelligence",
@@ -134161,7 +134283,7 @@
   ],
   "popups": 0,
   "refs": 6,
-  "score": 100.0,
+  "score": 97.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -134171,7 +134293,7 @@
    "Adblocking",
    "File Storage"
   ],
-  "trackers": 0,
+  "trackers": 6,
   "url": "https://learn.microsoft.com/en-us/defender-endpoint/safety-scanner-download",
   "verdict": "Effectively ad-free"
  },
@@ -136116,13 +136238,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-09-17T17:47:40+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 123,
+  "page_kb": 109,
   "pages": [
    "Reading"
   ],
@@ -143634,7 +143756,7 @@
   "ad_requests": 8,
   "ad_slots": 0,
   "ad_weight_pct": 1.6,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -143645,7 +143767,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 45078,
+  "page_kb": 45381,
   "pages": [
    "Artificial-Intelligence"
   ],
@@ -145569,13 +145691,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 140,
+  "page_kb": 166,
   "pages": [
    "Educational",
    "Gaming"
@@ -146105,25 +146227,25 @@
  },
  "magnifiedsand.com": {
   "ad_domains": 1,
-  "ad_requests": 3,
+  "ad_requests": 4,
   "ad_slots": 0,
-  "ad_weight_pct": 10.6,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 21.4,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A",
+  "grade": "B",
   "networks": [
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4363,
+  "page_kb": 2994,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 86.2,
+  "score": 79.3,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -146134,7 +146256,7 @@
   ],
   "trackers": 2,
   "url": "https://magnifiedsand.com/",
-  "verdict": "Very clean"
+  "verdict": "Light advertising"
  },
  "magofluid.gaia3d.com": {
   "ad_domains": 0,
@@ -154064,7 +154186,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -157068,7 +157190,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -157080,7 +157202,7 @@
    "Misc"
   ],
   "popups": 0,
-  "refs": 4,
+  "refs": 3,
   "score": 100.0,
   "starred": 0,
   "status": "online",
@@ -157099,7 +157221,7 @@
   "ad_requests": 4,
   "ad_slots": 0,
   "ad_weight_pct": 3.8,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -157110,7 +157232,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 5203,
+  "page_kb": 5292,
   "pages": [
    "Artificial-Intelligence"
   ],
@@ -161643,8 +161765,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 0.2,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 0.3,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -161652,14 +161774,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 176826,
+  "page_kb": 101904,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 93.4,
+  "score": 93.3,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -164908,13 +165030,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 385,
+  "page_kb": 390,
   "pages": [
    "Educational",
    "Misc"
@@ -167320,13 +167442,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 2246,
+  "page_kb": 2129,
   "pages": [
    "Adblock"
   ],
@@ -167581,6 +167703,35 @@
   "trackers": 2,
   "url": "https://nfl-video.com/",
   "verdict": "Light advertising"
+ },
+ "nflixtv.cc": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 4961,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Home \u00b7 watched",
+  "topics": [
+   "Movies & TV"
+  ],
+  "trackers": 0,
+  "url": "https://nflixtv.cc/",
+  "verdict": "Effectively ad-free"
  },
  "nfodb.net.ru": {
   "ad_domains": 0,
@@ -173628,13 +173779,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 3583,
+  "page_kb": 2056,
   "pages": [
    "Educational"
   ],
@@ -178142,13 +178293,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 776,
+  "page_kb": 768,
   "pages": [
    "Educational"
   ],
@@ -178322,6 +178473,35 @@
   "trackers": 1,
   "url": "https://openmhz.com/",
   "verdict": "Light advertising"
+ },
+ "openminis.app": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 265,
+  "pages": [
+   "Mobile"
+  ],
+  "popups": 0,
+  "refs": 1,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Open Minis \u2014 Your Private On-Device AI Agent",
+  "topics": [
+   "iOS Apps"
+  ],
+  "trackers": 0,
+  "url": "https://openminis.app/",
+  "verdict": "Effectively ad-free"
  },
  "openmpt.org": {
   "ad_domains": 0,
@@ -180752,29 +180932,27 @@
   "verdict": "Light advertising"
  },
  "oscarliang.com": {
-  "ad_domains": 4,
-  "ad_requests": 15,
-  "ad_slots": 2,
-  "ad_weight_pct": 33.6,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_domains": 2,
+  "ad_requests": 2,
+  "ad_slots": 0,
+  "ad_weight_pct": 11.6,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
-  "grade": "E",
+  "grade": "B",
   "networks": [
-   "googleads.g.doubleclick.net",
-   "pagead2.googlesyndication.com",
    "stats.g.doubleclick.net",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1474,
+  "page_kb": 1592,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 40.0,
+  "score": 84.7,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -180785,7 +180963,7 @@
   ],
   "trackers": 1,
   "url": "https://oscarliang.com/",
-  "verdict": "Very heavy advertising"
+  "verdict": "Light advertising"
  },
  "osci-render.com": {
   "ad_domains": 1,
@@ -182359,7 +182537,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -185543,8 +185721,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 37.4,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 37.9,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -185552,7 +185730,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 434,
+  "page_kb": 437,
   "pages": [
    "Educational",
    "Reading"
@@ -187842,8 +188020,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 1.4,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 3.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -187851,13 +188029,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 12353,
+  "page_kb": 6048,
   "pages": [
    "Artificial-Intelligence"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 94.3,
+  "score": 93.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -192149,8 +192327,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 0.4,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 0.6,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -192158,13 +192336,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 80285,
+  "page_kb": 56800,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 92.3,
+  "score": 92.2,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -197112,7 +197290,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -199219,13 +199397,13 @@
   "ad_requests": 0,
   "ad_slots": 3,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
   "networks": [],
   "ok": true,
-  "page_kb": 4216,
+  "page_kb": 4283,
   "pages": [
    "Educational",
    "Misc"
@@ -217009,25 +217187,25 @@
  },
  "science.nasa.gov": {
   "ad_domains": 1,
-  "ad_requests": 5,
+  "ad_requests": 6,
   "ad_slots": 0,
-  "ad_weight_pct": 0.3,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 0.4,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A",
+  "grade": "B",
   "networks": [
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 229030,
+  "page_kb": 229080,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 15,
-  "score": 86.3,
+  "score": 84.8,
   "starred": 6,
   "status": "online",
   "sticky_ads": 0,
@@ -217038,7 +217216,7 @@
   ],
   "trackers": 6,
   "url": "https://science.nasa.gov/eyes/",
-  "verdict": "Very clean"
+  "verdict": "Light advertising"
  },
  "sciencecareergeneral.neocities.org": {
   "ad_domains": 0,
@@ -217169,8 +217347,8 @@
   "ad_domains": 4,
   "ad_requests": 6,
   "ad_slots": 0,
-  "ad_weight_pct": 36.7,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 36.5,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -217181,7 +217359,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 985,
+  "page_kb": 1009,
   "pages": [
    "Artificial-Intelligence"
   ],
@@ -221179,8 +221357,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 71.7,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 72.1,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -221188,7 +221366,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 233,
+  "page_kb": 237,
   "pages": [
    "Adblock"
   ],
@@ -223976,13 +224154,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 396,
+  "page_kb": 276,
   "pages": [
    "Adblock"
   ],
@@ -223992,7 +224170,7 @@
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Home - sing-box",
+  "title": "Home \u00b7 sing-box",
   "topics": [
    "Adblocking"
   ],
@@ -226526,29 +226704,24 @@
   "verdict": "Effectively ad-free"
  },
  "soaratlas.com": {
-  "ad_domains": 4,
-  "ad_requests": 6,
+  "ad_domains": 0,
+  "ad_requests": 0,
   "ad_slots": 0,
-  "ad_weight_pct": 29.3,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
-  "grade": "C",
-  "networks": [
-   "ad.doubleclick.net",
-   "googleads.g.doubleclick.net",
-   "stats.g.doubleclick.net",
-   "www.googletagmanager.com"
-  ],
+  "grade": "A+",
+  "networks": [],
   "ok": true,
-  "page_kb": 1674,
+  "page_kb": 1156,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 59.9,
+  "score": 97.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -226557,9 +226730,9 @@
    "Everything Else",
    "Learning"
   ],
-  "trackers": 9,
+  "trackers": 5,
   "url": "https://soaratlas.com/",
-  "verdict": "Moderate advertising"
+  "verdict": "Effectively ad-free"
  },
  "soarxiv.org": {
   "ad_domains": 0,
@@ -226720,7 +226893,7 @@
   "ad_requests": 2,
   "ad_slots": 0,
   "ad_weight_pct": 5.4,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -226729,7 +226902,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3049,
+  "page_kb": 3088,
   "pages": [
    "Educational"
   ],
@@ -226995,7 +227168,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -230341,48 +230514,40 @@
   "verdict": "Effectively ad-free"
  },
  "spectrum.ieee.org": {
-  "ad_domains": 26,
-  "ad_requests": 74,
-  "ad_slots": 12,
-  "ad_weight_pct": 21.7,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_domains": 4,
+  "ad_requests": 9,
+  "ad_slots": 9,
+  "ad_weight_pct": 10.7,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
-  "grade": "F",
+  "grade": "E",
   "networks": [
-   "856d645594d03db0ea730b3cde7bb70e.safeframe.googlesyndication.com",
-   "ad.doubleclick.net",
-   "ads.pubmatic.com",
-   "bcp.crwdcntrl.net",
-   "btlr.sharethrough.com",
-   "cm.g.doubleclick.net",
    "dpm.demdex.net",
-   "esp.rtbhouse.com",
-   "fastlane.rubiconproject.com",
-   "google-bidout-d.openx.net",
-   "googleads.g.doubleclick.net",
-   "gum.criteo.com"
+   "match.adsrvr.org",
+   "pagead2.googlesyndication.com",
+   "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 6630,
+  "page_kb": 5018,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 0.0,
+  "score": 38.1,
   "starred": 0,
   "status": "online",
-  "sticky_ads": 1,
+  "sticky_ads": 0,
   "title": "IEEE Spectrum - The world's leading engineering magazine",
   "topics": [
    "Everything Else",
    "Science & Maths"
   ],
-  "trackers": 6,
+  "trackers": 2,
   "url": "https://spectrum.ieee.org/",
-  "verdict": "Ad-saturated / hostile"
+  "verdict": "Very heavy advertising"
  },
  "spectrumcomputing.co.uk": {
   "ad_domains": 0,
@@ -233880,13 +234045,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 16471,
+  "page_kb": 19552,
   "pages": [
    "Adblock",
    "Linux"
@@ -234774,8 +234939,8 @@
   "ad_domains": 3,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 7.1,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 1.7,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -234785,14 +234950,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2718,
+  "page_kb": 11518,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 82.5,
+  "score": 84.7,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -234801,7 +234966,7 @@
    "Everything Else",
    "Learning"
   ],
-  "trackers": 1,
+  "trackers": 2,
   "url": "https://stolendrone.info/",
   "verdict": "Light advertising"
  },
@@ -239391,13 +239556,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 182,
+  "page_kb": 183,
   "pages": [
    "Adblock",
    "Misc",
@@ -255798,7 +255963,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -262194,13 +262359,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 736,
+  "page_kb": 633,
   "pages": [
    "Educational",
    "Misc"
@@ -263191,7 +263356,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -273268,7 +273433,7 @@
   "ad_requests": 3,
   "ad_slots": 0,
   "ad_weight_pct": 2.1,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -273277,7 +273442,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 14975,
+  "page_kb": 14980,
   "pages": [
    "Educational",
    "Misc"
@@ -286173,13 +286338,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 7137,
+  "page_kb": 7484,
   "pages": [
    "Educational",
    "Misc"
@@ -287756,6 +287921,35 @@
   "url": "https://www.animezone.pl/",
   "verdict": "Effectively ad-free"
  },
+ "www.aniraku.tech": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 4419,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Aniraku \u2014 Free Anime Streaming | Watch Sub & Dub Online",
+  "topics": [
+   "Anime & Specialty"
+  ],
+  "trackers": 0,
+  "url": "https://www.aniraku.tech/",
+  "verdict": "Effectively ad-free"
+ },
  "www.anirena.com": {
   "ad_domains": 1,
   "ad_requests": 1,
@@ -289289,8 +289483,8 @@
   "ad_domains": 5,
   "ad_requests": 14,
   "ad_slots": 3,
-  "ad_weight_pct": 21.2,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 20.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "E",
@@ -289302,13 +289496,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4606,
+  "page_kb": 5015,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 36.4,
+  "score": 36.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -289316,7 +289510,7 @@
   "topics": [
    "Learning"
   ],
-  "trackers": 4,
+  "trackers": 6,
   "url": "https://www.arrl.org/",
   "verdict": "Very heavy advertising"
  },
@@ -289384,21 +289578,22 @@
  "www.arte.tv": {
   "ad_domains": 0,
   "ad_requests": 0,
-  "ad_slots": 93,
+  "ad_slots": 103,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
   "networks": [],
   "ok": true,
-  "page_kb": 2610,
+  "page_kb": 5779,
   "pages": [
    "Educational",
+   "Music",
    "Streaming"
   ],
   "popups": 0,
-  "refs": 4,
+  "refs": 6,
   "score": 70.0,
   "starred": 0,
   "status": "online",
@@ -289406,7 +289601,8 @@
   "title": "ARTE, the European culture TV channel, free and on demand",
   "topics": [
    "Learning",
-   "Movies & TV"
+   "Movies & TV",
+   "Music Streaming"
   ],
   "trackers": 0,
   "url": "https://www.arte.tv/",
@@ -289844,36 +290040,33 @@
   "verdict": "Effectively ad-free"
  },
  "www.astronautix.com": {
-  "ad_domains": 2,
-  "ad_requests": 2,
+  "ad_domains": 0,
+  "ad_requests": 0,
   "ad_slots": 0,
-  "ad_weight_pct": 5.1,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
-  "error": "",
-  "fails": 0,
-  "grade": "A",
-  "networks": [
-   "pagead2.googlesyndication.com",
-   "www.googletagmanager.com"
-  ],
-  "ok": true,
-  "page_kb": 3676,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
+  "error": "blocked: bot challenge page",
+  "fails": 1,
+  "grade": "A+",
+  "networks": [],
+  "ok": false,
+  "page_kb": 3,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 88.0,
+  "score": 100.0,
   "starred": 0,
-  "status": "online",
+  "status": "blocked",
   "sticky_ads": 0,
-  "title": "Encyclopedia Astronautica - The full story of spaceflight",
+  "title": "Attention Required! | Cloudflare",
   "topics": [
    "Learning"
   ],
-  "trackers": 1,
+  "trackers": 0,
   "url": "http://www.astronautix.com/",
-  "verdict": "Very clean"
+  "verdict": "Effectively ad-free"
  },
  "www.astrumargenteum.org": {
   "ad_domains": 1,
@@ -290042,13 +290235,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1348,
+  "page_kb": 1375,
   "pages": [
    "Adblock",
    "Misc"
@@ -292543,20 +292736,20 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 127,
+  "page_kb": 154,
   "pages": [
    "Artificial-Intelligence",
    "Educational"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 97.0,
+  "score": 97.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -292565,7 +292758,7 @@
    "AI Tools",
    "Learning"
   ],
-  "trackers": 6,
+  "trackers": 5,
   "url": "https://www.bibcit.com/en/massivemark",
   "verdict": "Effectively ad-free"
  },
@@ -294424,30 +294617,30 @@
   "verdict": "Effectively ad-free"
  },
  "www.braceletbook.com": {
-  "ad_domains": 80,
-  "ad_requests": 373,
-  "ad_slots": 6,
-  "ad_weight_pct": 48.8,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_domains": 91,
+  "ad_requests": 317,
+  "ad_slots": 7,
+  "ad_weight_pct": 55.6,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "a6295.casalemedia.com",
+   "aax-eu.amazon-adsystem.com",
    "acdn.adnxs.com",
    "ad.doubleclick.net",
    "ads.pubmatic.com",
    "ads.yieldmo.com",
    "ap.lijit.com",
-   "api.id5-sync.com",
    "apps.smartadserver.com",
    "b1sync.outbrain.com",
    "bcp.crwdcntrl.net",
-   "bid.g.doubleclick.net",
-   "c.amazon-adsystem.com"
+   "c.amazon-adsystem.com",
+   "c1.adform.net",
+   "cdn.flashtalking.com"
   ],
   "ok": true,
-  "page_kb": 3449,
+  "page_kb": 2319,
   "pages": [
    "Educational",
    "Misc"
@@ -294463,7 +294656,7 @@
    "Everything Else",
    "Learning"
   ],
-  "trackers": 4,
+  "trackers": 3,
   "url": "https://www.braceletbook.com/",
   "verdict": "Ad-saturated / hostile"
  },
@@ -301216,37 +301409,32 @@
   "verdict": "Ad-saturated / hostile"
  },
  "www.coolmathgames.com": {
-  "ad_domains": 51,
-  "ad_requests": 108,
-  "ad_slots": 4,
-  "ad_weight_pct": 41.9,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_domains": 7,
+  "ad_requests": 13,
+  "ad_slots": 0,
+  "ad_weight_pct": 35.7,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
-  "grade": "F",
+  "grade": "E",
   "networks": [
-   "5a15db8082e5a7e2112b43df099e6954.safeframe.googlesyndication.com",
    "ad.doubleclick.net",
-   "ads.pubmatic.com",
-   "api.id5-sync.com",
-   "b1sync.outbrain.com",
-   "bcp.crwdcntrl.net",
-   "be.durationmedia.net",
    "c.amazon-adsystem.com",
-   "c1.adform.net",
-   "cdn.id5-sync.com",
-   "cm.g.doubleclick.net",
-   "config.aps.amazon-adsystem.com"
+   "securepubads.g.doubleclick.net",
+   "static.criteo.net",
+   "stats.g.doubleclick.net",
+   "tags.crwdcntrl.net",
+   "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1599,
+  "page_kb": 1802,
   "pages": [
    "Educational",
    "Gaming"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 8.5,
+  "score": 43.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -301257,7 +301445,7 @@
   ],
   "trackers": 3,
   "url": "https://www.coolmathgames.com/",
-  "verdict": "Ad-saturated / hostile"
+  "verdict": "Very heavy advertising"
  },
  "www.copetti.org": {
   "ad_domains": 0,
@@ -301863,8 +302051,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 20.9,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 21.2,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -301872,14 +302060,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 782,
+  "page_kb": 785,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 83.5,
+  "score": 83.4,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -304337,28 +304525,28 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1153,
+  "page_kb": 200,
   "pages": [
    "Artificial-Intelligence"
   ],
   "popups": 0,
-  "refs": 6,
+  "refs": 2,
   "score": 100.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "DesignArena",
+  "title": "AI Model Leaderboard | Rankings by Task | Intelligence",
   "topics": [
    "AI Tools"
   ],
   "trackers": 0,
-  "url": "https://www.designarena.ai/",
+  "url": "https://www.designarena.ai/leaderboard/",
   "verdict": "Effectively ad-free"
  },
  "www.designeng.tools": {
@@ -306196,6 +306384,35 @@
   ],
   "trackers": 0,
   "url": "https://www.dongmanmanhua.cn/",
+  "verdict": "Effectively ad-free"
+ },
+ "www.donkey.to": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 5638,
+  "pages": [
+   "Streaming"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Donkey \u2013 Watch Free Movies & TV Shows Online",
+  "topics": [
+   "Movies & TV"
+  ],
+  "trackers": 0,
+  "url": "https://www.donkey.to/",
   "verdict": "Effectively ad-free"
  },
  "www.donotcall.gov": {
@@ -308225,27 +308442,27 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
-  "error": "",
-  "fails": 0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
+  "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+  "fails": 1,
   "grade": "A+",
   "networks": [],
-  "ok": true,
-  "page_kb": 105,
+  "ok": false,
+  "page_kb": 0,
   "pages": [
    "Artificial-Intelligence"
   ],
   "popups": 0,
-  "refs": 4,
-  "score": 99.5,
+  "refs": 2,
+  "score": 100.0,
   "starred": 0,
-  "status": "online",
+  "status": "error",
   "sticky_ads": 0,
-  "title": "Ecosia - AI Chat",
+  "title": "\u2060Ecosia AI",
   "topics": [
    "AI Tools"
   ],
-  "trackers": 1,
+  "trackers": 0,
   "url": "https://www.ecosia.org/ai-chat",
   "verdict": "Effectively ad-free"
  },
@@ -308628,13 +308845,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 63796,
+  "page_kb": 50866,
   "pages": [
    "Artificial-Intelligence",
    "Educational",
@@ -310784,13 +311001,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 53600,
+  "page_kb": 53601,
   "pages": [
    "Educational",
    "Misc"
@@ -311991,8 +312208,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 1.9,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 2.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -312000,7 +312217,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 15065,
+  "page_kb": 14899,
   "pages": [
    "Educational",
    "Gaming"
@@ -312008,7 +312225,7 @@
   "popups": 0,
   "refs": 4,
   "score": 92.0,
-  "starred": 0,
+  "starred": 2,
   "status": "online",
   "sticky_ads": 0,
   "title": "Home Page",
@@ -314556,13 +314773,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 242,
+  "page_kb": 218,
   "pages": [
    "Educational",
    "Gaming"
@@ -320078,7 +320295,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -323370,37 +323587,37 @@
   "verdict": "Very clean"
  },
  "www.historicaerials.com": {
-  "ad_domains": 35,
-  "ad_requests": 118,
+  "ad_domains": 49,
+  "ad_requests": 154,
   "ad_slots": 4,
-  "ad_weight_pct": 34.2,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 26.9,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "4bf5b1010ab5cc54d6d99298578a0e95.safeframe.googlesyndication.com",
-   "bcp.crwdcntrl.net",
-   "c.amazon-adsystem.com",
+   "383da380fc7c19d00c5621f82c72008b.safeframe.googlesyndication.com",
+   "ap.lijit.com",
+   "c1.adform.net",
    "cdn.id5-sync.com",
+   "ce.lijit.com",
    "cm.g.doubleclick.net",
-   "config.aps.amazon-adsystem.com",
+   "cms.quantserve.com",
+   "cs.media.net",
    "d.adroll.com",
-   "dpm.demdex.net",
+   "dis.criteo.com",
    "dsum-sec.casalemedia.com",
-   "eb2.3lift.com",
-   "googleads.g.doubleclick.net",
-   "gum.criteo.com"
+   "eb2.3lift.com"
   ],
   "ok": true,
-  "page_kb": 3911,
+  "page_kb": 3607,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 7.0,
+  "score": 8.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -323590,40 +323807,40 @@
   "verdict": "Effectively ad-free"
  },
  "www.hmdb.org": {
-  "ad_domains": 70,
-  "ad_requests": 378,
-  "ad_slots": 4,
-  "ad_weight_pct": 73.6,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_domains": 52,
+  "ad_requests": 280,
+  "ad_slots": 3,
+  "ad_weight_pct": 83.6,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "3a986508979258ec74e8fdd7b0ff2f7a.safeframe.googlesyndication.com",
-   "aax-eu.amazon-adsystem.com",
-   "acdn.adnxs.com",
+   "97e989dfa183d850243f1b2429ef8e45.safeframe.googlesyndication.com",
+   "aa.agkn.com",
    "ad.doubleclick.net",
-   "ade.googlesyndication.com",
    "ads.pubmatic.com",
    "ap.lijit.com",
-   "api.id5-sync.com",
-   "apps.smartadserver.com",
-   "b1sync.outbrain.com",
+   "bcp.crwdcntrl.net",
    "c1.adform.net",
-   "cdn.id5-sync.com"
+   "cdn.id5-sync.com",
+   "cm.adform.net",
+   "cm.g.doubleclick.net",
+   "contextual.media.net",
+   "dt.adsafeprotected.com"
   ],
   "ok": true,
-  "page_kb": 2788,
+  "page_kb": 4295,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 4.0,
+  "score": 14.0,
   "starred": 0,
   "status": "online",
-  "sticky_ads": 1,
+  "sticky_ads": 0,
   "title": "The Historical Marker Database",
   "topics": [
    "Everything Else",
@@ -334188,8 +334405,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 1.8,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 1.7,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -334197,14 +334414,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 9561,
+  "page_kb": 10310,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 91.6,
+  "score": 91.7,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -339192,7 +339409,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -345862,10 +346079,10 @@
  },
  "www.ocearch.org": {
   "ad_domains": 3,
-  "ad_requests": 8,
+  "ad_requests": 7,
   "ad_slots": 0,
   "ad_weight_pct": 1.1,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -345875,14 +346092,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 15763,
+  "page_kb": 15896,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 78.0,
+  "score": 79.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -347141,37 +347358,37 @@
   "verdict": "Effectively ad-free"
  },
  "www.openculture.com": {
-  "ad_domains": 103,
-  "ad_requests": 810,
-  "ad_slots": 11,
-  "ad_weight_pct": 51.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_domains": 111,
+  "ad_requests": 1141,
+  "ad_slots": 9,
+  "ad_weight_pct": 18.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "10a8d6ccb1608127442db414171ad8bf.safeframe.googlesyndication.com",
+   "051a26c101fe965ce866ff79972039d6.safeframe.googlesyndication.com",
    "a.teads.tv",
-   "a2.adform.net",
    "aa.agkn.com",
    "aax-eu.amazon-adsystem.com",
    "aax.amazon-adsystem.com",
-   "acdn.adnxs.com",
    "ad.doubleclick.net",
-   "ade.googlesyndication.com",
    "ads.pubmatic.com",
    "ads.yieldmo.com",
-   "ap.lijit.com"
+   "ap.lijit.com",
+   "api.id5-sync.com",
+   "b1sync.outbrain.com",
+   "bb.lijit.com"
   ],
   "ok": true,
-  "page_kb": 25117,
+  "page_kb": 18146,
   "pages": [
    "Educational",
    "Streaming"
   ],
   "popups": 0,
   "refs": 5,
-  "score": 0.0,
+  "score": 4.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -347963,8 +348180,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 6.5,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 6.7,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -347972,14 +348189,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4449,
+  "page_kb": 4397,
   "pages": [
    "Educational",
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 87.8,
+  "score": 88.7,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -347988,7 +348205,7 @@
    "Everything Else",
    "Learning"
   ],
-  "trackers": 6,
+  "trackers": 4,
   "url": "https://www.opportunityatlas.org/",
   "verdict": "Very clean"
  },
@@ -349871,13 +350088,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
-  "error": "",
-  "fails": 0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
+  "error": "blocked: bot challenge page",
+  "fails": 1,
   "grade": "A+",
   "networks": [],
-  "ok": true,
-  "page_kb": 2474,
+  "ok": false,
+  "page_kb": 0,
   "pages": [
    "Artificial-Intelligence"
   ],
@@ -349885,9 +350102,9 @@
   "refs": 2,
   "score": 100.0,
   "starred": 0,
-  "status": "online",
+  "status": "blocked",
   "sticky_ads": 0,
-  "title": "Perplexity",
+  "title": "Just a moment...",
   "topics": [
    "AI Tools"
   ],
@@ -358700,13 +358917,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 660,
+  "page_kb": 3902,
   "pages": [
    "Educational",
    "Reading"
@@ -372034,8 +372251,8 @@
   "ad_domains": 2,
   "ad_requests": 5,
   "ad_slots": 0,
-  "ad_weight_pct": 1.9,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 2.1,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -372044,7 +372261,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 32496,
+  "page_kb": 32746,
   "pages": [
    "Educational",
    "Misc"
@@ -378278,8 +378495,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 10.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_weight_pct": 8.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -378287,14 +378504,14 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1765,
+  "page_kb": 2258,
   "pages": [
    "Artificial-Intelligence"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 90.0,
-  "starred": 0,
+  "score": 91.0,
+  "starred": 2,
   "status": "online",
   "sticky_ads": 0,
   "title": "AI Benchmarks for Real-World Tasks | Vals AI",
@@ -382290,7 +382507,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -382298,7 +382515,7 @@
    "quantserve.com"
   ],
   "ok": true,
-  "page_kb": 87,
+  "page_kb": 102,
   "pages": [
    "Educational"
   ],
@@ -387327,6 +387544,35 @@
   "url": "https://xranks.com/",
   "verdict": "Effectively ad-free"
  },
+ "xrnix.pages.dev": {
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "A+",
+  "networks": [],
+  "ok": true,
+  "page_kb": 126,
+  "pages": [
+   "Mobile"
+  ],
+  "popups": 0,
+  "refs": 2,
+  "score": 100.0,
+  "starred": 0,
+  "status": "online",
+  "sticky_ads": 0,
+  "title": "Kuroha \u2014 native manga reader for Android & desktop",
+  "topics": [
+   "Android Apps"
+  ],
+  "trackers": 0,
+  "url": "https://xrnix.pages.dev/",
+  "verdict": "Effectively ad-free"
+ },
  "xrysoi.pro": {
   "ad_domains": 0,
   "ad_requests": 0,
@@ -388949,40 +389195,27 @@
   "verdict": "Very clean"
  },
  "youraislopbores.me": {
-  "ad_domains": 41,
-  "ad_requests": 93,
-  "ad_slots": 1,
-  "ad_weight_pct": 44.1,
-  "checked_utc": "2026-11-17T09:47:43+00:00",
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-17T18:40:31+00:00",
   "error": "",
   "fails": 0,
-  "grade": "F",
-  "networks": [
-   "ads.pubmatic.com",
-   "ads.yieldmo.com",
-   "api.id5-sync.com",
-   "at.teads.tv",
-   "b1sync.outbrain.com",
-   "cdn.id5-sync.com",
-   "cm.g.doubleclick.net",
-   "cms.quantserve.com",
-   "cs.media.net",
-   "d9.flashtalking.com",
-   "dis.criteo.com",
-   "dpm.demdex.net"
-  ],
+  "grade": "A+",
+  "networks": [],
   "ok": true,
-  "page_kb": 657,
+  "page_kb": 163,
   "pages": [
    "Artificial-Intelligence",
    "Misc"
   ],
   "popups": 0,
   "refs": 4,
-  "score": 20.0,
+  "score": 100.0,
   "starred": 0,
   "status": "online",
-  "sticky_ads": 1,
+  "sticky_ads": 0,
   "title": "your ai slop bores me",
   "topics": [
    "AI Tools",
@@ -388990,7 +389223,7 @@
   ],
   "trackers": 0,
   "url": "https://youraislopbores.me/",
-  "verdict": "Ad-saturated / hostile"
+  "verdict": "Effectively ad-free"
  },
  "yourbias.is": {
   "ad_domains": 1,
