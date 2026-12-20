@@ -54300,33 +54300,35 @@
   "verdict": "Effectively ad-free"
  },
  "coweggs.itch.io": {
-  "ad_domains": 0,
-  "ad_requests": 0,
+  "ad_domains": 1,
+  "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 0.0,
-  "checked_utc": "2026-12-13T05:26:04+00:00",
-  "error": "blocked: bot challenge page",
-  "fails": 1,
-  "grade": "A+",
-  "networks": [],
-  "ok": false,
-  "page_kb": 0,
+  "ad_weight_pct": 36.9,
+  "checked_utc": "2026-12-20T07:05:45+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "B",
+  "networks": [
+   "www.googletagmanager.com"
+  ],
+  "ok": true,
+  "page_kb": 454,
   "pages": [
    "Gaming"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 100.0,
+  "score": 80.0,
   "starred": 2,
-  "status": "blocked",
+  "status": "online",
   "sticky_ads": 0,
-  "title": "429 Too Many Requests",
+  "title": "Slope Plus by coweggs",
   "topics": [
    "Browser Games"
   ],
-  "trackers": 0,
+  "trackers": 1,
   "url": "https://coweggs.itch.io/slope-plus",
-  "verdict": "Effectively ad-free"
+  "verdict": "Light advertising"
  },
  "cozy.talk": {
   "ad_domains": 0,
@@ -202245,33 +202247,40 @@
   "verdict": "Very clean"
  },
  "radiopaedia.org": {
-  "ad_domains": 0,
-  "ad_requests": 0,
-  "ad_slots": 0,
-  "ad_weight_pct": 0.0,
-  "checked_utc": "2026-12-13T05:26:04+00:00",
-  "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation.",
-  "fails": 1,
-  "grade": "A+",
-  "networks": [],
-  "ok": false,
-  "page_kb": 422,
+  "ad_domains": 6,
+  "ad_requests": 11,
+  "ad_slots": 1,
+  "ad_weight_pct": 14.6,
+  "checked_utc": "2026-12-20T07:05:45+00:00",
+  "error": "",
+  "fails": 0,
+  "grade": "D",
+  "networks": [
+   "dmp.adform.net",
+   "image8.pubmatic.com",
+   "pixel.quantserve.com",
+   "pool.grid-data.bidswitch.net",
+   "secure.adnxs.com",
+   "securepubads.g.doubleclick.net"
+  ],
+  "ok": true,
+  "page_kb": 2042,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 100.0,
+  "score": 53.2,
   "starred": 2,
-  "status": "error",
+  "status": "online",
   "sticky_ads": 0,
-  "title": "Radiopaedia",
+  "title": "Radiopaedia.org, the peer-reviewed collaborative radiology resource",
   "topics": [
    "Science & Maths"
   ],
   "trackers": 0,
   "url": "https://radiopaedia.org/",
-  "verdict": "Effectively ad-free"
+  "verdict": "Heavy advertising"
  },
  "radioparadise.com": {
   "ad_domains": 0,
@@ -232411,9 +232420,9 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-12-13T05:26:04+00:00",
-  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://spreadthesign.com/\", waiting until \"domcontent",
-  "fails": 1,
+  "checked_utc": "2026-12-20T07:05:45+00:00",
+  "error": "blocked: bot challenge page",
+  "fails": 2,
   "grade": "A+",
   "networks": [],
   "ok": false,
@@ -232425,7 +232434,7 @@
   "refs": 2,
   "score": 100.0,
   "starred": 2,
-  "status": "error",
+  "status": "blocked",
   "sticky_ads": 0,
   "title": "SpreadTheSign",
   "topics": [
@@ -242749,13 +242758,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-12-13T05:26:04+00:00",
+  "checked_utc": "2026-12-20T07:05:45+00:00",
   "error": "blocked: bot challenge page",
-  "fails": 1,
+  "fails": 2,
   "grade": "A+",
   "networks": [],
   "ok": false,
-  "page_kb": 0,
+  "page_kb": 2,
   "pages": [
    "Reading",
    "Streaming"
@@ -357479,13 +357488,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-12-13T05:26:04+00:00",
-  "error": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.realsasl.com/\nCall log:\n  - navigating to \"https://www.realsasl.",
-  "fails": 1,
+  "checked_utc": "2026-12-20T07:05:45+00:00",
+  "error": "",
+  "fails": 0,
   "grade": "A+",
   "networks": [],
-  "ok": false,
-  "page_kb": 0,
+  "ok": true,
+  "page_kb": 67,
   "pages": [
    "Educational"
   ],
@@ -357493,9 +357502,9 @@
   "refs": 2,
   "score": 100.0,
   "starred": 0,
-  "status": "error",
+  "status": "online",
   "sticky_ads": 0,
-  "title": "\u2060RealSASL",
+  "title": "Robot Challenge Screen",
   "topics": [
    "Courses"
   ],
