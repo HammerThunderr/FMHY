@@ -1074,24 +1074,24 @@
  },
  "1940s.nyc": {
   "ad_domains": 1,
-  "ad_requests": 3,
+  "ad_requests": 2,
   "ad_slots": 0,
   "ad_weight_pct": 10.1,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
-  "grade": "B",
+  "grade": "A",
   "networks": [
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2895,
+  "page_kb": 2924,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 83.5,
+  "score": 85.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -1101,7 +1101,7 @@
   ],
   "trackers": 8,
   "url": "https://1940s.nyc/",
-  "verdict": "Light advertising"
+  "verdict": "Very clean"
  },
  "1ani.me": {
   "ad_domains": 0,
@@ -9884,19 +9884,19 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 98,
+  "page_kb": 96,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 98.5,
+  "score": 99.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -9904,7 +9904,7 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 3,
+  "trackers": 1,
   "url": "https://alltop.com/",
   "verdict": "Effectively ad-free"
  },
@@ -14402,8 +14402,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 1.8,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 1.9,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -14411,13 +14411,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 10126,
+  "page_kb": 9390,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 94.1,
+  "score": 94.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -18102,8 +18102,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 64.9,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 65.1,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -18111,7 +18111,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 272,
+  "page_kb": 275,
   "pages": [
    "Misc"
   ],
@@ -19033,13 +19033,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 57760,
+  "page_kb": 22889,
   "pages": [
    "Misc"
   ],
@@ -21161,28 +21161,26 @@
   "verdict": "Very clean"
  },
  "aqicn.org": {
-  "ad_domains": 4,
-  "ad_requests": 33,
-  "ad_slots": 4,
-  "ad_weight_pct": 51.3,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_domains": 2,
+  "ad_requests": 29,
+  "ad_slots": 6,
+  "ad_weight_pct": 39.4,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
    "googleads.g.doubleclick.net",
-   "pagead2.googlesyndication.com",
-   "tpc.googlesyndication.com",
-   "www.googletagmanager.com"
+   "pagead2.googlesyndication.com"
   ],
   "ok": true,
-  "page_kb": 1717,
+  "page_kb": 1211,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 20.5,
+  "score": 19.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -21190,7 +21188,7 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 5,
+  "trackers": 0,
   "url": "https://aqicn.org/map/world",
   "verdict": "Ad-saturated / hostile"
  },
@@ -22878,46 +22876,36 @@
   "verdict": "Effectively ad-free"
  },
  "artdaily.com": {
-  "ad_domains": 13,
-  "ad_requests": 27,
-  "ad_slots": 1,
-  "ad_weight_pct": 13.5,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_domains": 2,
+  "ad_requests": 2,
+  "ad_slots": 10,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
-  "grade": "E",
+  "grade": "C",
   "networks": [
-   "cdn.id5-sync.com",
-   "eb2.3lift.com",
    "googleads.g.doubleclick.net",
-   "id5-sync.com",
-   "image6.pubmatic.com",
-   "jsc.adskeeper.com",
-   "lb.eu-1-id5-sync.com",
-   "lbs.eu-1-id5-sync.com",
-   "pagead2.googlesyndication.com",
-   "partner.googleadservices.com",
-   "static.doubleclick.net",
-   "stats.g.doubleclick.net"
+   "static.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 5552,
+  "page_kb": 8400,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 31.2,
+  "score": 61.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Artdaily - The First Art Newspaper on the Net",
+  "title": "ArtDaily \u2014 Original Newspaper Design Preview",
   "topics": [
    "Everything Else"
   ],
-  "trackers": 4,
+  "trackers": 0,
   "url": "https://artdaily.com",
-  "verdict": "Very heavy advertising"
+  "verdict": "Moderate advertising"
  },
  "artemistimeline.com": {
   "ad_domains": 0,
@@ -24953,8 +24941,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 7.1,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 7.2,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -24962,13 +24950,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2394,
+  "page_kb": 2397,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 91.0,
+  "score": 90.9,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -48457,8 +48445,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 34.1,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 36.1,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -48466,7 +48454,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 518,
+  "page_kb": 495,
   "pages": [
    "Misc"
   ],
@@ -48730,15 +48718,18 @@
   "verdict": "Light advertising"
  },
  "climate-data.org": {
-  "ad_domains": 81,
-  "ad_requests": 298,
-  "ad_slots": 4,
-  "ad_weight_pct": 34.4,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_domains": 86,
+  "ad_requests": 731,
+  "ad_slots": 1,
+  "ad_weight_pct": 54.9,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
+   "aa.agkn.com",
+   "aax-eu.amazon-adsystem.com",
+   "acdn.adnxs.com",
    "ads.pubmatic.com",
    "ads.yieldmo.com",
    "adx.adform.net",
@@ -48747,19 +48738,16 @@
    "bcp.crwdcntrl.net",
    "btlr.sharethrough.com",
    "c.amazon-adsystem.com",
-   "c1.adform.net",
-   "c21lg-d.media.net",
-   "cdn.id5-sync.com",
-   "ce.lijit.com"
+   "c1.adform.net"
   ],
   "ok": true,
-  "page_kb": 2531,
+  "page_kb": 1386,
   "pages": [
    "Educational"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 10.0,
+  "score": 25.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -51031,27 +51019,36 @@
   "verdict": "Effectively ad-free"
  },
  "comicbookmovie.com": {
-  "ad_domains": 3,
-  "ad_requests": 3,
+  "ad_domains": 13,
+  "ad_requests": 16,
   "ad_slots": 0,
-  "ad_weight_pct": 18.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 24.7,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
-  "grade": "B",
+  "grade": "E",
   "networks": [
-   "securepubads.g.doubleclick.net",
-   "stats.g.doubleclick.net",
-   "www.googletagmanager.com"
+   "ad.doubleclick.net",
+   "ce.lijit.com",
+   "cm.g.doubleclick.net",
+   "googleads.g.doubleclick.net",
+   "ib.adnxs.com",
+   "image2.pubmatic.com",
+   "pagead2.googlesyndication.com",
+   "pixel.quantserve.com",
+   "pixel.rubiconproject.com",
+   "rules.quantcount.com",
+   "secure.quantserve.com",
+   "securepubads.g.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 1219,
+  "page_kb": 1536,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 77.0,
+  "score": 38.6,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -51059,9 +51056,9 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 1,
+  "trackers": 0,
   "url": "https://comicbookmovie.com/",
-  "verdict": "Light advertising"
+  "verdict": "Very heavy advertising"
  },
  "comicbookplus.com": {
   "ad_domains": 0,
@@ -54227,8 +54224,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 10.7,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 10.8,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -54236,13 +54233,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1680,
+  "page_kb": 1682,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 89.7,
+  "score": 89.6,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -55245,28 +55242,34 @@
   "verdict": "Effectively ad-free"
  },
  "cronobook.com": {
-  "ad_domains": 4,
-  "ad_requests": 13,
+  "ad_domains": 10,
+  "ad_requests": 32,
   "ad_slots": 1,
-  "ad_weight_pct": 22.4,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 22.9,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
-  "grade": "D",
+  "grade": "F",
   "networks": [
+   "b1sync.outbrain.com",
+   "bcp.crwdcntrl.net",
+   "cm.g.doubleclick.net",
+   "dsp.adkernel.com",
    "googleads.g.doubleclick.net",
+   "match.adsrvr.org",
    "pagead2.googlesyndication.com",
    "stats.g.doubleclick.net",
+   "tpc.googlesyndication.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2256,
+  "page_kb": 2474,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 51.3,
+  "score": 27.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -55274,9 +55277,9 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 2,
+  "trackers": 3,
   "url": "https://cronobook.com/",
-  "verdict": "Heavy advertising"
+  "verdict": "Ad-saturated / hostile"
  },
  "cronometer.com": {
   "ad_domains": 0,
@@ -57400,8 +57403,8 @@
   "ad_domains": 3,
   "ad_requests": 13,
   "ad_slots": 1,
-  "ad_weight_pct": 40.7,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 41.7,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "D",
@@ -57411,7 +57414,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1836,
+  "page_kb": 1865,
   "pages": [
    "Misc"
   ],
@@ -58142,36 +58145,36 @@
   "verdict": "Moderate advertising"
  },
  "dailynous.com": {
-  "ad_domains": 41,
-  "ad_requests": 104,
+  "ad_domains": 67,
+  "ad_requests": 184,
   "ad_slots": 3,
-  "ad_weight_pct": 25.5,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 19.0,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
    "a.teads.tv",
+   "a392683cacb9c1cfcf2308d08aeb85bc.safeframe.googlesyndication.com",
+   "ad.adsrvr.org",
+   "ad.doubleclick.net",
    "ads.yieldmo.com",
+   "b1sync.outbrain.com",
+   "c1.adform.net",
+   "cdn.doubleverify.com",
    "cdn.id5-sync.com",
    "cm.g.doubleclick.net",
    "cms.quantserve.com",
-   "cs.media.net",
-   "d.adroll.com",
-   "d29b45283da06ff0e56476d43c7cc053.safeframe.googlesyndication.com",
-   "direct.adsrvr.org",
-   "dsum-sec.casalemedia.com",
-   "fastlane.rubiconproject.com",
-   "g2.gumgum.com"
+   "csync-global.smartadserver.com"
   ],
   "ok": true,
-  "page_kb": 2901,
+  "page_kb": 4024,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 11.8,
+  "score": 15.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 1,
@@ -64738,8 +64741,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 6.6,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 6.7,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -64747,7 +64750,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2489,
+  "page_kb": 2495,
   "pages": [
    "Misc"
   ],
@@ -71389,11 +71392,11 @@
   "verdict": "Ad-saturated / hostile"
  },
  "drmikecrowe.github.io": {
-  "ad_domains": 10,
-  "ad_requests": 13,
+  "ad_domains": 8,
+  "ad_requests": 11,
   "ad_slots": 0,
-  "ad_weight_pct": 0.1,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "D",
@@ -71401,22 +71404,20 @@
    "ads.scorecardresearch.com",
    "api.viglink.com",
    "cdn.viglink.com",
-   "cm.g.doubleclick.net",
    "dpm.demdex.net",
    "gum.criteo.com",
    "ib.adnxs.com",
-   "match.adsrvr.org",
    "s.amazon-adsystem.com",
    "sync-tm.everesttech.net"
   ],
   "ok": true,
-  "page_kb": 1110,
+  "page_kb": 1112,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 53.5,
+  "score": 57.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -71709,7 +71710,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -72903,8 +72904,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 5.7,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 5.8,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -72912,13 +72913,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2862,
+  "page_kb": 2868,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 91.7,
+  "score": 91.6,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -76404,13 +76405,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 701,
+  "page_kb": 669,
   "pages": [
    "Misc"
   ],
@@ -79029,7 +79030,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -84644,8 +84645,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 5.9,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 6.4,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -84653,13 +84654,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3037,
+  "page_kb": 2842,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 92.0,
+  "score": 91.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -84795,8 +84796,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 87.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 87.1,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -84804,7 +84805,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 339,
+  "page_kb": 343,
   "pages": [
    "Misc"
   ],
@@ -85078,8 +85079,8 @@
   "ad_domains": 1,
   "ad_requests": 5,
   "ad_slots": 0,
-  "ad_weight_pct": 17.1,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 18.1,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -85087,13 +85088,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4572,
+  "page_kb": 4347,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 80.0,
+  "score": 79.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -98035,19 +98036,19 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 319,
+  "page_kb": 343,
   "pages": [
    "Downloading"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 100.0,
+  "score": 96.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -98055,7 +98056,7 @@
   "topics": [
    "Downloads"
   ],
-  "trackers": 0,
+  "trackers": 7,
   "url": "https://get4all.org/",
   "verdict": "Effectively ad-free"
  },
@@ -101043,27 +101044,23 @@
   "verdict": "Very clean"
  },
  "globalfishingwatch.org": {
-  "ad_domains": 3,
-  "ad_requests": 8,
+  "ad_domains": 0,
+  "ad_requests": 0,
   "ad_slots": 0,
-  "ad_weight_pct": 31.8,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
-  "grade": "C",
-  "networks": [
-   "ad.doubleclick.net",
-   "stats.g.doubleclick.net",
-   "www.googletagmanager.com"
-  ],
+  "grade": "A+",
+  "networks": [],
   "ok": true,
-  "page_kb": 2360,
+  "page_kb": 1953,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 60.0,
+  "score": 99.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -101071,9 +101068,9 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 8,
+  "trackers": 2,
   "url": "https://globalfishingwatch.org/map",
-  "verdict": "Moderate advertising"
+  "verdict": "Effectively ad-free"
  },
  "globalnaturewatch.org": {
   "ad_domains": 2,
@@ -108944,20 +108941,20 @@
   "ad_requests": 0,
   "ad_slots": 1,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1368,
+  "page_kb": 1364,
   "pages": [
    "Adblock"
   ],
   "popups": 0,
   "refs": 2,
   "score": 95.0,
-  "starred": 0,
+  "starred": 2,
   "status": "online",
   "sticky_ads": 0,
   "title": "Helium Browser",
@@ -117276,7 +117273,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -127354,13 +127351,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 53584,
+  "page_kb": 53381,
   "pages": [
    "Misc"
   ],
@@ -133047,13 +133044,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 649,
+  "page_kb": 625,
   "pages": [
    "Artificial-Intelligence"
   ],
@@ -133503,13 +133500,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1086,
+  "page_kb": 1231,
   "pages": [
    "Misc"
   ],
@@ -138783,7 +138780,7 @@
   "ad_requests": 2,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -138792,7 +138789,7 @@
    "static.doubleclick.net"
   ],
   "ok": true,
-  "page_kb": 1122,
+  "page_kb": 1181,
   "pages": [
    "Misc"
   ],
@@ -142523,18 +142520,18 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1239,
+  "page_kb": 1233,
   "pages": [
    "Artificial-Intelligence"
   ],
   "popups": 0,
-  "refs": 4,
+  "refs": 6,
   "score": 100.0,
   "starred": 0,
   "status": "online",
@@ -144250,7 +144247,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 2.1,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -144258,7 +144255,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 8167,
+  "page_kb": 8169,
   "pages": [
    "Misc"
   ],
@@ -145948,13 +145945,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1755,
+  "page_kb": 1357,
   "pages": [
    "Misc"
   ],
@@ -149267,7 +149264,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -149283,7 +149280,7 @@
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Map Myths",
+  "title": "Map Myths - an interactive atlas of cartographic errors",
   "topics": [
    "Everything Else"
   ],
@@ -149656,7 +149653,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -149800,8 +149797,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 4.7,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 5.1,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -149809,13 +149806,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3476,
+  "page_kb": 3253,
   "pages": [
    "Gaming"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 91.7,
+  "score": 91.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -150325,13 +150322,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1977,
+  "page_kb": 2836,
   "pages": [
    "Misc"
   ],
@@ -151033,8 +151030,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 62.8,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 63.2,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -151042,7 +151039,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 467,
+  "page_kb": 472,
   "pages": [
    "Misc"
   ],
@@ -165399,10 +165396,10 @@
  },
  "native-land.ca": {
   "ad_domains": 1,
-  "ad_requests": 3,
+  "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 12.3,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 12.4,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -165410,13 +165407,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2408,
+  "page_kb": 2412,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 85.8,
+  "score": 87.3,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -167421,20 +167418,20 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 705,
+  "page_kb": 549,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
   "score": 100.0,
-  "starred": 0,
+  "starred": 2,
   "status": "online",
   "sticky_ads": 0,
   "title": "World | Kagi News",
@@ -167450,7 +167447,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -167657,8 +167654,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 63.3,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 63.5,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -167666,7 +167663,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 282,
+  "page_kb": 284,
   "pages": [
    "Misc"
   ],
@@ -168312,10 +168309,10 @@
  },
  "ngmdb.usgs.gov": {
   "ad_domains": 2,
-  "ad_requests": 8,
+  "ad_requests": 9,
   "ad_slots": 0,
-  "ad_weight_pct": 69.7,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 72.7,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -168324,13 +168321,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1611,
+  "page_kb": 1789,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 64.5,
+  "score": 63.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -178571,13 +178568,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1513,
+  "page_kb": 1448,
   "pages": [
    "Misc"
   ],
@@ -178838,8 +178835,8 @@
   "ad_domains": 2,
   "ad_requests": 4,
   "ad_slots": 0,
-  "ad_weight_pct": 37.3,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 37.6,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -178848,7 +178845,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1366,
+  "page_kb": 1369,
   "pages": [
    "Misc"
   ],
@@ -180852,7 +180849,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -180881,7 +180878,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -198375,7 +198372,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -205350,8 +205347,8 @@
   "ad_domains": 4,
   "ad_requests": 7,
   "ad_slots": 0,
-  "ad_weight_pct": 7.6,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 5.3,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -205362,21 +205359,21 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4151,
+  "page_kb": 6036,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 72.7,
+  "score": 72.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Read Something Wonderful - Common Knowledge and Aumann\u2019s Agreement Theorem",
+  "title": "Read Something Wonderful - How an 18th-Century Philosopher Helped Solve My Midlife Crisis",
   "topics": [
    "Everything Else"
   ],
-  "trackers": 2,
+  "trackers": 4,
   "url": "https://readsomethingwonderful.com/",
   "verdict": "Light advertising"
  },
@@ -205384,8 +205381,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 89.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 89.2,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -205393,7 +205390,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 185,
+  "page_kb": 187,
   "pages": [
    "Misc"
   ],
@@ -211176,13 +211173,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1806,
+  "page_kb": 1686,
   "pages": [
    "Misc"
   ],
@@ -219413,8 +219410,8 @@
   "ad_domains": 1,
   "ad_requests": 5,
   "ad_slots": 0,
-  "ad_weight_pct": 25.8,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 25.9,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -219422,13 +219419,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3098,
+  "page_kb": 3121,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 74.6,
+  "score": 73.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -219436,7 +219433,7 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 4,
+  "trackers": 6,
   "url": "https://search.earthdata.nasa.gov/search",
   "verdict": "Light advertising"
  },
@@ -225358,7 +225355,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -230985,8 +230982,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 3.9,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 1.9,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -230994,13 +230991,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4571,
+  "page_kb": 9490,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 93.0,
+  "score": 94.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -239752,7 +239749,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -242758,7 +242755,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -243925,13 +243922,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 17515,
+  "page_kb": 16937,
   "pages": [
    "Gaming"
   ],
@@ -246716,7 +246713,7 @@
   "ad_requests": 2,
   "ad_slots": 0,
   "ad_weight_pct": 2.3,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -246724,7 +246721,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 12881,
+  "page_kb": 12885,
   "pages": [
    "Misc"
   ],
@@ -246904,13 +246901,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 2097,
+  "page_kb": 2098,
   "pages": [
    "Misc"
   ],
@@ -246920,7 +246917,7 @@
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Castle Map: Explore 9,902 Castles, Fortresses, Palaces & Ruins",
+  "title": "CastleMap: Map of 9,911 Castles, Fortresses, Palaces & Ruins",
   "topics": [
    "Everything Else"
   ],
@@ -254527,13 +254524,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 2598,
+  "page_kb": 2986,
   "pages": [
    "Misc"
   ],
@@ -258368,7 +258365,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -258384,7 +258381,7 @@
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "bewf TTS",
+  "title": "bewf TTS: local text-to-speech reader",
   "topics": [
    "AI Tools"
   ],
@@ -260917,13 +260914,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1473,
+  "page_kb": 1931,
   "pages": [
    "Misc"
   ],
@@ -263408,13 +263405,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1133,
+  "page_kb": 1158,
   "pages": [
    "Misc"
   ],
@@ -277399,13 +277396,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 6524,
+  "page_kb": 6365,
   "pages": [
    "Misc"
   ],
@@ -281305,13 +281302,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 4906,
+  "page_kb": 4936,
   "pages": [
    "Misc"
   ],
@@ -284648,8 +284645,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 18.6,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 18.8,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -284657,13 +284654,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1594,
+  "page_kb": 1598,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 84.2,
+  "score": 84.1,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -286204,19 +286201,19 @@
  },
  "www.aldaily.com": {
   "ad_domains": 12,
-  "ad_requests": 34,
-  "ad_slots": 3,
-  "ad_weight_pct": 62.8,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_requests": 26,
+  "ad_slots": 2,
+  "ad_weight_pct": 57.6,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
+   "1e74944ae7b7a542c0ce18a6570d327b.safeframe.googlesyndication.com",
    "cm.everesttech.net",
    "cm.g.doubleclick.net",
    "dpm.demdex.net",
-   "f8a677f9b205e89aa8aa4001e5e38108.safeframe.googlesyndication.com",
-   "image6.pubmatic.com",
+   "googleads6.g.doubleclick.net",
    "pagead2.googlesyndication.com",
    "securepubads.g.doubleclick.net",
    "stats.g.doubleclick.net",
@@ -286226,13 +286223,13 @@
    "www.googletagservices.com"
   ],
   "ok": true,
-  "page_kb": 1273,
+  "page_kb": 1123,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 13.5,
+  "score": 18.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -286844,30 +286841,36 @@
   "verdict": "Effectively ad-free"
  },
  "www.allyoucanread.com": {
-  "ad_domains": 6,
-  "ad_requests": 41,
+  "ad_domains": 16,
+  "ad_requests": 65,
   "ad_slots": 3,
-  "ad_weight_pct": 61.6,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 85.2,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
+   "cm.g.doubleclick.net",
+   "cms.quantserve.com",
+   "dis.criteo.com",
+   "enduser.adsrvr.org",
    "googleads.g.doubleclick.net",
+   "onetag-sys.com",
+   "or8-bid.adsrvr.org",
    "p.skimresources.com",
    "pagead2.googlesyndication.com",
    "r.skimresources.com",
    "s.skimresources.com",
-   "t.skimresources.com"
+   "s.update.adsrvr.org"
   ],
   "ok": true,
-  "page_kb": 1260,
+  "page_kb": 4840,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 17.0,
+  "score": 10.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 1,
@@ -288161,15 +288164,16 @@
  },
  "www.animenewsnetwork.com": {
   "ad_domains": 24,
-  "ad_requests": 40,
+  "ad_requests": 38,
   "ad_slots": 0,
-  "ad_weight_pct": 16.8,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 14.7,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "E",
   "networks": [
    "bcp.crwdcntrl.net",
+   "be.durationmedia.net",
    "c.amazon-adsystem.com",
    "cdn.id5-sync.com",
    "cm.g.doubleclick.net",
@@ -288177,19 +288181,18 @@
    "gum.criteo.com",
    "id5-sync.com",
    "image2.pubmatic.com",
-   "image6.pubmatic.com",
    "lb.eu-1-id5-sync.com",
    "lbs.eu-1-id5-sync.com",
    "match.adsrvr.org"
   ],
   "ok": true,
-  "page_kb": 4024,
+  "page_kb": 4484,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 35.6,
+  "score": 36.6,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -294442,32 +294445,26 @@
   "verdict": "Effectively ad-free"
  },
  "www.blitzortung.org": {
-  "ad_domains": 8,
-  "ad_requests": 28,
-  "ad_slots": 2,
-  "ad_weight_pct": 33.8,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_domains": 2,
+  "ad_requests": 13,
+  "ad_slots": 1,
+  "ad_weight_pct": 32.0,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
-  "grade": "F",
+  "grade": "D",
   "networks": [
-   "akl-navvy.media.net",
-   "c21lg-d.media.net",
-   "contextual.media.net",
    "googleads.g.doubleclick.net",
-   "hblg.media.net",
-   "hbx.media.net",
-   "lg3.media.net",
    "pagead2.googlesyndication.com"
   ],
   "ok": true,
-  "page_kb": 1289,
+  "page_kb": 1238,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 20.5,
+  "score": 54.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -294475,9 +294472,9 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 1,
+  "trackers": 0,
   "url": "https://www.blitzortung.org/en/live_lightning_maps.php",
-  "verdict": "Ad-saturated / hostile"
+  "verdict": "Heavy advertising"
  },
  "www.blockaway.net": {
   "ad_domains": 4,
@@ -297652,32 +297649,28 @@
   "verdict": "Effectively ad-free"
  },
  "www.cellmapper.net": {
-  "ad_domains": 8,
-  "ad_requests": 36,
+  "ad_domains": 4,
+  "ad_requests": 37,
   "ad_slots": 1,
-  "ad_weight_pct": 37.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 46.0,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
-  "grade": "F",
+  "grade": "E",
   "networks": [
-   "akl-navvy.media.net",
-   "c21lg-d.media.net",
-   "contextual.media.net",
+   "ad.doubleclick.net",
    "googleads.g.doubleclick.net",
-   "hblg.media.net",
-   "hbx.media.net",
-   "lg3.media.net",
-   "pagead2.googlesyndication.com"
+   "pagead2.googlesyndication.com",
+   "tpc.googlesyndication.com"
   ],
   "ok": true,
-  "page_kb": 1776,
+  "page_kb": 2116,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 24.5,
+  "score": 37.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -297685,9 +297678,9 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 3,
+  "trackers": 2,
   "url": "https://www.cellmapper.net/",
-  "verdict": "Ad-saturated / hostile"
+  "verdict": "Very heavy advertising"
  },
  "www.celsoazevedo.com": {
   "ad_domains": 5,
@@ -299398,13 +299391,13 @@
  },
  "www.chronotrains.com": {
   "ad_domains": 4,
-  "ad_requests": 6,
+  "ad_requests": 10,
   "ad_slots": 0,
-  "ad_weight_pct": 34.8,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 36.5,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
-  "grade": "C",
+  "grade": "D",
   "networks": [
    "googleads.g.doubleclick.net",
    "pagead2.googlesyndication.com",
@@ -299412,13 +299405,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1204,
+  "page_kb": 1248,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 63.0,
+  "score": 57.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -299428,7 +299421,7 @@
   ],
   "trackers": 2,
   "url": "https://www.chronotrains.com/",
-  "verdict": "Moderate advertising"
+  "verdict": "Heavy advertising"
  },
  "www.chunkr.ai": {
   "ad_domains": 0,
@@ -302581,8 +302574,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 10.2,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 10.3,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -302590,13 +302583,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1613,
+  "page_kb": 1614,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 88.9,
+  "score": 88.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -303911,26 +303904,23 @@
   "verdict": "Very clean"
  },
  "www.cyclocane.com": {
-  "ad_domains": 2,
-  "ad_requests": 4,
-  "ad_slots": 1,
-  "ad_weight_pct": 4.8,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
-  "grade": "B",
-  "networks": [
-   "googleads.g.doubleclick.net",
-   "pagead2.googlesyndication.com"
-  ],
+  "grade": "A+",
+  "networks": [],
   "ok": true,
-  "page_kb": 5720,
+  "page_kb": 3216,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 80.6,
+  "score": 100.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -303940,7 +303930,7 @@
   ],
   "trackers": 0,
   "url": "https://www.cyclocane.com/",
-  "verdict": "Light advertising"
+  "verdict": "Effectively ad-free"
  },
  "www.d-maps.com": {
   "ad_domains": 0,
@@ -315714,10 +315704,10 @@
  },
  "www.floodmap.net": {
   "ad_domains": 5,
-  "ad_requests": 57,
+  "ad_requests": 43,
   "ad_slots": 5,
-  "ad_weight_pct": 40.4,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 36.1,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
@@ -315729,7 +315719,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2824,
+  "page_kb": 2515,
   "pages": [
    "Misc"
   ],
@@ -316640,36 +316630,38 @@
   "verdict": "Light advertising"
  },
  "www.fossilfuelmap.com": {
-  "ad_domains": 4,
-  "ad_requests": 55,
-  "ad_slots": 2,
-  "ad_weight_pct": 27.8,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_domains": 6,
+  "ad_requests": 31,
+  "ad_slots": 0,
+  "ad_weight_pct": 18.6,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "E",
   "networks": [
+   "cm.g.doubleclick.net",
    "googleads.g.doubleclick.net",
    "pagead2.googlesyndication.com",
+   "sync.teads.tv",
    "tpc.googlesyndication.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4157,
+  "page_kb": 3547,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 28.1,
+  "score": 41.2,
   "starred": 0,
   "status": "online",
-  "sticky_ads": 1,
+  "sticky_ads": 0,
   "title": "Fossil Fuel Map: Dependency on Fossil Fuels and the road to Clean Energy",
   "topics": [
    "Everything Else"
   ],
-  "trackers": 2,
+  "trackers": 3,
   "url": "https://www.fossilfuelmap.com/",
   "verdict": "Very heavy advertising"
  },
@@ -321525,10 +321517,10 @@
  },
  "www.gplates.org": {
   "ad_domains": 3,
-  "ad_requests": 5,
+  "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 3.3,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 4.4,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -321538,13 +321530,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 5471,
+  "page_kb": 4138,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 81.3,
+  "score": 83.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -327416,36 +327408,36 @@
   "verdict": "Ad-saturated / hostile"
  },
  "www.instantstreetview.com": {
-  "ad_domains": 12,
-  "ad_requests": 21,
-  "ad_slots": 0,
-  "ad_weight_pct": 27.5,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_domains": 53,
+  "ad_requests": 141,
+  "ad_slots": 2,
+  "ad_weight_pct": 34.8,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
-  "grade": "E",
+  "grade": "F",
   "networks": [
+   "11594b59d2965970d0aeaab365e1a690.safeframe.googlesyndication.com",
+   "a.teads.tv",
+   "ads.pubmatic.com",
+   "ads.scorecardresearch.com",
+   "b1sync.outbrain.com",
+   "c1.adform.net",
    "cdn.id5-sync.com",
-   "gum.criteo.com",
-   "id.crwdcntrl.net",
-   "id5-sync.com",
-   "lb.eu-1-id5-sync.com",
-   "lbs.eu-1-id5-sync.com",
-   "match.adsrvr.org",
-   "pixel.rubiconproject.com",
-   "sb.scorecardresearch.com",
-   "securepubads.g.doubleclick.net",
-   "stats.g.doubleclick.net",
-   "www.googletagmanager.com"
+   "ce.lijit.com",
+   "cm.g.doubleclick.net",
+   "cs.media.net",
+   "dis.criteo.com",
+   "eb2.3lift.com"
   ],
   "ok": true,
-  "page_kb": 2128,
+  "page_kb": 2485,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 29.8,
+  "score": 18.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -327455,7 +327447,7 @@
   ],
   "trackers": 3,
   "url": "https://www.instantstreetview.com/",
-  "verdict": "Very heavy advertising"
+  "verdict": "Ad-saturated / hostile"
  },
  "www.instructables.com": {
   "ad_domains": 3,
@@ -337215,8 +337207,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 2.1,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 5.7,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -337224,13 +337216,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 7784,
+  "page_kb": 2916,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 93.0,
+  "score": 91.2,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -337243,36 +337235,36 @@
   "verdict": "Very clean"
  },
  "www.mapcrunch.com": {
-  "ad_domains": 68,
-  "ad_requests": 223,
-  "ad_slots": 2,
-  "ad_weight_pct": 34.7,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_domains": 55,
+  "ad_requests": 130,
+  "ad_slots": 1,
+  "ad_weight_pct": 25.2,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "52a18ac53f66b734851ecf1943610c8f.safeframe.googlesyndication.com",
+   "9928d36e98ce6f48dc241265717fc43d.safeframe.googlesyndication.com",
    "a.teads.tv",
-   "aa.agkn.com",
    "ads.pubmatic.com",
-   "ap.lijit.com",
-   "b1sync.outbrain.com",
    "c1.adform.net",
    "cdn.id5-sync.com",
    "cm.g.doubleclick.net",
-   "cs.media.net",
+   "cms.quantserve.com",
    "direct.adsrvr.org",
-   "dis.criteo.com"
+   "dis.criteo.com",
+   "dpm.demdex.net",
+   "dsum-sec.casalemedia.com",
+   "dsum.casalemedia.com"
   ],
   "ok": true,
-  "page_kb": 3286,
+  "page_kb": 3228,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 19.0,
+  "score": 26.4,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -337344,10 +337336,10 @@
  },
  "www.mapillary.com": {
   "ad_domains": 1,
-  "ad_requests": 3,
+  "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 4.4,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 4.5,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -337355,13 +337347,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3667,
+  "page_kb": 3651,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 89.8,
+  "score": 92.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -338624,36 +338616,36 @@
   "verdict": "Effectively ad-free"
  },
  "www.medicinenet.com": {
-  "ad_domains": 74,
-  "ad_requests": 389,
-  "ad_slots": 4,
-  "ad_weight_pct": 74.4,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_domains": 54,
+  "ad_requests": 296,
+  "ad_slots": 5,
+  "ad_weight_pct": 75.6,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "331d2c0f2b268085d81fd7d74e971976.safeframe.googlesyndication.com",
    "aa.agkn.com",
    "ad.doubleclick.net",
    "ads.pubmatic.com",
-   "ads.yieldmo.com",
-   "ap.lijit.com",
-   "b1sync.outbrain.com",
    "bcp.crwdcntrl.net",
    "c.amazon-adsystem.com",
    "c1.adform.net",
+   "c6c3869d7d70c2a2be93b2d686c38075.safeframe.googlesyndication.com",
    "cdn.doubleverify.com",
-   "cdn.id5-sync.com"
+   "cdn.id5-sync.com",
+   "cm.g.doubleclick.net",
+   "cms.quantserve.com",
+   "config.aps.amazon-adsystem.com"
   ],
   "ok": true,
-  "page_kb": 3525,
+  "page_kb": 4275,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 4.0,
+  "score": 0.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 1,
@@ -338666,44 +338658,44 @@
   "verdict": "Ad-saturated / hostile"
  },
  "www.medievalists.net": {
-  "ad_domains": 64,
-  "ad_requests": 244,
-  "ad_slots": 4,
-  "ad_weight_pct": 70.8,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_domains": 53,
+  "ad_requests": 183,
+  "ad_slots": 3,
+  "ad_weight_pct": 43.0,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "55b308ca4a25aba42637d7c6b11eeef9.safeframe.googlesyndication.com",
+   "7641b8d6d281fa4580654c263abf11bc.safeframe.googlesyndication.com",
    "a.teads.tv",
    "aax.amazon-adsystem.com",
    "ad.doubleclick.net",
-   "ads.pubmatic.com",
    "ads.yieldmo.com",
-   "b1sync.outbrain.com",
-   "bid.g.doubleclick.net",
    "cdn.id5-sync.com",
    "cm.g.doubleclick.net",
-   "cms.quantserve.com",
-   "contextual.media.net"
+   "cs.media.net",
+   "direct.adsrvr.org",
+   "dt.adsafeprotected.com",
+   "enduser.adsrvr.org",
+   "eus.rubiconproject.com"
   ],
   "ok": true,
-  "page_kb": 5302,
+  "page_kb": 2619,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 0.0,
+  "score": 3.5,
   "starred": 0,
   "status": "online",
-  "sticky_ads": 3,
+  "sticky_ads": 2,
   "title": "News Archives - Medievalists.net",
   "topics": [
    "Everything Else"
   ],
-  "trackers": 2,
+  "trackers": 3,
   "url": "https://www.medievalists.net/category/news/",
   "verdict": "Ad-saturated / hostile"
  },
@@ -339557,13 +339549,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 4211,
+  "page_kb": 4467,
   "pages": [
    "Misc"
   ],
@@ -350348,13 +350340,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 4077,
+  "page_kb": 4091,
   "pages": [
    "Misc"
   ],
@@ -354781,13 +354773,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 33149,
+  "page_kb": 5938,
   "pages": [
    "Misc"
   ],
@@ -354839,7 +354831,7 @@
   "ad_requests": 0,
   "ad_slots": 1,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -357080,31 +357072,38 @@
   "verdict": "Very clean"
  },
  "www.railjournal.in": {
-  "ad_domains": 3,
-  "ad_requests": 15,
-  "ad_slots": 2,
-  "ad_weight_pct": 22.5,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_domains": 10,
+  "ad_requests": 38,
+  "ad_slots": 3,
+  "ad_weight_pct": 32.4,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
-  "grade": "D",
+  "grade": "F",
   "networks": [
+   "cdn.flashtalking.com",
+   "d9.flashtalking.com",
+   "enduser.adsrvr.org",
    "googleads.g.doubleclick.net",
    "pagead2.googlesyndication.com",
+   "s.update.adsrvr.org",
+   "secure.flashtalking.com",
+   "servedby.flashtalking.com",
+   "vam-bid.adsrvr.org",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2298,
+  "page_kb": 2798,
   "pages": [
    "Misc",
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 46.2,
+  "score": 9.0,
   "starred": 0,
   "status": "online",
-  "sticky_ads": 0,
+  "sticky_ads": 1,
   "title": "Where Is My Train? Live Running Status & Rail News | RailJournal",
   "topics": [
    "Everything Else",
@@ -357112,7 +357111,7 @@
   ],
   "trackers": 2,
   "url": "https://www.railjournal.in/",
-  "verdict": "Heavy advertising"
+  "verdict": "Ad-saturated / hostile"
  },
  "www.raincord.dev": {
   "ad_domains": 0,
@@ -360572,13 +360571,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1459,
+  "page_kb": 478,
   "pages": [
    "Linux",
    "Mobile"
@@ -366308,8 +366307,8 @@
   "ad_domains": 4,
   "ad_requests": 7,
   "ad_slots": 0,
-  "ad_weight_pct": 12.7,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 7.7,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -366320,17 +366319,17 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2895,
+  "page_kb": 4843,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 69.2,
+  "score": 71.7,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Snow and Weather Maps for Countries around the World",
+  "title": "Colorado Snow Forecast & Conditions Map: 16-Day Snowfall",
   "topics": [
    "Everything Else"
   ],
@@ -369754,8 +369753,8 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 9.1,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 9.5,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -369764,13 +369763,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1971,
+  "page_kb": 1916,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 85.5,
+  "score": 85.2,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -376371,36 +376370,36 @@
   "verdict": "Very clean"
  },
  "www.tropicaltidbits.com": {
-  "ad_domains": 60,
-  "ad_requests": 253,
+  "ad_domains": 36,
+  "ad_requests": 76,
   "ad_slots": 1,
-  "ad_weight_pct": 39.3,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 49.8,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "753b03ce5c7bb00f93dcd8c1a364775b.safeframe.googlesyndication.com",
-   "aax-eu.amazon-adsystem.com",
+   "49f847324d343f4b081b011bc081424b.safeframe.googlesyndication.com",
+   "aa.agkn.com",
    "ads.pubmatic.com",
-   "ads.yieldmo.com",
-   "ap.lijit.com",
+   "api-taboola.com",
    "api.id5-sync.com",
-   "b1sync.outbrain.com",
-   "c1.adform.net",
    "cdn.id5-sync.com",
+   "cdn.taboola.com",
+   "cds.taboola.com",
    "ce.lijit.com",
-   "cm.adform.net",
-   "cm.g.doubleclick.net"
+   "cm.g.doubleclick.net",
+   "contextual.media.net",
+   "eus.rubiconproject.com"
   ],
   "ok": true,
-  "page_kb": 1856,
+  "page_kb": 2068,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 24.5,
+  "score": 24.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -376408,7 +376407,7 @@
   "topics": [
    "Everything Else"
   ],
-  "trackers": 1,
+  "trackers": 2,
   "url": "https://www.tropicaltidbits.com/",
   "verdict": "Ad-saturated / hostile"
  },
@@ -378989,10 +378988,10 @@
  },
  "www.usgs.gov": {
   "ad_domains": 1,
-  "ad_requests": 4,
+  "ad_requests": 5,
   "ad_slots": 0,
-  "ad_weight_pct": 28.1,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 28.4,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -379000,13 +378999,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2300,
+  "page_kb": 2309,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 75.0,
+  "score": 73.3,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -380430,13 +380429,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
-  "error": "",
-  "fails": 0,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
+  "error": "blocked: bot challenge page",
+  "fails": 1,
   "grade": "A+",
   "networks": [],
-  "ok": true,
-  "page_kb": 7,
+  "ok": false,
+  "page_kb": 1,
   "pages": [
    "Misc"
   ],
@@ -380444,9 +380443,9 @@
   "refs": 2,
   "score": 100.0,
   "starred": 0,
-  "status": "online",
+  "status": "blocked",
   "sticky_ads": 0,
-  "title": "VolcanoDiscovery",
+  "title": "Just a moment...",
   "topics": [
    "Everything Else"
   ],
@@ -380559,13 +380558,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 2568,
+  "page_kb": 2573,
   "pages": [
    "Misc"
   ],
@@ -381491,8 +381490,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 22.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 22.3,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -381500,13 +381499,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1344,
+  "page_kb": 1347,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 82.0,
+  "score": 81.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -382687,13 +382686,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 12,
+  "page_kb": 3,
   "pages": [
    "Misc"
   ],
@@ -386533,25 +386532,25 @@
  },
  "www2.cifor.org": {
   "ad_domains": 2,
-  "ad_requests": 4,
+  "ad_requests": 10,
   "ad_slots": 0,
-  "ad_weight_pct": 14.6,
-  "checked_utc": "2026-11-22T20:32:59+00:00",
+  "ad_weight_pct": 14.7,
+  "checked_utc": "2026-12-23T07:52:15+00:00",
   "error": "",
   "fails": 0,
-  "grade": "B",
+  "grade": "C",
   "networks": [
    "stats.g.doubleclick.net",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2160,
+  "page_kb": 2162,
   "pages": [
    "Misc"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 79.2,
+  "score": 70.2,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -386561,7 +386560,7 @@
   ],
   "trackers": 3,
   "url": "https://www2.cifor.org/global-wetlands/",
-  "verdict": "Light advertising"
+  "verdict": "Moderate advertising"
  },
  "www21.kinox.to": {
   "ad_domains": 0,
