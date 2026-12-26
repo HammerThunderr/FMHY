@@ -8733,13 +8733,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 569,
+  "page_kb": 494,
   "pages": [
    "Non-Eng"
   ],
@@ -8912,7 +8912,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 2.5,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -8920,7 +8920,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 7336,
+  "page_kb": 7338,
   "pages": [
    "Non-Eng"
   ],
@@ -8998,25 +8998,25 @@
  },
  "albkanale.com": {
   "ad_domains": 2,
-  "ad_requests": 5,
+  "ad_requests": 4,
   "ad_slots": 0,
-  "ad_weight_pct": 56.2,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 57.0,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
-  "grade": "C",
+  "grade": "B",
   "networks": [
    "securepubads.g.doubleclick.net",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 809,
+  "page_kb": 824,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 71.0,
+  "score": 72.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -9026,7 +9026,7 @@
   ],
   "trackers": 1,
   "url": "https://albkanale.com/",
-  "verdict": "Moderate advertising"
+  "verdict": "Light advertising"
  },
  "album-selector-chi.vercel.app": {
   "ad_domains": 0,
@@ -11855,23 +11855,23 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 9.6,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 12.3,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A",
+  "grade": "B",
   "networks": [
    "stats.g.doubleclick.net",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1864,
+  "page_kb": 1468,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 85.7,
+  "score": 84.3,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -11881,7 +11881,7 @@
   ],
   "trackers": 1,
   "url": "https://angulismotv.pages.dev",
-  "verdict": "Very clean"
+  "verdict": "Light advertising"
  },
  "angusnicneven.com": {
   "ad_domains": 2,
@@ -14262,8 +14262,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 10.5,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 10.6,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -14271,13 +14271,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1700,
+  "page_kb": 1697,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 89.8,
+  "score": 89.7,
   "starred": 2,
   "status": "online",
   "sticky_ads": 0,
@@ -24582,27 +24582,28 @@
   "verdict": "Effectively ad-free"
  },
  "asyaanimeleri.top": {
-  "ad_domains": 3,
-  "ad_requests": 15,
+  "ad_domains": 4,
+  "ad_requests": 16,
   "ad_slots": 0,
-  "ad_weight_pct": 46.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 44.1,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "D",
   "networks": [
+   "ad.doubleclick.net",
    "googleads.g.doubleclick.net",
    "pagead2.googlesyndication.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4031,
+  "page_kb": 3869,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 51.5,
+  "score": 47.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -30665,37 +30666,33 @@
   "verdict": "Very clean"
  },
  "belgeselx.com": {
-  "ad_domains": 3,
-  "ad_requests": 40,
-  "ad_slots": 7,
-  "ad_weight_pct": 11.4,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
-  "error": "",
-  "fails": 0,
-  "grade": "F",
-  "networks": [
-   "googleads.g.doubleclick.net",
-   "pagead2.googlesyndication.com",
-   "www.googletagmanager.com"
-  ],
-  "ok": true,
-  "page_kb": 10766,
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://belgeselx.com/\", waiting until \"domcontentload",
+  "fails": 1,
+  "grade": "A+",
+  "networks": [],
+  "ok": false,
+  "page_kb": 0,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 24.3,
+  "score": 100.0,
   "starred": 0,
-  "status": "online",
+  "status": "error",
   "sticky_ads": 0,
-  "title": "BelgeselX | T\u00fcrk\u00e7e Dublaj ve Altyaz\u0131l\u0131 HD Belgesel \u0130zle",
+  "title": "belgeselx",
   "topics": [
    "Non-English"
   ],
-  "trackers": 2,
+  "trackers": 0,
   "url": "https://belgeselx.com/",
-  "verdict": "Ad-saturated / hostile"
+  "verdict": "Effectively ad-free"
  },
  "belowthesurface.amsterdam": {
   "ad_domains": 1,
@@ -35931,31 +35928,25 @@
   "verdict": "Very clean"
  },
  "booksmedicos.org": {
-  "ad_domains": 7,
-  "ad_requests": 12,
+  "ad_domains": 1,
+  "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 27.8,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 25.8,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
-  "grade": "D",
+  "grade": "B",
   "networks": [
-   "ads.scorecardresearch.com",
-   "bcp.crwdcntrl.net",
-   "cm.g.doubleclick.net",
-   "match.adsrvr.org",
-   "pxdrop.lijit.com",
-   "tags.crwdcntrl.net",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 673,
+  "page_kb": 674,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 46.6,
+  "score": 82.1,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -35965,7 +35956,7 @@
   ],
   "trackers": 1,
   "url": "https://booksmedicos.org/",
-  "verdict": "Heavy advertising"
+  "verdict": "Light advertising"
  },
  "booksonic.org": {
   "ad_domains": 0,
@@ -36276,13 +36267,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1214,
+  "page_kb": 1224,
   "pages": [
    "Educational"
   ],
@@ -40620,13 +40611,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 15613,
+  "page_kb": 2134,
   "pages": [
    "Non-Eng"
   ],
@@ -40636,7 +40627,7 @@
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "CapibaraTraductor - El Hub de tus Scans Favoritos",
+  "title": "CapibaraTraductor, manga, manhwa y novelas en espa\u00f1ol",
   "topics": [
    "Non-English"
   ],
@@ -45697,13 +45688,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 2013,
+  "page_kb": 2479,
   "pages": [
    "Non-Eng"
   ],
@@ -51020,8 +51011,8 @@
   "ad_domains": 4,
   "ad_requests": 11,
   "ad_slots": 0,
-  "ad_weight_pct": 7.7,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 7.8,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -51032,13 +51023,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 7162,
+  "page_kb": 7196,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 67.2,
+  "score": 67.1,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -52288,8 +52279,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 3.8,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 1.7,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -52297,13 +52288,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4732,
+  "page_kb": 10577,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 93.1,
+  "score": 94.2,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -55351,8 +55342,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 4.6,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 4.4,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -55360,13 +55351,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 6439,
+  "page_kb": 6707,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 90.7,
+  "score": 90.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -58798,39 +58789,40 @@
   "verdict": "Light advertising"
  },
  "danet.vn": {
-  "ad_domains": 5,
-  "ad_requests": 7,
-  "ad_slots": 1,
-  "ad_weight_pct": 2.3,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_domains": 6,
+  "ad_requests": 15,
+  "ad_slots": 0,
+  "ad_weight_pct": 5.9,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
-  "grade": "C",
+  "grade": "D",
   "networks": [
    "pagead2.googlesyndication.com",
+   "pubads.g.doubleclick.net",
    "s0.2mdn.net",
    "securepubads.g.doubleclick.net",
    "stats.g.doubleclick.net",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 15960,
+  "page_kb": 9054,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 59.9,
+  "score": 53.0,
   "starred": 0,
   "status": "online",
-  "sticky_ads": 1,
+  "sticky_ads": 0,
   "title": "DANET | Xem phim m\u1edbi - hot - b\u1ea3n quy\u1ec1n ngay c\u00f9ng DANET",
   "topics": [
    "Non-English"
   ],
   "trackers": 7,
   "url": "https://danet.vn/",
-  "verdict": "Moderate advertising"
+  "verdict": "Heavy advertising"
  },
  "dangerzone.rocks": {
   "ad_domains": 0,
@@ -61873,13 +61865,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 0,
+  "page_kb": 10,
   "pages": [
    "Non-Eng"
   ],
@@ -62313,7 +62305,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -62341,8 +62333,8 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 5.3,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 5.1,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -62351,13 +62343,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3031,
+  "page_kb": 3180,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 87.8,
+  "score": 88.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -64202,7 +64194,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -69167,13 +69159,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 602,
+  "page_kb": 576,
   "pages": [
    "Non-Eng"
   ],
@@ -69894,13 +69886,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1001,
+  "page_kb": 657,
   "pages": [
    "Non-Eng"
   ],
@@ -73564,13 +73556,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 250,
+  "page_kb": 239,
   "pages": [
    "Non-Eng"
   ],
@@ -77801,13 +77793,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 601,
+  "page_kb": 669,
   "pages": [
    "Non-Eng"
   ],
@@ -79021,7 +79013,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -89743,8 +89735,8 @@
   "ad_domains": 2,
   "ad_requests": 4,
   "ad_slots": 0,
-  "ad_weight_pct": 12.1,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 12.0,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -89753,7 +89745,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3890,
+  "page_kb": 3979,
   "pages": [
    "Non-Eng"
   ],
@@ -89776,13 +89768,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 167,
+  "page_kb": 129,
   "pages": [
    "Non-Eng"
   ],
@@ -90168,13 +90160,13 @@
   "ad_domains": 7,
   "ad_requests": 20,
   "ad_slots": 2,
-  "ad_weight_pct": 45.3,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 47.9,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
-   "5a5bedef6efdb57db50438f316fdcbca.safeframe.googlesyndication.com",
+   "23a471db8b6debaa7394e0dd0afa0749.safeframe.googlesyndication.com",
    "cm.g.doubleclick.net",
    "pagead2.googlesyndication.com",
    "securepubads.g.doubleclick.net",
@@ -90183,7 +90175,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1511,
+  "page_kb": 2270,
   "pages": [
    "Non-Eng"
   ],
@@ -94724,13 +94716,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 27290,
+  "page_kb": 39183,
   "pages": [
    "Non-Eng"
   ],
@@ -107967,38 +107959,33 @@
   "verdict": "Effectively ad-free"
  },
  "hattusa.club": {
-  "ad_domains": 4,
-  "ad_requests": 38,
-  "ad_slots": 5,
-  "ad_weight_pct": 16.1,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
-  "error": "",
-  "fails": 0,
-  "grade": "F",
-  "networks": [
-   "googleads.g.doubleclick.net",
-   "pagead2.googlesyndication.com",
-   "stats.g.doubleclick.net",
-   "www.googletagmanager.com"
-  ],
-  "ok": true,
-  "page_kb": 6966,
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
+  "error": "blocked: bot challenge page",
+  "fails": 1,
+  "grade": "A+",
+  "networks": [],
+  "ok": false,
+  "page_kb": 0,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 24.0,
+  "score": 100.0,
   "starred": 0,
-  "status": "online",
+  "status": "blocked",
   "sticky_ads": 0,
-  "title": "Hattusa - 3000+ Bedava E-Kitap",
+  "title": "Just a moment...",
   "topics": [
    "Non-English"
   ],
-  "trackers": 2,
+  "trackers": 0,
   "url": "https://hattusa.club/",
-  "verdict": "Ad-saturated / hostile"
+  "verdict": "Effectively ad-free"
  },
  "haveibeenflocked.com": {
   "ad_domains": 0,
@@ -108307,10 +108294,10 @@
  },
  "hd1.xemtv.net": {
   "ad_domains": 31,
-  "ad_requests": 97,
+  "ad_requests": 89,
   "ad_slots": 0,
-  "ad_weight_pct": 9.2,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 7.5,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "E",
@@ -108321,21 +108308,21 @@
    "ap.lijit.com",
    "c.adskeeper.com",
    "ce.lijit.com",
+   "cm.adform.net",
    "cm.adskeeper.com",
    "cm.g.doubleclick.net",
    "cm.mgid.com",
    "eb2.3lift.com",
-   "eus.rubiconproject.com",
-   "googleads.g.doubleclick.net"
+   "eus.rubiconproject.com"
   ],
   "ok": true,
-  "page_kb": 9975,
+  "page_kb": 11911,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 39.9,
+  "score": 40.2,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -108343,7 +108330,7 @@
   "topics": [
    "Non-English"
   ],
-  "trackers": 1,
+  "trackers": 2,
   "url": "https://hd1.xemtv.net/",
   "verdict": "Very heavy advertising"
  },
@@ -109216,30 +109203,23 @@
   "verdict": "Effectively ad-free"
  },
  "heavenmanga.com": {
-  "ad_domains": 6,
-  "ad_requests": 10,
+  "ad_domains": 0,
+  "ad_requests": 0,
   "ad_slots": 2,
-  "ad_weight_pct": 1.9,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
-  "grade": "D",
-  "networks": [
-   "bcp.crwdcntrl.net",
-   "cm.g.doubleclick.net",
-   "ib.adnxs.com",
-   "match.adsrvr.org",
-   "pxdrop.lijit.com",
-   "tags.crwdcntrl.net"
-  ],
+  "grade": "A",
+  "networks": [],
   "ok": true,
-  "page_kb": 833,
+  "page_kb": 490,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 55.5,
+  "score": 89.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -109249,7 +109229,7 @@
   ],
   "trackers": 1,
   "url": "https://heavenmanga.com/",
-  "verdict": "Heavy advertising"
+  "verdict": "Very clean"
  },
  "heavymetalrarities.com": {
   "ad_domains": 0,
@@ -113254,8 +113234,8 @@
   "ad_domains": 3,
   "ad_requests": 5,
   "ad_slots": 0,
-  "ad_weight_pct": 9.1,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 7.8,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -113265,13 +113245,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4669,
+  "page_kb": 5931,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 77.0,
+  "score": 77.6,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -118953,22 +118933,22 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 2.9,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 42.2,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A",
+  "grade": "B",
   "networks": [
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 5643,
+  "page_kb": 394,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 90.5,
+  "score": 78.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -118976,9 +118956,9 @@
   "topics": [
    "Non-English"
   ],
-  "trackers": 7,
+  "trackers": 4,
   "url": "https://inmanga.com/",
-  "verdict": "Very clean"
+  "verdict": "Light advertising"
  },
  "insanedemonlist.com": {
   "ad_domains": 4,
@@ -128240,13 +128220,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 499,
+  "page_kb": 506,
   "pages": [
    "Non-Eng"
   ],
@@ -129467,8 +129447,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 5.2,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 5.1,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -129476,13 +129456,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3446,
+  "page_kb": 3513,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 92.4,
+  "score": 92.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -130227,46 +130207,37 @@
   "verdict": "Effectively ad-free"
  },
  "kitab-evi.com": {
-  "ad_domains": 19,
-  "ad_requests": 133,
-  "ad_slots": 3,
-  "ad_weight_pct": 46.9,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_domains": 3,
+  "ad_requests": 19,
+  "ad_slots": 1,
+  "ad_weight_pct": 48.0,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
-  "grade": "F",
+  "grade": "E",
   "networks": [
-   "cdn.flashtalking.com",
-   "cm.g.doubleclick.net",
-   "d9.flashtalking.com",
-   "dsum-sec.casalemedia.com",
    "googleads.g.doubleclick.net",
-   "ib.adnxs.com",
-   "match.adsrvr.org",
-   "onetag-sys.com",
    "pagead2.googlesyndication.com",
-   "s0.2mdn.net",
-   "secure.flashtalking.com",
-   "servedby.flashtalking.com"
+   "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2705,
+  "page_kb": 1117,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 8.5,
+  "score": 41.5,
   "starred": 0,
   "status": "online",
-  "sticky_ads": 1,
+  "sticky_ads": 0,
   "title": "Kitab-Evi.com \u00fccretsiz sesli kitap ve e-kitap ar\u015fivi",
   "topics": [
    "Non-English"
   ],
-  "trackers": 3,
+  "trackers": 2,
   "url": "https://kitab-evi.com/",
-  "verdict": "Ad-saturated / hostile"
+  "verdict": "Very heavy advertising"
  },
  "kits4beats.com": {
   "ad_domains": 0,
@@ -130398,13 +130369,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 4189,
+  "page_kb": 1447,
   "pages": [
    "Non-Eng"
   ],
@@ -134427,8 +134398,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 7.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 5.2,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -134436,17 +134407,17 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2563,
+  "page_kb": 3493,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 91.5,
+  "score": 92.4,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Latanime - Ver Anime Online Full HD",
+  "title": "Latanime - Ver Anime Online Gratis en Espa\u00f1ol Latino y Sub Espa\u00f1ol",
   "topics": [
    "Non-English"
   ],
@@ -134545,8 +134516,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 24.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 25.3,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -134554,13 +134525,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1445,
+  "page_kb": 1387,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 80.5,
+  "score": 79.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -138171,13 +138142,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 212,
+  "page_kb": 123,
   "pages": [
    "Non-Eng"
   ],
@@ -145121,7 +145092,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -148145,10 +148116,10 @@
  },
  "manga.in.ua": {
   "ad_domains": 1,
-  "ad_requests": 2,
+  "ad_requests": 3,
   "ad_slots": 0,
   "ad_weight_pct": 10.1,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -148156,13 +148127,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2934,
+  "page_kb": 2972,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 88.5,
+  "score": 87.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -150393,7 +150364,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 7.4,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -150401,7 +150372,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2411,
+  "page_kb": 2432,
   "pages": [
    "Non-Eng"
   ],
@@ -152187,13 +152158,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 908,
+  "page_kb": 912,
   "pages": [
    "Non-Eng"
   ],
@@ -167376,8 +167347,8 @@
   "ad_domains": 3,
   "ad_requests": 7,
   "ad_slots": 0,
-  "ad_weight_pct": 67.8,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 68.4,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -167387,7 +167358,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 620,
+  "page_kb": 632,
   "pages": [
    "Non-Eng"
   ],
@@ -172077,13 +172048,13 @@
   "ad_requests": 0,
   "ad_slots": 1,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 3169,
+  "page_kb": 3066,
   "pages": [
    "Non-Eng"
   ],
@@ -173269,8 +173240,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 10.9,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 11.0,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -173278,7 +173249,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1640,
+  "page_kb": 1643,
   "pages": [
    "Educational"
   ],
@@ -178027,8 +177998,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 57.3,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 58.0,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -178036,7 +178007,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 282,
+  "page_kb": 283,
   "pages": [
    "Non-Eng"
   ],
@@ -180072,7 +180043,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -185170,7 +185141,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -186452,8 +186423,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 48.5,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 48.8,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -186461,7 +186432,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 360,
+  "page_kb": 362,
   "pages": [
    "Non-Eng"
   ],
@@ -186513,13 +186484,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
-  "error": "",
-  "fails": 0,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
+  "error": "blocked: bot challenge page",
+  "fails": 1,
   "grade": "A+",
   "networks": [],
-  "ok": true,
-  "page_kb": 1707,
+  "ok": false,
+  "page_kb": 0,
   "pages": [
    "Non-Eng"
   ],
@@ -186527,9 +186498,9 @@
   "refs": 2,
   "score": 100.0,
   "starred": 0,
-  "status": "online",
+  "status": "blocked",
   "sticky_ads": 0,
-  "title": "PELISPEDIA - Estrenos de Series Online y Peliculas HD",
+  "title": "Just a moment...",
   "topics": [
    "Non-English"
   ],
@@ -186542,13 +186513,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 287,
+  "page_kb": 305,
   "pages": [
    "Non-Eng"
   ],
@@ -191459,7 +191430,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 5.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -191467,7 +191438,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3318,
+  "page_kb": 3323,
   "pages": [
    "Non-Eng"
   ],
@@ -193037,36 +193008,33 @@
   "verdict": "Very heavy advertising"
  },
  "playstationhaber.com": {
-  "ad_domains": 2,
-  "ad_requests": 168,
-  "ad_slots": 1,
-  "ad_weight_pct": 9.7,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
-  "error": "",
-  "fails": 0,
-  "grade": "D",
-  "networks": [
-   "googleads.g.doubleclick.net",
-   "pagead2.googlesyndication.com"
-  ],
-  "ok": true,
-  "page_kb": 5262,
+  "ad_domains": 0,
+  "ad_requests": 0,
+  "ad_slots": 0,
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
+  "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://playstationhaber.com/\", waiting until \"domcont",
+  "fails": 1,
+  "grade": "A+",
+  "networks": [],
+  "ok": false,
+  "page_kb": 0,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 54.1,
+  "score": 100.0,
   "starred": 0,
-  "status": "online",
+  "status": "error",
   "sticky_ads": 0,
-  "title": "Playstation Haber | PS4 | PS4 OYUN \u0130ND\u0130R | PS4 HABER | PS4 CFW | PS4 TEMA | PS4 Oyun | PS4",
+  "title": "Playstation Haber",
   "topics": [
    "Non-English"
   ],
   "trackers": 0,
   "url": "https://playstationhaber.com/",
-  "verdict": "Heavy advertising"
+  "verdict": "Effectively ad-free"
  },
  "playtester.io": {
   "ad_domains": 0,
@@ -201961,10 +201929,10 @@
  },
  "quantrimang.com": {
   "ad_domains": 4,
-  "ad_requests": 41,
-  "ad_slots": 12,
-  "ad_weight_pct": 40.8,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_requests": 37,
+  "ad_slots": 10,
+  "ad_weight_pct": 36.0,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
@@ -201975,13 +201943,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4144,
+  "page_kb": 2767,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 9.0,
+  "score": 8.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -201989,7 +201957,7 @@
   "topics": [
    "Non-English"
   ],
-  "trackers": 8,
+  "trackers": 10,
   "url": "https://quantrimang.com/",
   "verdict": "Ad-saturated / hostile"
  },
@@ -212752,9 +212720,9 @@
  "rncalation.online": {
   "ad_domains": 1,
   "ad_requests": 1,
-  "ad_slots": 1,
-  "ad_weight_pct": 4.4,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_slots": 0,
+  "ad_weight_pct": 1.7,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -212762,13 +212730,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4014,
+  "page_kb": 10887,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 87.8,
+  "score": 94.2,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -213400,8 +213368,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 1,
-  "ad_weight_pct": 8.3,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 11.9,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -213409,13 +213377,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2192,
+  "page_kb": 1545,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 84.3,
+  "score": 82.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -214487,8 +214455,8 @@
   "ad_domains": 4,
   "ad_requests": 7,
   "ad_slots": 0,
-  "ad_weight_pct": 1.1,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 1.6,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -214499,13 +214467,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 42706,
+  "page_kb": 29624,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 73.5,
+  "score": 73.2,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -217951,8 +217919,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 0.4,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 0.7,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -217961,13 +217929,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 84997,
+  "page_kb": 52564,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 88.8,
+  "score": 88.7,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -218467,8 +218435,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 92.3,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 92.4,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -218476,7 +218444,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 372,
+  "page_kb": 377,
   "pages": [
    "Non-Eng"
   ],
@@ -222248,8 +222216,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 19.6,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 25.6,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -222258,13 +222226,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1505,
+  "page_kb": 1173,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 79.2,
+  "score": 76.2,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -236241,7 +236209,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -240157,27 +240125,27 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
-  "error": "",
-  "fails": 0,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
+  "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+  "fails": 1,
   "grade": "A+",
   "networks": [],
-  "ok": true,
-  "page_kb": 371,
+  "ok": false,
+  "page_kb": 267,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 99.0,
+  "score": 100.0,
   "starred": 0,
-  "status": "online",
+  "status": "error",
   "sticky_ads": 0,
-  "title": "\u0420\u0443\u0441\u0441\u043a\u0438\u0435 \u0441\u0443\u0431\u0442\u0438\u0442\u0440\u044b - \u0441\u0443\u0431\u0442\u0438\u0442\u0440\u044b \u043a \u0444\u0438\u043b\u044c\u043c\u0430\u043c \u00ab\u041e\u043a\u043e\u043b\u043e\u0442\u043e\u0447\u043d\u044b\u0439\u00bb, \u00ab\u041e\u0434\u0438\u0441\u0441\u0435\u044f\u00bb, \u00ab\u0426\u0430\u0440\u0435\u0432\u043d\u0430 \u041d\u0435\u0441\u043c\u0435\u044f\u043d\u0430\u00bb, \u00ab\u0422\u0430\u0439\u043d\u044b",
+  "title": "subtitry",
   "topics": [
    "Non-English"
   ],
-  "trackers": 2,
+  "trackers": 0,
   "url": "https://subtitry.net/",
   "verdict": "Effectively ad-free"
  },
@@ -242941,7 +242909,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 10.6,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -242949,7 +242917,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1678,
+  "page_kb": 1697,
   "pages": [
    "Non-Eng"
   ],
@@ -245353,13 +245321,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 707,
+  "page_kb": 699,
   "pages": [
    "Non-Eng"
   ],
@@ -251883,13 +251851,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 2526,
+  "page_kb": 2579,
   "pages": [
    "Non-Eng"
   ],
@@ -251899,7 +251867,7 @@
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Th\u01b0 Vi\u1ec7n Ti\u1ebfu L\u00f9n - Gi\u1edbi Thi\u1ec7u \"Th\u01b0 Vi\u1ec7n Ti\u1ebfu L\u00f9n\"",
+  "title": "Th\u01b0 Vi\u1ec7n Ti\u1ebfu L\u00f9n - Gi\u1edbi Thi\u1ec7u S\u00e1ch",
   "topics": [
    "Non-English"
   ],
@@ -252797,8 +252765,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 8.3,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 8.5,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -252806,7 +252774,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2155,
+  "page_kb": 2121,
   "pages": [
    "Non-Eng"
   ],
@@ -253616,7 +253584,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -255880,13 +255848,13 @@
   "ad_requests": 0,
   "ad_slots": 1,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 3828,
+  "page_kb": 3712,
   "pages": [
    "Non-Eng"
   ],
@@ -260607,8 +260575,8 @@
   "ad_domains": 2,
   "ad_requests": 4,
   "ad_slots": 3,
-  "ad_weight_pct": 2.8,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 2.4,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -260617,13 +260585,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 17573,
+  "page_kb": 20616,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 69.1,
+  "score": 69.3,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -265388,8 +265356,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 17.2,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 17.6,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -265397,13 +265365,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 974,
+  "page_kb": 970,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 86.4,
+  "score": 86.2,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -265967,13 +265935,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 820,
+  "page_kb": 1325,
   "pages": [
    "Non-Eng"
   ],
@@ -267104,8 +267072,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 28.6,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 28.8,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -267113,13 +267081,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1014,
+  "page_kb": 1015,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 79.2,
+  "score": 79.1,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -268365,15 +268333,15 @@
  },
  "vieon.vn": {
   "ad_domains": 9,
-  "ad_requests": 33,
+  "ad_requests": 37,
   "ad_slots": 1,
-  "ad_weight_pct": 1.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 0.8,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "E",
   "networks": [
-   "05b4b04d0effc44dfba01ef758bd82ea.safeframe.googlesyndication.com",
+   "400068c87c53ff4be952ce402ca3f8d6.safeframe.googlesyndication.com",
    "ad.doubleclick.net",
    "cm.g.doubleclick.net",
    "googleads.g.doubleclick.net",
@@ -268384,13 +268352,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 164876,
+  "page_kb": 210186,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 33.5,
+  "score": 33.6,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -272698,13 +272666,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 258,
+  "page_kb": 0,
   "pages": [
    "Non-Eng"
   ],
@@ -272714,7 +272682,7 @@
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Warez.Ge",
+  "title": "508 Resource Limit Is Reached",
   "topics": [
    "Non-English"
   ],
@@ -281070,8 +281038,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 22.8,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 21.8,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -281079,13 +281047,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 781,
+  "page_kb": 829,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 83.6,
+  "score": 84.1,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -281246,22 +281214,22 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 0.9,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 1.9,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A+",
+  "grade": "A",
   "networks": [
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 17362,
+  "page_kb": 8571,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 95.0,
+  "score": 94.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -281271,7 +281239,7 @@
   ],
   "trackers": 0,
   "url": "https://woordenboek.vlaamsegebarentaal.be/",
-  "verdict": "Effectively ad-free"
+  "verdict": "Very clean"
  },
  "woozlit.com": {
   "ad_domains": 3,
@@ -283751,7 +283719,7 @@
   "ad_requests": 1,
   "ad_slots": 0,
   "ad_weight_pct": 27.8,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -283759,7 +283727,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 588,
+  "page_kb": 597,
   "pages": [
    "Non-Eng"
   ],
@@ -283807,36 +283775,23 @@
   "verdict": "Effectively ad-free"
  },
  "wwv.veranimes.net": {
-  "ad_domains": 12,
-  "ad_requests": 20,
+  "ad_domains": 0,
+  "ad_requests": 0,
   "ad_slots": 0,
-  "ad_weight_pct": 3.2,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
-  "grade": "E",
-  "networks": [
-   "bcp.crwdcntrl.net",
-   "cm.g.doubleclick.net",
-   "dmp.adform.net",
-   "dpm.demdex.net",
-   "ib.adnxs.com",
-   "image6.pubmatic.com",
-   "match.adsrvr.org",
-   "pxdrop.lijit.com",
-   "s.amazon-adsystem.com",
-   "sync.crwdcntrl.net",
-   "tags.crwdcntrl.net",
-   "trc.taboola.com"
-  ],
+  "grade": "A+",
+  "networks": [],
   "ok": true,
-  "page_kb": 506,
+  "page_kb": 444,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 43.4,
+  "score": 100.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -283846,7 +283801,7 @@
   ],
   "trackers": 0,
   "url": "https://wwv.veranimes.net/",
-  "verdict": "Very heavy advertising"
+  "verdict": "Effectively ad-free"
  },
  "wwv21.kissasian.com.lv": {
   "ad_domains": 1,
@@ -290797,8 +290752,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 12.4,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 11.9,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -290806,13 +290761,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1327,
+  "page_kb": 1400,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 86.3,
+  "score": 86.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -294471,7 +294426,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -297722,8 +297677,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 11.9,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 11.1,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -297731,13 +297686,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1412,
+  "page_kb": 1536,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 89.0,
+  "score": 89.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -298712,8 +298667,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 25.2,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 25.4,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -298721,13 +298676,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 720,
+  "page_kb": 723,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 80.4,
+  "score": 80.3,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -300551,7 +300506,7 @@
   "ad_requests": 2,
   "ad_slots": 0,
   "ad_weight_pct": 3.9,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -303137,7 +303092,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -307567,17 +307522,16 @@
   "verdict": "Effectively ad-free"
  },
  "www.documaniatv.com": {
-  "ad_domains": 19,
-  "ad_requests": 27,
+  "ad_domains": 15,
+  "ad_requests": 22,
   "ad_slots": 2,
-  "ad_weight_pct": 35.5,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 24.5,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
   "networks": [
    "ad.doubleclick.net",
-   "cdn.id5-sync.com",
    "cm.g.doubleclick.net",
    "dsum-sec.casalemedia.com",
    "ib.adnxs.com",
@@ -307586,17 +307540,18 @@
    "pixel.rubiconproject.com",
    "rules.quantcount.com",
    "secure.quantserve.com",
-   "securepubads.g.doubleclick.net",
-   "simage2.pubmatic.com"
+   "simage2.pubmatic.com",
+   "stats.g.doubleclick.net",
+   "sync.search.spotxchange.com"
   ],
   "ok": true,
-  "page_kb": 1275,
+  "page_kb": 678,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 19.0,
+  "score": 21.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -307737,8 +307692,8 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 25.1,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 19.7,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -307747,13 +307702,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 774,
+  "page_kb": 1003,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 78.0,
+  "score": 80.7,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -308104,8 +308059,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 19.3,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 18.7,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -308113,13 +308068,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 925,
+  "page_kb": 964,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 85.3,
+  "score": 85.7,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -308482,13 +308437,13 @@
   "ad_requests": 0,
   "ad_slots": 2,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
   "networks": [],
   "ok": true,
-  "page_kb": 20790,
+  "page_kb": 26639,
   "pages": [
    "Non-Eng"
   ],
@@ -310614,23 +310569,23 @@
   "ad_domains": 2,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 10.4,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 12.1,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
-  "grade": "A",
+  "grade": "B",
   "networks": [
    "pagead2.googlesyndication.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1586,
+  "page_kb": 1622,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 85.3,
+  "score": 84.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -310640,7 +310595,7 @@
   ],
   "trackers": 1,
   "url": "https://www.elejandria.com/",
-  "verdict": "Very clean"
+  "verdict": "Light advertising"
  },
  "www.elephind.com": {
   "ad_domains": 0,
@@ -310707,13 +310662,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 8593,
+  "page_kb": 8683,
   "pages": [
    "Non-Eng"
   ],
@@ -312671,7 +312626,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -312734,13 +312689,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 768,
+  "page_kb": 498,
   "pages": [
    "Non-Eng"
   ],
@@ -314025,8 +313980,8 @@
   "ad_domains": 1,
   "ad_requests": 2,
   "ad_slots": 0,
-  "ad_weight_pct": 12.9,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 13.3,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -314034,13 +313989,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2273,
+  "page_kb": 2234,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 87.0,
+  "score": 86.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -317474,10 +317429,10 @@
  },
  "www.forumvi.com": {
   "ad_domains": 11,
-  "ad_requests": 14,
+  "ad_requests": 17,
   "ad_slots": 0,
-  "ad_weight_pct": 52.9,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 53.3,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "E",
@@ -317495,13 +317450,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 315,
+  "page_kb": 317,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 38.5,
+  "score": 34.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -321420,46 +321375,35 @@
   "verdict": "Light advertising"
  },
  "www.gledajcrtace.rs": {
-  "ad_domains": 14,
-  "ad_requests": 26,
+  "ad_domains": 1,
+  "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 8.1,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 9.0,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
-  "grade": "E",
+  "grade": "A",
   "networks": [
-   "aa.agkn.com",
-   "bcp.crwdcntrl.net",
-   "cm.g.doubleclick.net",
-   "d.agkn.com",
-   "dpm.demdex.net",
-   "googleads.g.doubleclick.net",
-   "ib.adnxs.com",
-   "pagead2.googlesyndication.com",
-   "pxdrop.lijit.com",
-   "s.amazon-adsystem.com",
-   "sync.smartadserver.com",
-   "tags.crwdcntrl.net"
+   "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 6038,
+  "page_kb": 1902,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 39.5,
+  "score": 90.5,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Gledaj Crta\u0107e - Va\u0161i omiljeni crta\u0107i na srpskom i hrvatskom",
+  "title": "Gledaj Crta\u0107e \u2013 Crtani filmovi i serije sinhronizovani na srpski i hrvatski",
   "topics": [
    "Non-English"
   ],
-  "trackers": 3,
+  "trackers": 1,
   "url": "https://www.gledajcrtace.rs/",
-  "verdict": "Very heavy advertising"
+  "verdict": "Very clean"
  },
  "www.globalfirepower.com": {
   "ad_domains": 10,
@@ -324398,13 +324342,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 110,
+  "page_kb": 102,
   "pages": [
    "Non-Eng"
   ],
@@ -329571,24 +329515,24 @@
   "ad_domains": 3,
   "ad_requests": 8,
   "ad_slots": 0,
-  "ad_weight_pct": 10.5,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 14.4,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
-  "grade": "B",
+  "grade": "C",
   "networks": [
    "googleads.g.doubleclick.net",
    "pagead2.googlesyndication.com",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 5210,
+  "page_kb": 3881,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 72.2,
+  "score": 70.3,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -329598,7 +329542,7 @@
   ],
   "trackers": 3,
   "url": "https://www.izicomics.com/",
-  "verdict": "Light advertising"
+  "verdict": "Moderate advertising"
  },
  "www.jabref.org": {
   "ad_domains": 0,
@@ -331973,27 +331917,23 @@
   "verdict": "Light advertising"
  },
  "www.kingsmanga.net": {
-  "ad_domains": 3,
-  "ad_requests": 7,
+  "ad_domains": 0,
+  "ad_requests": 0,
   "ad_slots": 0,
-  "ad_weight_pct": 3.6,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
-  "grade": "B",
-  "networks": [
-   "bcp.crwdcntrl.net",
-   "pxdrop.lijit.com",
-   "tags.crwdcntrl.net"
-  ],
+  "grade": "A+",
+  "networks": [],
   "ok": true,
-  "page_kb": 415,
+  "page_kb": 351,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 78.7,
+  "score": 100.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -332003,7 +331943,7 @@
   ],
   "trackers": 0,
   "url": "https://www.kingsmanga.net/",
-  "verdict": "Light advertising"
+  "verdict": "Effectively ad-free"
  },
  "www.kino.wtf": {
   "ad_domains": 0,
@@ -332687,8 +332627,8 @@
   "ad_domains": 3,
   "ad_requests": 14,
   "ad_slots": 2,
-  "ad_weight_pct": 47.7,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 48.4,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "D",
@@ -332698,7 +332638,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1721,
+  "page_kb": 1745,
   "pages": [
    "Non-Eng"
   ],
@@ -332879,8 +332819,8 @@
   "ad_domains": 2,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 27.2,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 27.5,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -332889,13 +332829,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1086,
+  "page_kb": 1091,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 74.9,
+  "score": 74.8,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -334042,28 +333982,23 @@
   "verdict": "Ad-saturated / hostile"
  },
  "www.lexmangas.com": {
-  "ad_domains": 4,
-  "ad_requests": 9,
+  "ad_domains": 0,
+  "ad_requests": 0,
   "ad_slots": 0,
-  "ad_weight_pct": 0.7,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
-  "grade": "B",
-  "networks": [
-   "a.exoclick.com",
-   "bcp.crwdcntrl.net",
-   "pxdrop.lijit.com",
-   "tags.crwdcntrl.net"
-  ],
+  "grade": "A+",
+  "networks": [],
   "ok": true,
-  "page_kb": 2154,
+  "page_kb": 2301,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 73.2,
+  "score": 99.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -334073,7 +334008,7 @@
   ],
   "trackers": 2,
   "url": "https://www.lexmangas.com/",
-  "verdict": "Light advertising"
+  "verdict": "Effectively ad-free"
  },
  "www.li-ma.nl": {
   "ad_domains": 0,
@@ -337448,13 +337383,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1314,
+  "page_kb": 1199,
   "pages": [
    "Non-Eng"
   ],
@@ -338051,9 +337986,9 @@
  "www.manualpdf.es": {
   "ad_domains": 11,
   "ad_requests": 21,
-  "ad_slots": 14,
-  "ad_weight_pct": 45.3,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_slots": 27,
+  "ad_weight_pct": 45.7,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "F",
@@ -338071,7 +338006,7 @@
    "tags.crwdcntrl.net"
   ],
   "ok": true,
-  "page_kb": 1256,
+  "page_kb": 1296,
   "pages": [
    "Non-Eng"
   ],
@@ -342404,13 +342339,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1289,
+  "page_kb": 1267,
   "pages": [
    "Non-Eng"
   ],
@@ -347004,7 +346939,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -358547,46 +358482,33 @@
   "verdict": "Effectively ad-free"
  },
  "www.rarovhs.com": {
-  "ad_domains": 12,
-  "ad_requests": 26,
+  "ad_domains": 0,
+  "ad_requests": 0,
   "ad_slots": 0,
-  "ad_weight_pct": 13.2,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 0.0,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
-  "grade": "E",
-  "networks": [
-   "ad.doubleclick.net",
-   "bcp.crwdcntrl.net",
-   "cm.g.doubleclick.net",
-   "googleads.g.doubleclick.net",
-   "match.adsrvr.org",
-   "pagead2.googlesyndication.com",
-   "pxdrop.lijit.com",
-   "secure.adnxs.com",
-   "sync-tm.everesttech.net",
-   "tags.crwdcntrl.net",
-   "us-u.openx.net",
-   "www.googletagmanager.com"
-  ],
+  "grade": "A+",
+  "networks": [],
   "ok": true,
-  "page_kb": 3449,
+  "page_kb": 198,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 36.9,
+  "score": 100.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "RaroVHS | Cine Bizarro, Archivo De Pel\u00edculas, Televisi\u00f3n Y Cultura VHS",
+  "title": "Archivo RaroVHS \u2014 cat\u00e1logo de TV argentina, cine y VHS",
   "topics": [
    "Non-English"
   ],
-  "trackers": 3,
+  "trackers": 0,
   "url": "https://www.rarovhs.com/",
-  "verdict": "Very heavy advertising"
+  "verdict": "Effectively ad-free"
  },
  "www.raspberrypi.com": {
   "ad_domains": 0,
@@ -359680,8 +359602,8 @@
   "ad_domains": 1,
   "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 10.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 9.4,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -359689,13 +359611,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 4157,
+  "page_kb": 4478,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 87.0,
+  "score": 87.3,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -360280,10 +360202,10 @@
  },
  "www.retinalatina.org": {
   "ad_domains": 2,
-  "ad_requests": 4,
+  "ad_requests": 3,
   "ad_slots": 0,
-  "ad_weight_pct": 17.3,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 12.8,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -360292,13 +360214,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2825,
+  "page_kb": 2471,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 76.3,
+  "score": 80.1,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -362304,8 +362226,8 @@
   "ad_domains": 2,
   "ad_requests": 4,
   "ad_slots": 0,
-  "ad_weight_pct": 58.2,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 58.5,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
@@ -362314,7 +362236,7 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 814,
+  "page_kb": 821,
   "pages": [
    "Non-Eng"
   ],
@@ -366002,13 +365924,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 650985,
+  "page_kb": 1411598,
   "pages": [
    "Non-Eng"
   ],
@@ -366528,13 +366450,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 400,
+  "page_kb": 449,
   "pages": [
    "Non-Eng"
   ],
@@ -366556,8 +366478,8 @@
   "ad_domains": 4,
   "ad_requests": 7,
   "ad_slots": 0,
-  "ad_weight_pct": 60.4,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 60.9,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -366568,7 +366490,7 @@
    "www.googletagservices.com"
   ],
   "ok": true,
-  "page_kb": 1011,
+  "page_kb": 1029,
   "pages": [
    "Non-Eng"
   ],
@@ -371641,13 +371563,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 1977,
+  "page_kb": 1578,
   "pages": [
    "Non-Eng"
   ],
@@ -372308,7 +372230,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -373046,7 +372968,7 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
@@ -373467,8 +373389,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 6.4,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 6.5,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -373476,13 +373398,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 2652,
+  "page_kb": 2618,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 91.3,
+  "score": 91.2,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -373566,10 +373488,10 @@
  },
  "www.th-sl.com": {
   "ad_domains": 3,
-  "ad_requests": 6,
+  "ad_requests": 5,
   "ad_slots": 0,
-  "ad_weight_pct": 56.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 73.4,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "C",
@@ -373579,17 +373501,17 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 863,
+  "page_kb": 444,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 65.5,
+  "score": 67.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "\u0e2b\u0e19\u0e49\u0e32\u0e41\u0e23\u0e01 - \u0e10\u0e32\u0e19\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e20\u0e32\u0e29\u0e32\u0e21\u0e37\u0e2d\u0e44\u0e17\u0e22 | Thai Sign Language Database",
+  "title": "\u0e10\u0e32\u0e19\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e20\u0e32\u0e29\u0e32\u0e21\u0e37\u0e2d\u0e44\u0e17\u0e22 | Thai Sign Language Database \u2013 \u0e2a\u0e21\u0e32\u0e04\u0e21\u0e04\u0e19\u0e2b\u0e39\u0e2b\u0e19\u0e27\u0e01\u0e41\u0e2b\u0e48\u0e07\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
   "topics": [
    "Non-English"
   ],
@@ -375096,44 +375018,38 @@
   "verdict": "Heavy advertising"
  },
  "www.thivien.net": {
-  "ad_domains": 10,
-  "ad_requests": 47,
-  "ad_slots": 2,
-  "ad_weight_pct": 49.9,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_domains": 4,
+  "ad_requests": 24,
+  "ad_slots": 1,
+  "ad_weight_pct": 8.4,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
-  "grade": "F",
+  "grade": "D",
   "networks": [
-   "ads.us.criteo.com",
-   "cat.da1.us.criteo.com",
-   "client-side-metrics.da1.us.criteo.net",
    "googleads.g.doubleclick.net",
-   "imageproxy.us.criteo.net",
    "pagead2.googlesyndication.com",
-   "rtb.da1.us.criteo.com",
-   "static.criteo.net",
    "stats.g.doubleclick.net",
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1819,
+  "page_kb": 7672,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 11.5,
+  "score": 45.3,
   "starred": 0,
   "status": "online",
-  "sticky_ads": 1,
+  "sticky_ads": 0,
   "title": "Thi Vi\u1ec7n",
   "topics": [
    "Non-English"
   ],
   "trackers": 7,
   "url": "https://www.thivien.net/",
-  "verdict": "Ad-saturated / hostile"
+  "verdict": "Heavy advertising"
  },
  "www.thoriumreader.com": {
   "ad_domains": 1,
@@ -375330,8 +375246,8 @@
   "ad_domains": 5,
   "ad_requests": 11,
   "ad_slots": 0,
-  "ad_weight_pct": 18.6,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 19.1,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "D",
@@ -375343,13 +375259,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 3837,
+  "page_kb": 3863,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 57.2,
+  "score": 57.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -377694,25 +377610,25 @@
  "www.tubepelis.com": {
   "ad_domains": 0,
   "ad_requests": 0,
-  "ad_slots": 0,
+  "ad_slots": 1,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 2931,
+  "page_kb": 2716,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 100.0,
+  "score": 95.0,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
-  "title": "Ver Pel\u00edculas Online Gratis en HD Latino y Espa\u00f1ol | TubePelis",
+  "title": "TubePelis \u2014 Ver Pel\u00edculas Online Gratis en Espa\u00f1ol Latino y HD",
   "topics": [
    "Non-English"
   ],
@@ -381310,13 +381226,13 @@
   "ad_requests": 0,
   "ad_slots": 0,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A+",
   "networks": [],
   "ok": true,
-  "page_kb": 3581,
+  "page_kb": 3378,
   "pages": [
    "Non-Eng"
   ],
@@ -390231,13 +390147,13 @@
   "ad_requests": 0,
   "ad_slots": 3,
   "ad_weight_pct": 0.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "B",
   "networks": [],
   "ok": true,
-  "page_kb": 5944,
+  "page_kb": 6561,
   "pages": [
    "Non-Eng"
   ],
@@ -393609,8 +393525,8 @@
   "ad_domains": 1,
   "ad_requests": 1,
   "ad_slots": 0,
-  "ad_weight_pct": 13.0,
-  "checked_utc": "2026-11-26T22:38:54+00:00",
+  "ad_weight_pct": 13.8,
+  "checked_utc": "2026-12-26T23:02:16+00:00",
   "error": "",
   "fails": 0,
   "grade": "A",
@@ -393618,13 +393534,13 @@
    "www.googletagmanager.com"
   ],
   "ok": true,
-  "page_kb": 1372,
+  "page_kb": 1311,
   "pages": [
    "Non-Eng"
   ],
   "popups": 0,
   "refs": 2,
-  "score": 88.5,
+  "score": 87.6,
   "starred": 0,
   "status": "online",
   "sticky_ads": 0,
@@ -393632,7 +393548,7 @@
   "topics": [
    "Non-English"
   ],
-  "trackers": 1,
+  "trackers": 2,
   "url": "https://zoowomaniacos.org/",
   "verdict": "Very clean"
  },
